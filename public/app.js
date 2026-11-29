@@ -331,7 +331,7 @@ async function fetchLatestNews(isManual) {
     document.getElementById('refreshIcon').classList.add('animate-spin');
     syncStatusEl.textContent = 'SYNCING LIVE FEEDS...';
   }
-  const githubRawUrl = 'https://raw.githubusercontent.com/nengpk5/ai-radar/main/public/data/news.json?t=' + Date.now();
+  const githubRawUrl = 'https://raw.githubusercontent.com/nengpk5/hermes-radar-demo/master/public/data/news.json?t=' + Date.now();
   const localUrl = './data/news.json?t=' + Date.now();
   try {
     let res;
@@ -347,6 +347,7 @@ async function fetchLatestNews(isManual) {
     if (Array.isArray(data) && data.length > 0) {
       allNews = data;
       await saveNewsToDB(allNews);
+      renderFeed();
       syncStatusEl.textContent = 'ONLINE // REAL-TIME FEED ACTIVE';
       if (allNews[0] && allNews[0].timestamp) {
         lastUpdatedDisplayEl.textContent = 'UPDATED ' + new Date(allNews[0].timestamp).toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit' });
@@ -365,7 +366,7 @@ async function fetchLatestNews(isManual) {
 }
 
 async function fetchJsonWithFallback(filename) {
-  const ghUrl = 'https://raw.githubusercontent.com/nengpk5/ai-radar/main/public/data/' + filename + '?t=' + Date.now();
+  const ghUrl = 'https://raw.githubusercontent.com/nengpk5/hermes-radar-demo/master/public/data/' + filename + '?t=' + Date.now();
   const localUrl = './data/' + filename + '?t=' + Date.now();
   try {
     const res = await fetch(ghUrl);
