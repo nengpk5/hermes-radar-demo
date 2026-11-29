@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>AI News Radar // ข่าวสาร AI รายวัน + สรุปรายสัปดาห์</title>
+<meta name="description" content="AI News Radar — เรดาร์ข่าว AI รายวัน คัดกรองจากแหล่งฟรี พร้อมวัดระดับความร้อนแรง 🔥 และสรุปรายสัปดาห์ อ่านจบใน 1 นาที">
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#050811">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="./style.css">
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: { sans: ['"Noto Sans Thai"','system-ui','sans-serif'], display: ['"Space Grotesk"','"Noto Sans Thai"','sans-serif'], mono: ['"JetBrains Mono"','monospace'] },
+        colors: { radarBg:'#050811', radarCard:'#0c1222', radarBorder:'#1a2540', radarAccent:'#10b981', radarCyan:'#06b6d4' }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background-color:#050811; color:#f1f5f9; font-family:'Noto Sans Thai',system-ui,sans-serif; overflow-x:hidden; }
+  .cyber-grid { background-image: linear-gradient(to right,rgba(16,185,129,0.045)1px,transparent1px),linear-gradient(to bottom,rgba(6,182,212,0.045)1px,transparent1px); background-size:42px 42px; mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 35%,transparent 100%); -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 35%,transparent 100%); }
+  @keyframes orbFloat1 { 0%,100%{transform:translate(0,0)scale(1);opacity:.32} 50%{transform:translate(40px,25px)scale(1.12);opacity:.48} }
+  @keyframes orbFloat2 { 0%,100%{transform:translate(0,0)scale(1);opacity:.25} 50%{transform:translate(-35px,35px)scale(1.15);opacity:.42} }
+  .orb-1{animation:orbFloat1 12s ease-in-out infinite}
+  .orb-2{animation:orbFloat2 15s ease-in-out infinite}
+  @keyframes radarSpin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+  .radar-sweep{background:conic-gradient(from 0deg,rgba(16,185,129,0.45)0deg,rgba(6,182,212,0.12)45deg,transparent 70deg);animation:radarSpin 3.2s linear infinite}
+  @keyframes cardEnter { 0%{opacity:0;transform:translateY(18px)scale(.985)} 100%{opacity:1;transform:translateY(0)scale(1)} }
+  .news-card{position:relative;opacity:0;animation:cardEnter .5s cubic-bezier(.22,1,.36,1) forwards;transition:transform .28s,border-color .25s,box-shadow .28s;overflow:hidden;}
+  .news-card:hover{transform:translateY(-3px);box-shadow:0 14px 36px -12px rgba(16,185,129,.22),0 0 0 1px rgba(16,185,129,.28);}
+  .news-card::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(16,185,129,.11),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none;}
+  .news-card:hover::after{opacity:1}
+  .glass-hud{background:rgba(5,8,17,.78);backdrop-filter:blur(16px)saturate(160%);-webkit-backdrop-filter:blur(16px)saturate(160%);}
+  .heat-badge{font-family:'JetBrains Mono';font-weight:700;letter-spacing:.02em;}
+</style>
+</head>
+<body class="min-h-screen pb-20 flex flex-col relative selection:bg-emerald-500/30 selection:text-emerald-200">
+
+<!-- Scroll progress neon bar -->
+<div id="scrollProgress" class="fixed top-0 left-0 h-[2px] z-50 w-0 bg-gradient-to-r from-emerald-400 via-cyan-400 to-violet-400 shadow-[0_0_12px_rgba(16,185,129,.8)] transition-[width]_1s_linear"></div>
+
+<!-- Background -->
+<div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
+  <div class="absolute inset-0 cyber-grid"></div>
+  <div class="orb-1 absolute -top-24 -left-24 w-96 h-96 rounded-full bg-emerald-500/20 blur-[120px]"></div>
+  <div class="orb-2 absolute top-1/4 -right-28 w-[420px] h-[420px] rounded-full bg-cyan-500/15 blur-[130px]"></div>
+  <div class="absolute bottom-0 left-1/3 w-80 h-80 rounded-full bg-violet-600/10 blur-[130px]"></div>
+</div>
+
+<!-- Header HUD -->
+<header class="sticky top-0 z-40 glass-hud border-b border-emerald-500/15">
+  <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <div class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-950/60 border border-emerald-500/40 shadow-[0_0_20px_rgba(16,185,129,.22)] overflow-hidden shrink-0">
+        <div class="radar-sweep absolute inset-0 rounded-full"></div>
+        <div class="absolute inset-1.5 rounded-full border border-emerald-400/30"></div>
+        <div class="absolute inset-3 rounded-full border border-emerald-400/20"></div>
+        <span class="relative z-10 h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></span>
+      </div>
+      <div>
+        <h1 class="font-display text-base md:text-lg font-bold tracking-wider text-white flex items-center gap-2">
+          <span class="bg-gradient-to-r from-white via-emerald-200 to-cyan-300 bg-clip-text text-transparent">AI NEWS RADAR</span>
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-widest px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/40 flex items-center gap-1.5">
+            <span class="relative flex h-1.5 w-1.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span><span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-emerald-400"></span></span>
+            LIVE
+          </span>
+        </h1>
+        <p class="font-mono text-[10px] md:text-[11px] text-gray-400 flex items-center gap-1.5" id="syncStatus"><span>INITIALIZING...</span></p>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <button id="weeklyBtn" class="hidden group px-3 py-1.5 rounded-xl bg-gradient-to-r from-cyan-500/15 to-violet-500/15 border border-cyan-400/35 text-cyan-200 hover:border-cyan-300 hover:shadow-[0_0_18px_rgba(6,182,212,.3)] text-xs font-semibold transition-all active:scale-95 flex items-center gap-1.5">
+        <span>📊</span><span class="hidden sm:inline">สรุปรายสัปดาห์</span><span class="sm:hidden">สัปดาห์</span>
+      </button>
+      <button id="refreshBtn" aria-label="รีเฟรช" class="p-2.5 rounded-xl bg-radarCard/80 border border-radarBorder text-gray-300 hover:text-emerald-300 hover:border-emerald-500/50 hover:shadow-[0_0_15px_rgba(16,185,129,.2)] transition-all active:scale-90">
+        <svg id="refreshIcon" class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="border-t border-white/5 bg-black/30">
+    <div class="max-w-4xl mx-auto px-4 py-1.5 flex items-center justify-between gap-4 text-[10px] md:text-[11px] font-mono text-gray-400 overflow-x-auto">
+      <div class="flex items-center gap-4 shrink-0">
+        <span class="flex items-center gap-1.5"><span class="text-emerald-400">◉</span>SIGNALS: <strong id="hudTotalCount" class="text-white">--</strong></span>
+        <span class="flex items-center gap-1.5"><span class="text-amber-400">⚡</span>HOT 8+: <strong id="hudHotCount" class="text-amber-300">--</strong></span>
+        <span class="hidden sm:flex items-center gap-1.5"><span class="text-cyan-400">◈</span>5 FEEDS</span>
+      </div>
+      <span id="lastUpdatedDisplay" class="text-gray-500 shrink-0">SYNCING...</span>
+    </div>
+  </div>
+</header>
+
+<!-- Main -->
+<main class="max-w-4xl mx-auto w-full px-4 pt-5 flex-1">
+
+  <!-- Morning Digest Card -->
+  <section id="dailyBriefCard" class="hidden mb-6 rounded-2xl p-4 md:p-5 shadow-[0_12px_40px_-15px_rgba(16,185,129,.25)] transition-all border border-emerald-500/20 bg-radarCard/80 backdrop-blur-md">
+    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+      <div class="space-y-1.5">
+        <div class="flex flex-wrap items-center gap-2 font-mono text-[10px] font-semibold tracking-wider text-emerald-400">
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-emerald-500/15 border border-emerald-500/35"><span>☀️</span>DAILY BRIEFING</span>
+          <span id="dailyBriefDate" class="text-cyan-300"></span>
+        </div>
+        <h2 id="dailyBriefHeadline" class="text-base md:text-lg font-bold text-white leading-snug"></h2>
+        <p id="dailyBriefTrend" class="text-xs md:text-sm text-gray-300/90 leading-relaxed"></p>
+      </div>
+      <button id="toggleDailyBtn" class="self-start shrink-0 px-3 py-1.5 rounded-xl bg-emerald-500/15 border border-emerald-400/40 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/25 transition-all active:scale-95 flex items-center gap-1.5">
+        <span id="dailyLabel">ดู 3 เรื่องเด่น</span><svg id="dailyChev" class="w-3.5 h-3.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/></svg>
+      </button>
+    </div>
+    <div id="dailyAccordion" class="accordion-grid">
+      <div class="accordion-inner"><div id="dailyBody" class="mt-4 pt-3 border-t border-emerald-500/20 space-y-2"></div></div>
+    </div>
+  </section>
+
+  <!-- Filters & Search Deck -->
+  <div class="space-y-3 mb-6">
+    <!-- Search -->
+    <div class="relative group">
+      <div class="absolute -inset-0.5 rounded-2xl bg-gradient-to-r from-emerald-500/30 via-cyan-500/30 to-violet-500/30 opacity-0 group-focus-within:opacity-100 blur transition-opacity pointer-events-none"></div>
+      <div class="relative">
+        <input type="text" id="searchInput" placeholder="ค้นหาหัวข้อ, บริษัท, โมเดล (Claude, GPT, Gemini)..." class="w-full bg-radarCard/90 border border-radarBorder rounded-xl pl-11 pr-10 py-3 text-sm text-gray-100 placeholder-gray-500 focus:outline-none focus:border-emerald-400/60 transition-all">
+        <svg class="w-4 h-4 text-emerald-400/70 absolute left-3.5 top-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <button id="clearSearchBtn" class="hidden absolute right-3 top-3 p-0.5 rounded-md text-gray-400 hover:text-white hover:bg-white/10 transition-colors"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+      </div>
+    </div>
+
+    <!-- Sort + Category pills -->
+    <div class="flex items-center gap-2 overflow-x-auto pb-1.5">
+      <!-- Sort pills -->
+      <button id="sortLatestBtn" data-sort="latest" class="sort-pill px-3.5 py-1.5 rounded-full font-semibold transition-all duration-200 bg-gradient-to-r from-emerald-400 to-cyan-400 text-gray-950 shadow-[0_0_16px_rgba(16,185,129,.35)] whitespace-nowrap active:scale-95">🕐 ข่าวล่าสุด</button>
+      <button id="sortHotBtn" data-sort="hot" class="sort-pill px-3.5 py-1.5 rounded-full font-medium transition-all duration-200 bg-radarCard/80 border border-radarBorder text-gray-300 hover:border-amber-400/50 hover:text-amber-300 whitespace-nowrap flex items-center gap-1.5 active:scale-95">🔥 ร้อนแรงที่สุด</button>
+      <div class="h-4 w-px bg-radarBorder mx-1 shrink-0"></div>
+
+      <!-- Category filter pills -->
+      <button data-tag="all" class="cat-pill px-3 py-1.5 rounded-full font-semibold transition-all duration-200 bg-emerald-500/20 text-emerald-300 border border-emerald-500/50 whitespace-nowrap active:scale-95">ทุกหมวดหมู่</button>
+      <button data-tag="LLM" class="cat-pill px-3 py-1.5 rounded-full font-medium transition-all duration-200 bg-radarCard/80 border border-radarBorder text-gray-300 hover:border-violet-400/50 hover:text-violet-300 whitespace-nowrap active:scale-95">LLM</button>
+      <button data-tag="Agents" class="cat-pill px-3 py-1.5 rounded-full font-medium transition-all duration-200 bg-radarCard/80 border border-radarBorder text-gray-300 hover:border-cyan-400/50 hover:text-cyan-300 whitespace-nowrap active:scale-95">Agents</button>
+      <button data-tag="Open Source" class="cat-pill px-3 py-1.5 rounded-full font-medium transition-all duration-200 bg-radarCard/80 border border-radarBorder text-gray-300 hover:border-emerald-400/50 hover:text-emerald-300 whitespace-nowrap active:scale-95">Open Source</button>
+      <button data-tag="Hardware" class="cat-pill px-3 py-1.5 rounded-full font-medium transition-all duration-200 bg-radarCard/80 border border-radarBorder text-gray-300 hover:border-rose-400/50 hover:text-rose-300 whitespace-nowrap active:scale-95">Hardware</button>
+      <button data-tag="Coding" class="cat-pill px-3 py-1.5 rounded-full font-medium transition-all duration-200 bg-radarCard/80 border border-radarBorder text-gray-300 hover:border-blue-400/50 hover:text-blue-300 whitespace-nowrap active:scale-95">Coding</button>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="flex items-center justify-between text-xs text-gray-400 mb-3 px-1">
+    <span id="itemsCountDisplay" class="font-mono text-[11px] text-emerald-300/80">SCANNING FEED...</span>
+    <span class="font-mono text-[10px] text-gray-500 hidden sm:inline">คลิกการ์ดอ่านข้อมูลเพิ่มเติม</span>
+  </div>
+
+  <!-- News feed -->
+  <div id="newsFeed" class="space-y-4">
+    <div class="animate-pulse space-y-4">
+      <div class="h-36 bg-radarCard/70 rounded-2xl border border-radarBorder/60"></div>
+      <div class="h-36 bg-radarCard/70 rounded-2xl border border-radarBorder/60"></div>
+      <div class="h-36 bg-radarCard/70 rounded-2xl border border-radarBorder/60"></div>
+    </div>
+  </div>
+  <div id="emptyState" class="hidden text-center py-20 px-4">
+    <div class="w-14 h-14 rounded-2xl bg-radarCard border border-radarBorder flex items-center justify-center mx-auto mb-3 text-emerald-400/60 shadow-lg"><svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div>
+    <p class="text-sm font-semibold text-gray-200">ไม่พบสัญญาณข่าวที่ตรงกับเงื่อนไข</p>
+    <p class="text-xs text-gray-500 mt-1">ลองเปลี่ยนคำค้นหา หรือเลือกหมวดหมู่ "ทุกหมวดหมู่"</p>
+  </div>
+</main>
+
+<!-- Back to top -->
+<button id="scrollTopBtn" aria-label="กลับขึ้นบน" class="fixed bottom-5 right-5 z-40 p-3 rounded-2xl bg-emerald-500/20 backdrop-blur-md border border-emerald-400/40 text-emerald-300 shadow-[0_0_24px_rgba(16,185,129,.3)] hover:bg-emerald-500/30 hover:scale-110 active:scale-95 transition-all opacity-0 translate-y-4 pointer-events-none"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/></svg></button>
+
+<!-- Weekly Digest Modal -->
+<div id="weeklyModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+  <div class="modal-panel w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-2xl bg-radarCard/95 border border-cyan-400/35 shadow-[0_0_60px_-15px_rgba(6,182,212,.4)]">
+    <div class="sticky top-0 z-10 flex items-center justify-between px-5 py-4 bg-radarCard/95 backdrop-blur-md border-b border-radarBorder">
+      <div>
+        <span class="font-mono text-[10px] font-semibold uppercase tracking-widest text-cyan-400 flex items-center gap-1.5"><span>📊</span> WEEKLY INTELLIGENCE REPORT</span>
+        <h2 id="weeklyPeriod" class="text-base md:text-lg font-bold text-white mt-0.5">สรุปภาพรวมรายสัปดาห์</h2>
+        <p class="text-xs text-gray-400 mt-1" id="weeklyPeriodSub"></p>
+      </div>
+      <button id="closeWeeklyBtn" class="p-2 rounded-xl bg-black/40 border border-radarBorder text-gray-400 hover:text-white hover:border-cyan-400/50 transition-all active:scale-90"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg></button>
+    </div>
+    <div id="weeklyBody" class="p-5 space-y-6 text-sm"></div>
+  </div>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

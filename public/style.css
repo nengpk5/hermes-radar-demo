@@ -1,0 +1,86 @@
+/* AI News Radar - Dark Mode Responsive Styles */
+/* Colors: radarBg:#050811, radarCard:#0c1222, radarBorder:#1a2540, radarAccent:#10b981, radarCyan:#06b6d4 */
+
+:root {
+  --bg-deep: #050811;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--bg-deep);
+  color: #f1f5f9;
+  font-family: 'Noto Sans Thai', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Background pattern */
+.cyber-grid {
+  background-image: linear-gradient(to right, rgba(16,185,129,0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(6,182,212,0.045) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 35%, transparent 100%);
+}
+
+@keyframes orbFloat1 { 0%,100%{transform:translate(0,0)scale(1);opacity:.32} 50%{transform:translate(40px,25px)scale(1.12);opacity:.48} }
+@keyframes orbFloat2 { 0%,100%{transform:translate(0,0)scale(1);opacity:.25} 50%{transform:translate(-35px,35px)scale(1.15);opacity:.42} }
+.orb-1{animation:orbFloat1 12s ease-in-out infinite}
+.orb-2{animation:orbFloat2 15s ease-in-out infinite}
+
+@keyframes radarSpin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+.radar-sweep{background:conic-gradient(from 0deg,rgba(16,185,129,0.45)0deg,rgba(6,182,212,0.12)45deg,transparent 70deg);animation:radarSpin 3.2s linear infinite}
+
+/* Card entrance */
+@keyframes cardEnter { 0%{opacity:0;transform:translateY(18px)scale(.985)} 100%{opacity:1;transform:translateY(0)scale(1)} }
+.news-card{position:relative;opacity:0;animation:cardEnter .5s cubic-bezier(.22,1,.36,1) forwards;transition:transform .28s,border-color .25s,box-shadow .28s;overflow:hidden;cursor:default}
+.news-card:hover{transform:translateY(-3px);box-shadow:0 14px 36px -12px rgba(16,185,129,.22),0 0 0 1px rgba(16,185,129,.28)}
+.news-card::after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(16,185,129,.11),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.news-card:hover::after{opacity:1}
+
+/* Glass effect */
+.glass-hud{background:rgba(5,8,17,.78);backdrop-filter:blur(16px)saturate(160%);-webkit-backdrop-filter:blur(16px)saturate(160%)}
+
+/* Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {height:4px;width:5px}
+.custom-scrollbar::-webkit-scrollbar-track {background:rgba(15,23,42,0.4)}
+.custom-scrollbar::-webkit-scrollbar-thumb {background:rgba(16,185,129,0.35);border-radius:9999px}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {background:rgba(16,185,129,0.65)}
+
+/* Heat badge */
+.heat-badge{font-family:'JetBrains Mono';font-weight:700;letter-spacing:.02em}
+
+/* Progress bar */
+#scrollProgress{
+  background:linear-gradient(90deg,#10b981,#06b6d4,#8b5cf6);
+  box-shadow:0 0 12px rgba(16,185,129,.8);
+  transition:width .1s linear;
+}
+
+/* Modal */
+@keyframes modalIn {from{opacity:0;transform:scale(0.94)translateY(12px)}to{opacity:1;transform:scale(1)translateY(0)}}
+.modal-panel{animation:modalIn .28s cubic-bezier(.22,1,.36,1) forwards}
+
+/* Sort pills */
+.sort-pill{padding:.35rem .75rem;border-radius:9999px;font-size:.75rem;transition:all .2s}
+
+/* Vendor pills */
+.vendor-pill{padding:.35rem .75rem;border-radius:9999px;font-size:.75rem;transition:all .2s}
+
+/* Score pills */
+.score-pill{padding:.35rem .75rem;border-radius:9999px;font-size:.75rem;transition:all .2s}
+
+/* Breaking news shimmer line */
+@keyframes scanLine { 0%{transform:translateX(-100%)} 100%{transform:translateX(200%)} }
+.breaking-scan::before{content:"";position:absolute;top:0;left:0;width:50%;height:1.5px;background:linear-gradient(90deg,transparent,#f59e0b,#fb7185,transparent);animation:scanLine 3.5s ease-in-out infinite;pointer-events:none}
+
+/* Smooth accordion transition */
+.accordion-grid{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .35s cubic-bezier(.22,1,.36,1),opacity .3s ease,margin .3s ease}
+.accordion-grid.open{grid-template-rows:1fr;opacity:1}
+.accordion-inner{overflow:hidden}
+
+/* Mobile tweaks */
+@media (max-width:640px){
+  .news-card{padding:.85rem}
+  .sort-pill,.cat-pill,.vendor-pill{font-size:.68rem;padding:.3rem .6rem}
+}

@@ -1,0 +1,69 @@
+{
+  "generated_at": "2026-11-29T00:00:00Z",
+  "period_th": "23 Nov – 29 Nov 2026",
+  "items_analyzed": 34,
+  "executive_summary_th": "สัปดาห์นี้มีข่าว AI 34 ชิ้นที่น่าจับตา โดยมี 19 ข่าวระดับเบรคนิงก์ (score 8+) โมเดลและเครื่องมือ agent ยังเป็นเทรนด์หลักที่นักพัฒนาต้องตาม",
+  "top_5_hot": [
+    {
+      "rank": 1,
+      "title_th": "OpenAI พิสูจน์ทฤษฎีคณิตศาสตร์อายุ 57 ปีสำเร็จ",
+      "summary_th": "การพิสูจน์ค่า Matrix Multiplication Exponent (ω) ที่ 9/4 | เป็นก้าวสำคัญของอัลกอริทึมที่ส่งผลต่อประสิทธิภาพการคำนวณ | ใช้เป็นฐานความรู้ในการพัฒนาโมเดล AI ที่ประมวลผลเมทริกซ์ได้เร็วขึ้น",
+      "vendor": "OpenAI",
+      "category": "Research",
+      "tag": "LLM",
+      "heat_score": 90,
+      "heat_level": 4,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qWlYxb0FaSy1BMDBLX1RjSWRQNXRwM2ZpdTJRMDlJWFg3MW5ud3BrbmZzdHQ2M0sydXdpRUhZMmJVTFU3T1V4RWRWdEd6QV9XSjlFWURFM0tQS0NoaFE?oc=5"
+    },
+    {
+      "rank": 2,
+      "title_th": "Claude เปิดให้ติดตั้ง Artifacts เป็นเดสก์ท็อปแอปพลิเคชันบน Mac และ Windows ได้แล้ว",
+      "summary_th": "ฟีเจอร์ใหม่ให้ผู้ใช้แปลง Claude Artifacts เป็นแอปเดสก์ท็อปแบบสแตนด์อโลนได้ทันทีผ่านปุ่ม Install as app | สะดวกและใช้งานร่วมกับระบบ OS, Connectors และการแจ้งเตือนได้ดีขึ้น | นำไปพัฒนาเป็นแอปพลิเคชันใช้งานภายในหรือเครื่องมือเฉพาะกิจได้อย่างรวดเร็วโดยไม่ต้องตั้งค่าโปรเจกต์เอง",
+      "vendor": "Anthropic",
+      "category": "Dev Tool",
+      "tag": "Coding",
+      "heat_score": 90,
+      "heat_level": 4,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXWDhqMUFjM3E2c2s4Qk9BZGxZQjdZelBqNFZOc2NERkVLelJBWi1tLTVWUXVITGFxVGtKbE9yb01pMnFCSWVvSUF5SEhQODlUUHpZMG4zcE5QcUwtWVh6ZQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "title_th": "Google เปิดตัวโมเดลตระกูลใหม่ Gemini 4 Neon เน้นงานเขียนโค้ดและวิเคราะห์เชิงลึก",
+      "summary_th": "โมเดลใหม่ในตระกูล Gemini ที่ออกแบบมาเพื่อการเขียนโค้ดซับซ้อน การให้เหตุผลเชิงวิเคราะห์ และเวิร์กโฟลว์ระดับองค์กรโดยเฉพาะ | ประสิทธิภาพสูงและแม่นยำกว่ารุ่นก่อนหน้าในงานฝั่ง Developer | นำไปใช้พัฒนา AI Assistant สำหรับงาน Coding และ Data Analysis ระดับองค์กร",
+      "vendor": "Google",
+      "category": "Model Release",
+      "tag": "Coding",
+      "heat_score": 90,
+      "heat_level": 4,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tMGpOVVpWR1NfUURuQzUzanpyN3ZLNTJGZDllYmlsWmVGbDZobVR2NUdRRm1mSmdiV2htNnV5X3plRjktaEN3TmZoNl9WM3NYSlN5eVZta3hZUUk?oc=5"
+    },
+    {
+      "rank": 4,
+      "title_th": "Anthropic เปิดตัว Claude Ship ช่วยจัดการ Pull Request แบบครบวงจร",
+      "summary_th": "เครื่องมือใหม่ที่ให้ Claude ช่วยพา PR ผ่านกระบวนการรีวิว แก้ไขโค้ด และตัดสินใจอนุมัติได้เองตามนโยบายของทีม | ช่วยลดภาระงานซ้ำซ้อนและเร่งความเร็วในการส่งมอบโค้ดของทีมพัฒนา | นำไปintégration เข้ากับ GitHub CI/CD pipeline เพื่อทำ automated code review และ merge",
+      "vendor": "Anthropic",
+      "category": "Dev Tool",
+      "tag": "Open Source",
+      "heat_score": 90,
+      "heat_level": 4,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GNlUzNi1Vd0xSUFpXWEhOeTJyNVFrOWFCMUhIS2w4RjJjbl9nWC1RS1lNWGtVZ3pwMEdKbVdvME5MT0lZRUxhazkzVnh3RWtmZVN1dmdpREZha2U3bURVMg?oc=5"
+    },
+    {
+      "rank": 5,
+      "title_th": "GPT-6.2 Astra ทำลายสถิติ Code Golf ของวิศวกร Google ได้เป็นรุ่นแรก",
+      "summary_th": "คือโมเดล AI รุ่นใหม่ที่ทำคะแนน Benchmark ด้านการเขียนโปรแกรมแบบย่อส่วน (Code Golf) ชนะมนุษย์ที่เป็นผู้เชี่ยวชาญของ Google | ดีกว่าเดิมยังไง มีความสามารถในการเขียนโค้ดที่สั้น ฉลาด และมีประสิทธิภาพสูงล้ำหน้าไปอีกขั้น | นำไปประยุกต์ใช้เป็น Code Assistant ขั้นสูงสำหรับการ optimize โค้ดให้กระชับและรวดเร็ว",
+      "vendor": "OpenAI",
+      "category": "Benchmark",
+      "tag": "Coding",
+      "heat_score": 90,
+      "heat_level": 4,
+      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
+    }
+  ],
+  "trends_th": [
+    "การเปิดตัวโมเดลและปล่อย Claude Opus รุ่นใหม่กระตุ้นวงการ agent coding",
+    "เครื่องมือ agent และ MCP Server ขยายตัวรวดเร็วเพื่ออัตโนมัติ workflow",
+    "เทรนด์ open-source ลดต้นทุนการใช้งานโมเดลขนาดใหญ่บน edge device"
+  ],
+  "one_min_summary_th": "สัปดาห์นี้วงการ AI เดินหน้าด้วยการเปิดตัวโมเดลใหม่รวมถึง Claude Opus 5.6 และ Gemini รุ่นถัดไปที่เน้นความเร็วและการเขียนโค้ด ฝั่ง agent และเครื่องมือเช่น MCP Server ได้รับความสนใจสูง นักพัฒนาซอฟต์แวร์ควรจับตาเทรนด์ open-source ที่ช่วยลดต้นทุนและทำงานบนอุปกรณ์ edge ได้ดีขึ้น"
+}
