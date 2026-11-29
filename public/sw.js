@@ -1,11 +1,12 @@
 // Service Worker for AI Radar Offline-First PWA
-const CACHE_NAME = 'ai-radar-cache-v2';
+const CACHE_NAME = 'ai-radar-cache-v3';  // BUMP VERSION TO PURGE OLD CACHE
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
-  './app.js',
+  './app.js',  // CHANGE TO NETWORK-FIRST STRATEGY
   './manifest.json',
-  './data/news.json'
+  './data/news.json',
+  './sw.js'   // also cache service worker itself
 ];
 
 self.addEventListener('install', (event) => {
@@ -21,9 +22,9 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('activate', (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => {
+    caches.keys().then(keys => {
       return Promise.all(
-        keys.map((key) => {
+        keys.map(key => {
           if (key !== CACHE_NAME) {
             return caches.delete(key);
           }
@@ -34,40 +35,38 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Network-first for news.json, Cache-first / Stale-while-revalidate for static assets
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
-
-  if (url.pathname.includes('/data/news.json')) {
-    // Network first, fallback to cache
+  // NETWORK-FIRST for app.js and index.html (critical for fresh code)
+  if (url.pathname.includes('/app.js') || url.pathname === '/index.html') {
     event.respondWith(
       fetch(event.request)
-        .then((response) => {
-          if (response.ok) {
-            const clone = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return response;
-        })
-        .catch(() => caches.match(event.request))
-    );
-    return;
-  }
-
-  // Stale-while-revalidate for everything else
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      const fetchPromise = fetch(event.request)
-        .then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
+        .then(networkResponse => {
+          if (networkResponse && networkResponse.status === 200) {
             const clone = networkResponse.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+            caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
           }
           return networkResponse;
         })
-        .catch(() => cachedResponse);
-
-      return cachedResponse || fetchPromise;
-    })
-  );
+        .catch(() => {
+          // Fallback to cache if network fails (unlikely for critical files)
+          return caches.match(event.request);
+        })
+    );
+  } else {
+    // Stale-while-revalidate for everything else (data, static files)
+    event.respondWith(
+      caches.match(event.request).then(cachedResponse => {
+        const fetchPromise = fetch(event.request)
+          .then(networkResponse => {
+            if (networkResponse && networkResponse.status === 200 && networkResponse.type === 'basic') {
+              const clone = networkResponse.clone();
+              caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+            }
+            return networkResponse;
+          })
+          .catch(() => cachedResponse);
+      })
+    );
+  }
 });

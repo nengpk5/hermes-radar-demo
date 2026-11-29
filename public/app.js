@@ -5,7 +5,7 @@ const STORE_NAME = 'newsStore';
 
 let allNews = [];
 let activeVendor = 'all';
-let activeMinScore = 5;
+let activeMinScore = 0;
 let searchQuery = '';
 let sortMode = 'latest';
 
@@ -262,7 +262,7 @@ function setupListeners() {
       });
       btn.className = 'cat-pill px-3 py-1.5 rounded-full font-semibold transition-all duration-200 bg-emerald-500/20 text-emerald-300 border border-emerald-400/50 whitespace-nowrap active:scale-95';
       activeVendor = btn.dataset.tag;
-      activeMinScore = 5;
+      activeMinScore = 0;
       renderFeed();
     });
   });
