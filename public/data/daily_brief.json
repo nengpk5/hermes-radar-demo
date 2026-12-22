@@ -1,25 +1,27 @@
 {
-  "date_th": "29 Nov 2026",
-  "headline_th": "สรุปข่าว AI วันนี้: GPT-6.2 Astra ทำลายสถิติ Code Golf ของวิศวกร Google ได้เป็นรุ่นแรก",
-  "trend_th": "เทรนด์เด่นวันนี้: Coding และ LLM",
+  "generated_at": "2026-12-22T14:35:04.872Z",
+  "date_th": "22 ธ.ค. 2569",
+  "headline_th": "อัปเดตโมเดลธงรุ่นใหม่ครบครัน: Anthropic Claude Opus 5.6, Google Gemini Helium และ OpenAI GPT-6.2 Cyber ขยายขีดความสามารถสำหรับวิศวกร AI",
+  "trend_th": "โมเดลระดับธงรุ่นใหม่เพิ่มความสามารถด้านการเขียนโค้ด การเป็น Agent และมัลติมอดัลในราคาเท่าเดิม รวมถึงความปลอดภัยซอฟต์แวร์ ล้วนเป็นโอกาสสำคัญสำหรับวิศวกร AI ที่ต้องสร้างระบบที่ทันสมัยและปลอดภัย",
   "top_stories": [
     {
-      "title_th": "GPT-6.2 Astra ทำลายสถิติ Code Golf ของวิศวกร Google ได้เป็นรุ่นแรก",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-      "vendor": "OpenAI",
-      "why_it_matters": "คือโมเดล AI รุ่นใหม่ที่ทำคะแนน Benchmark ด้านการเขียนโปรแกรมแบบย่อส่วน (Code Golf) ชนะมนุษย์ที่เป็นผู้เชี่ยวชาญของ Google | ดีกว่าเดิมยังไง มีความสามารถในการเขี"
-    },
-    {
-      "title_th": "OpenAI พิสูจน์ทฤษฎีคณิตศาสตร์อายุ 57 ปีสำเร็จ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qWlYxb0FaSy1BMDBLX1RjSWRQNXRwM2ZpdTJRMDlJWFg3MW5ud3BrbmZzdHQ2M0sydXdpRUhZMmJVTFU3T1V4RWRWdEd6QV9XSjlFWURFM0tQS0NoaFE?oc=5",
-      "vendor": "OpenAI",
-      "why_it_matters": "การพิสูจน์ค่า Matrix Multiplication Exponent (ω) ที่ 9/4 | เป็นก้าวสำคัญของอัลกอริทึมที่ส่งผลต่อประสิทธิภาพการคำนวณ | ใช้เป็นฐานความรู้ในการพัฒนาโมเดล AI ที่ประ"
-    },
-    {
-      "title_th": "Claude เปิดให้ติดตั้ง Artifacts เป็นเดสก์ท็อปแอปพลิเคชันบน Mac และ Windows ได้แล้ว",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXWDhqMUFjM3E2c2s4Qk9BZGxZQjdZelBqNFZOc2NERkVLelJBWi1tLTVWUXVITGFxVGtKbE9yb01pMnFCSWVvSUF5SEhQODlUUHpZMG4zcE5QcUwtWVh6ZQ?oc=5",
+      "title_th": "Anthropic เปิดตัว Claude Opus 5.6 ยกระดับความสามารถในการเขียนโค้ดและเอเจนต์",
+      "why_it_matters": "โมเดลธงดาวรุ่นใหม่เพิ่มความสามารถทางการเขียนโค้ดและเหตุผลแบบ Long-horizon อย่างมีนัยสำคัญในราคาเดิม เหมาะสำหรับการสร้าง AI Agent ที่ทำงานต่อเนื่อง",
       "vendor": "Anthropic",
-      "why_it_matters": "ฟีเจอร์ใหม่ให้ผู้ใช้แปลง Claude Artifacts เป็นแอปเดสก์ท็อปแบบสแตนด์อโลนได้ทันทีผ่านปุ่ม Install as app | สะดวกและใช้งานร่วมกับระบบ OS, Connectors และการแจ้งเตือ"
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+    },
+    {
+      "title_th": "Google เปิดตัวตระกูลโมเดล Gemini Helium รุ่นใหม่ล่าสุด",
+      "why_it_matters": "อัปเกรดจากรุ่น Hydrogen เพิ่มความสามารถ Multimodal ครบครัน ทั้งข้อความ ภาพ เสียง และวิดีโอ พร้อมเชื่อม Real-time Search และ Function calling สำหรับแอปพลิเคชัน Agent จริงจัง",
+      "vendor": "Google",
+      "url": "https://openrouter.ai/~google/gemini-helium-latest"
+    },
+    {
+      "title_th": "OpenAI เปิดตัว GPT-6.2 Cyber โมเดลเฉพาะทางด้านความปลอดภัยไซเบอร์",
+      "why_it_matters": "โมเดลเน้นวิเคราะห์รักษาความปลอดภัยทางไซเบอร์ อัตโนมัติได้ทั้งการตรวจจับ เขียนแพตช์ และตรวจสอบช่องโหว่ มุ่งไปสู่ระบบซอฟต์แวร์ที่ปลอดภัยด้วยตัวเอง",
+      "vendor": "OpenAI",
+      "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
     }
-  ]
+  ],
+  "model_used": "nvidia/nemotron-3.5-lightning:free"
 }
