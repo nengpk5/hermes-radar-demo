@@ -292,8 +292,10 @@ ${JSON.stringify(candidates, null, 2)}
     try {
       console.log('Attempting AI analysis via Fallback (OpenRouter API)...');
       const orModels = [
-        'baidu/ernie-5.5-flash-preview:free',
-        'nvidia/nemotron-3.5-super-vl:free',
+        'nvidia/nemotron-3.5-lightning:free',
+        'google/gemma-4-26b-a4b-it:free',
+        'google/gemma-4-31b-it:free',
+        'z-ai/glm-5.3:free',
         'openrouter/free'
       ];
 
@@ -393,8 +395,10 @@ URL: ${event.url}
 
   if (env.OPENROUTER_API_KEY) {
     const orModels = [
-      'baidu/ernie-5.5-flash-preview:free',
-      'nvidia/nemotron-3.5-super-vl:free',
+      'nvidia/nemotron-3.5-lightning:free',
+      'google/gemma-4-26b-a4b-it:free',
+      'google/gemma-4-31b-it:free',
+      'z-ai/glm-5.3:free',
       'openrouter/free'
     ];
     for (const model of orModels) {
