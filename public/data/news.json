@@ -1,5 +1,98 @@
 [
   {
+    "id": "or_openai_gpt-6_2-cyber",
+    "timestamp": "2026-12-21T21:25:42.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-6.2 Cyber โมเดลเฉพาะทางด้านความปลอดภัยไซเบอร์",
+    "summary_th": "โมเดลเหตุผลวิเคราะห์ใหม่จาก OpenAI สำหรับงานวิจัยด้านความปลอดภัย | ช่วยตรวจโค้ด เขียนแพตช์ และตรวจสอบช่องโหว่ได้อย่างแม่นยำขึ้น | นำไปประยุกต์ใช้สร้างระบบ AI ป้องกันและตรวจสอบความปลอดภัยซอฟต์แวร์อัตโนมัติ",
+    "url": "https://openrouter.ai/openai/gpt-6.2-cyber",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "GPT-6.2 Cyber เป็นโมเดลภาษาที่ปรับโปรไฟล์เฉพาะสำหรับงานความปลอดภัยไซเบอร์ มุ่งเน้นการวิเคราะห์โค้ดและตรวจจับช่องโหว่อย่างแม่นยำ สถาปัตยกรรมถูกปรับให้เข้าใจบริบทความปลอดภัยลึกขึ้นกว่ารุ่นก่อนหน้า",
+      "pros_cons": "ข้อดีคือความแม่นยำสูงในการตรวจจับและแก้ไขช่องโหว่ ช่วยลดภาระให้นักความปลอดภัยและสร้างระบบอัตโนมัติ ข้อจำกัดคือการใช้งานอาจต้องมีโครงสร้างพื้นฐานที่เหมาะสม และต้องพิจารณาข้อกังวลเรื่องความเป็นส่วนตัวของข้อมูล รวมถึงค่าใช้จ่ายที่อาจสูกว่ารุ่นทั่วไปในโปรเจกต์ขนาดใหญ่",
+      "actionable": "นักพัฒนาและ AI Engineer สามารถทดลองใช้ใน Workflow Review Code อัตโนมัติ เพื่อสร้างระบบแจ้งเตือนช่องโหว่ การผสานกับ CI/CD Pipeline จะช่วยให้การทดสอบความปลอดภัยเป็นไปอย่างต่อเนื่อง"
+    }
+  },
+  {
+    "id": "or_anthropic_claude-opus-5_6",
+    "timestamp": "2026-12-21T18:22:39.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude Opus 5.6 ยกระดับความสามารถในการเขียนโค้ดและเอเจนต์",
+    "summary_th": "โมเดลเรือธงรุ่นใหม่เน้นงานเหตุผลซับซ้อนและ Long-horizon agentic work | มีความฉลาดด้านการเขียนโค้ดกระโดดขึ้นอย่างมากในราคาเดิม | นำไปใช้พัฒนา AI Agent ขั้นสูงที่ต้องทำงานต่อเนื่องหลายขั้นตอน",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6",
+    "tag": "Agents",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 ขยายความสามารถการ推理 (reasoning) แบบ Long-horizon และการทำงานของเอเจนต์ได้อย่างมีนัยสำคัญ โดยเฉพาะงานที่ต้องผ่านหลายขั้นตอน โมเดลนี้มาพร้อมการเขียนโค้ดที่กระโดดระดับขึ้นในราคาเดิม ทำให้คุ้มค่าสำหรับนักพัฒนา และสถาปัตยกรรมถูกปรับให้มีประสิทธิภาพสูงขึ้นทั้งในด้านความแม่นยำและความสามารถจัดการงานแบบต่อเนื่อง",
+      "pros_cons": "ข้อดีหลักคือความสามารถเขียนโค้ดที่กระโดดขึ้นมากและรองรับการทำงานของเอเจนต์แบบหลายขั้นตอนได้ลื่นไหลกว่าในราคาที่เข้าถึงได้ ข้อจำกัดคือความคืบหน้าด้านเหตุผลอาจยังไม่เทียบเท่ารุ่นท็อปที่มีราคาแพงกว่าในกรณีความซับซ้อนขั้นสูงมาก และการใช้งานในขนาดใหญ่อาจต้องปรับพารามิเตอร์เพื่อให้ได้ผลลัพธที่คาดหวัง สิ่งที่ควรระวังคือพฤติกรรมของเอเจนต์อาจเปลี่ยนไปจากรุ่นก่อน ต้องทดสอบความสอดคล้องก่อนลง Production",
+      "actionable": "นักพัฒนาสามารถทดลองใช้ Claude Opus 5.6 สำหรับสร้าง AI Agent ที่ทำงานต่อเนื่อง เช่น การประมวลผลไฟล์หรืออัตโนมัติงานซ้ำซ้อนได้ทันทีด้วย API Key ของ Anthropic กรณีใช้งานที่ซับซ้อนควรทดสอบรวมกับระบบจัดการ prompt และหน่วยความจำ Vector database เพื่อเพิ่มความสามารถในการเรียนรู้ และไอเดียต่อยอดคือใช้เป็นพื้นฐานสำหรับสร้างเอเจนต์ที่ปรับตัวได้ในระยะยาว"
+    }
+  },
+  {
+    "id": "or_anthropic_claude-sonnet-5_6",
+    "timestamp": "2026-12-21T18:22:38.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude Sonnet 5.6 สำหรับงานโค้ดปริมาณมาก",
+    "summary_th": "โมเดลคลาส Sonnet รุ่นใหม่สำหรับงานโค้ดและงานความรู้งานทั่วไป | ฉลาดขึ้นและรองรับงานเอเจนต์ได้ดีขึ้นในราคาต่อโทเค็นเดิม | ใช้เป็นโมเดลหลักในระบบ Developer Tools และ AI Coding Assistant",
+    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6",
+    "tag": "Coding",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "Claude Sonnet 5.6 อัปเกรดความสามารถด้านการเขียนโค้ดและการทำงานของเอเจนต์อย่างมีนัยสำคัญ โดยใช้สถาปัตยกรรมใหม่ที่เพิ่มประสิทธิภาพการแก้ไขข้อผิดพลาดและการทำงานหลายขั้นตอน ยังคงรักษาราคาต่อโทเค็นไว้เหมือนรุ่นก่อน",
+      "pros_cons": "ข้อดีคือความฉลาดขึ้น รองรับงานเอเจนต์ได้ดีขึ้น และยังคงคุ้มค่าด้วยราคาโทเค็นเดิม ในข้อจำกัด โมเดลอาจยังมีข้อจำกัดในการรักษาความสอดคลองของโค้ดที่ซับซ้อนข้ามรอบการประมวลผลนานๆ และความสามารถด้านบริบทยาวอาจไม่เทียบเท่ารุ่นใหญ่กว่า ในการใช้งาน Production ต้องทดสอบประเมินผลงานให้ละเอียดเพื่อหลีกเลี่ยงพฤติกรรมที่ไม่คาดคิด",
+      "actionable": "แนะนำให้ใช้ Sonnet 5.6 เป็นโมเดลหลักในการพัฒนา AI Coding Assistant เพราะรองรับการอัปเกรดอัตโนมัติได้เร็วกว่า ทดสอบใช้งานในสคริปต์อัตโนมัติเพื่อประเมินความสามารถในการวางแผนและแก้ไขข้อผิดพลาดหลายขั้นตอน และปรับแต่ง Prompt ให้สอดคล้องกับสถาปัตยกรรมใหม่เพื่อให้ได้ผลลัพธ์สูงสุดในงาน Developer Tools"
+    }
+  },
+  {
+    "id": "or_meta_muse-glimmer-1_5",
+    "timestamp": "2026-12-18T21:52:37.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Meta เปิดตัว Muse Glimmer 1.5 โมเดล Multimodal ขนาด 30B สำหรับรันบน GPU ทั่วไป",
+    "summary_th": "โมเดลโอเพนซอร์สแบบ Dense ขนาด 30B เน้นงานเอเจนต์และเขียนโค้ด | ออกแบบมาให้รันบน Consumer GPU เดี่ยวได้อย่างมีประสิทธิภาพ | นำไป Deploy รันเองในองค์กรสำหรับงานพัฒนาซอฟต์แวร์และ Multimodal",
+    "url": "https://openrouter.ai/meta/muse-glimmer-1.5",
+    "tag": "Open Source",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
+    "id": "or__google_gemini-helium-latest",
+    "timestamp": "2026-12-18T16:45:38.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัวตระกูลโมเดล Gemini Helium รุ่นใหม่ล่าสุด",
+    "summary_th": "โมเดลตระกูล Helium รุ่นถัดจาก Hydrogen รองรับข้อความ ภาพ เสียง เอกสาร และวิดีโอ | เพิ่มความสามารถในการใช้เหตุผล, Function calling และเชื่อมต่อ Google Search ดีขึ้น | ใช้สร้างแอปพลิเคชัน Multimodal และ Agent ที่ต้องดึงข้อมูลจริงแบบ Real-time",
+    "url": "https://openrouter.ai/~google/gemini-helium-latest",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
+    "id": "hf_deepseek-ai_DeepSeek-V4_1-Flash-1214",
+    "timestamp": "2026-12-12T15:40:56.000Z",
+    "score": 8,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek เปิดตัว DeepSeek-V4.1-Flash บน HuggingFace",
+    "summary_th": "โมเดลรุ่นใหม่ตระกูล Flash จาก DeepSeek ที่กำลังได้รับความนิยมสูง | ประมวลผลได้รวดเร็วและมีประสิทธิภาพสูงขึ้นในงานประมวลผลภาพและข้อความ | นำมาใช้ลดต้นทุนและเพิ่มความเร็วในการทำ Inference สำหรับระบบแชทหรือ Agent",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
     "id": "hn_50655798",
     "timestamp": "2026-11-26T14:38:57.000Z",
     "score": 8,
@@ -2622,84 +2715,6 @@
     "summary_th": "การอัปเดตนโยบายการใช้งานของ Anthropic ที่แบนการใช้ Claude Code ในการ Reverse-engineer หรือสร้างเกมที่มีอยู่แล้วขึ้นมาใหม่ | ป้องกันความเสี่ยงทางกฎหมายและข้อพิพาทด้านลิขสิทธิ์ทรัพย์สินทางปัญญาจากการใช้งานโมเดลเขียนโค้ด | แจ้งเตือนให้นักพัฒนาและผู้ใช้ปรับแนวทางการทำ Prompt และหลีกเลี่ยง Use Case ที่สุ่มเสี่ยงต่อการถูกระงับสิทธิ์การใช้งาน API หรือเครื่องมือ",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lcmFsWV8wMFo4VUxkTkIzTlRpUlFsb1pNdVNldklzTERxdEFZejI3M2FVVkVxNGhZUnBLd0hCVktZeU4tUTBWclkybzdWc0Q5cUZNZTVKZVdZeUtCa3BRcHU5U04?oc=5",
     "tag": "Coding",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "gn_f8a70689fdfbc344",
-    "timestamp": "2026-11-01T15:31:18.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Model Release",
-    "title_th": "พบร่องรอยการหลุดของ Claude Mythos 5.5 บนเว็บไซต์ทางการของ Anthropic",
-    "summary_th": "คือโมเดลรุ่นใหม่จาก Anthropic ที่มุ่งเน้นงานด้านความปลอดภัยไซเบอร์และการวิจัยชีววิทยาโดยเฉพาะ | ดีกว่าเดิมด้วยความสามารถระดับสูงสุดในคลาสสำหรับการวิเคราะห์เชิงลึก | นำไปประยุกต์ใช้กับระบบป้องกันภัยคุกคามทางไซเบอร์อัตโนมัติขั้นสูงและการวิจัยเฉพาะทาง",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBoVnNCek5hWEVvV1RFdGMwNjNHUFJjVWNTY2xudFN1TEJvbzVoSzdFeUducmtfVUQ0SFZ4QzRzSUZKeDhvbWJEbnBOeXpMdUFfdDlvNldTdXlTVDNFam1QNVI3Zkw5QQ?oc=5",
-    "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_9cf60a11bd386766",
-    "timestamp": "2026-10-31T20:51:57.000Z",
-    "score": 8,
-    "vendor": "DeepSeek",
-    "category": "Dev Tool",
-    "title_th": "DeepSeek เปิดตัว dsh-superagent เฟรมเวิร์ก Multi-agent สำหรับจัดการ GitHub issues และ PR แบบคู่ขนาน",
-    "summary_th": "นี่คือเฟรมเวิร์ก AI Agent หลายตัวทำงานร่วมกันเพื่อจัดการ GitHub issues และ PR โดยอัตโนมัติ | ดีกว่าเดิมตรงที่ออกแบบมาให้ใช้มนุษย์คอยกำกับดูแลน้อยที่สุด แต่สร้างมูลค่าและทำงานได้รวดเร็วแบบคู่ขนาน | นำไปประยุกต์ใช้เป็นระบบ Automation ในกระบวนการ CI/CD หรือระบบตรวจแก้โค้ดอัตโนมัติในโปรเจกต์ขนาดใหญ่",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXNGtTcU5ZXzJqQmdWMXEtZlA2YWZWNlVLNzd6ZWh0VlR0ajdyR25HaTBydExxbDJ6V0tBT0hYRTZlVVdJRXcwNExqUjJWYzUzWm1tdktBVXFocTJr?oc=5",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50320599",
-    "timestamp": "2026-10-31T21:50:13.000Z",
-    "score": 5,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "การใส่ลายน้ำข้อความ AI (Watermarking) กับผลกระทบต่อคุณภาพผลลัพธ์",
-    "summary_th": "บทความวิเคราะห์ข้อแลกเปลี่ยนระหว่างการฝังลายน้ำเพื่อระบุข้อความที่สร้างโดย AI กับการลดลงของความแม่นยำและความเป็นธรรมชาติของโมเดล | ชี้ให้เห็นว่ากระบวนการ Watermarking ส่งผลกระทบเชิงลบต่อ Perplexity และคุณภาพข้อความอย่างไร | AI Engineer สามารถใช้อ้างอิงในการออกแบบระบบตรวจสอบ AI Text ให้สมดุลระหว่างความปลอดภัยและคุณภาพของระบบ",
-    "url": "https://blog.keyvan.net/p/ai-text-watermarking-and-quality",
-    "tag": "LLM",
-    "heat_score": 50,
-    "heat_level": 2
-  },
-  {
-    "id": "hn_50320255",
-    "timestamp": "2026-10-31T21:07:58.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic เริ่มออกมาตรการบล็อก Claude จากการทำ Reverse-Engineering วิดีโอเกม",
-    "summary_th": "นโยบายความปลอดภัยใหม่ของ Anthropic ที่จำกัดการใช้โมเดลวิเคราะห์และโคลนเกม | ช่วยป้องกันความเสี่ยงด้านลิขสิทธิ์และการนำ AI ไปใช้ในทางที่ผิด | วิศวกรต้องระมัดระวังการใช้ Prompt เกี่ยวกับการแกะโค้ดหรือสร้างเกมที่มีต้นแบบใกล้เคียง",
-    "url": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
-    "tag": "Coding",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "hn_50319358",
-    "timestamp": "2026-10-31T19:39:19.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic เข้มงวดแบนผู้ใช้ที่ใช้งานเกี่ยวข้องกับการฝึกโมเดลขนาดใหญ่",
-    "summary_th": "มาตรการตรวจสอบและระงับบัญชีผู้ใช้ที่ส่งคำขอเข้าข่ายการทำ SFT, RFT หรือช่วยเทรนโมเดลแข่งขัน | ป้องกันการนำโมเดลไป Distill หรือสร้างคู่แข่ง | นักพัฒนาต้องตรวจสอบการใช้งาน API ไม่ให้ละเมิด AUP ของแพลตฟอร์ม",
-    "url": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
-    "tag": "Coding",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "hn_50290652",
-    "timestamp": "2026-10-29T15:29:48.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "อนาคตของการตรวจสอบความถูกต้องอย่างเป็นทางการด้วย AI และ Lean",
-    "summary_th": "บทสัมภาษณ์ Leo de Moura ผู้สร้างภาษา Lean เกี่ยวกับการประยุกต์ใช้ AI ร่วมกับการพิสูจน์ทฤษฎีทางคณิตศาสตร์ | ช่วยให้การตรวจสอบโค้ดมีความแม่นยำระดับสูงและลดข้อผิดพลาดทางตรรกะได้ดีกว่าเดิม | นำไปประยุกต์ใช้กับการพัฒนาซอฟต์แวร์ที่ต้องการความปลอดภัยและความถูกต้องสูงสุด",
-    "url": "https://thedataexchange.media/leo-de-moura-lean-aws/",
-    "tag": "LLM",
     "heat_score": 60,
     "heat_level": 3
   }
