@@ -1,5 +1,72 @@
 [
   {
+    "id": "or_anthropic_claude-opus-5_6_batch",
+    "timestamp": "2026-12-21T18:22:39.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude Opus 5.6 รุ่นเรือธง",
+    "summary_th": "โมเดล AI เรือธงรุ่นใหม่จาก Anthropic เน้นงานซับซ้อน การเขียนโค้ด และ Agent ระยะยาว | ฉลาดขึ้นและมีความสามารถในการเขียนโค้ดกระโดดขึ้นอย่างมากในราคาเท่าเดิม | นำไปใช้พัฒนา AI Agent ขั้นสูงและระบบอัตโนมัติที่ต้องการความแม่นยำสูง",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6:batch",
+    "tag": "Agents",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 เป็นรุ่นต่อไปของโมเดลเรือธงจาก Anthropic ที่มุ่งเน้นการจัดการงานซับซ้อนและการเขียนโค้ดระดับสูง โดยมีการปรับปรุงความสามารถด้านเหตุคณิตศาสตร์และตรรกะการทำงานระยะยาว พร้อมรักษาความประหยัดด้านราคาไม่เปลี่ยนแปลงจากรุ่นก่อนหน้า ผลลัพธ์คือโมเดลที่ทำงานได้เร็วขึ้นและแม่นยำสูงเหมาะกับการสร้าง AI Agent ระดับพรีเมี่ยม",
+      "pros_cons": "ข้อดีหลักคือความสามารถในการเขียนโค้ดที่เพิ่มขึ้นอย่างมากโดยไม่ต้องเพิ่มค่าใช้จ่าย ทำให้เหมาะกับการพัฒนาระบบอัตโนมัติและ AI Agent ที่ต้องการความแม่นยำสูง ข้อจำกัดที่ควรระวังคืออาจต้องใช้ทรัพยากร GPU หรือเซิร์ฟเวอร์ที่มีประสิทธิภาพสูงเพื่อรองรับความต้องการในการประมวลผลขนาดใหญ่ รวมถึงการทดสอบประสิทธิภาพในสภาพแวดล้อมจริงยังคงเป็นสิ่งสำคัญ",
+      "actionable": "นักพัฒนา AI ควรทดลองใช้ Claude Opus 5.6 ในงานเขียนโค้ดหนัก เช่น การสร้างโปรแกรมอัตโนมัติหรือการประมวลผลข้อมูลเชิงซับซ้อน ผ่าน API ของ OpenRouter เพื่อประเมินความเร็วและความแม่นยำ นอกจากนี้ยังเหมาะกับการสร้าง AI Agent ระยะยาวที่ต้องการการตัดสินใจต่อเนื่อง โดยการผสานกับระบบจัดการ workflow เช่น LangChain หรือ Semantic Kernel เพื่อทดลองใช้กรณีใช้งานจริง"
+    }
+  },
+  {
+    "id": "or_anthropic_claude-sonnet-5_6_batch",
+    "timestamp": "2026-12-21T18:22:38.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Claude Sonnet 5.6 สำหรับงานโค้ดและงานทั่วไป",
+    "summary_th": "โมเดลระดับ Sonnet รุ่นใหม่สำหรับงานเขียนโค้ดปริมาณมากและงานความรู้ทั่วไป | ประสิทธิภาพสูงขึ้นในราคาต่อ Token เดิม | นำไปบูรณาการในระบบ Dev Tool และแอปพลิเคชันผู้ช่วยเขียนโค้ดประจำวัน",
+    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6:batch",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Claude Sonnet 5.6 อัปเกรดประสิทธิภาพการเขียนโค้ดและงานความรู้ทั่วไปอย่างมีนัยสำคัญ โดยเพิ่มความเร็วและความแม่นยำในราคาต่อ Token เดิม โมเดลนี้ถูกออกแบบมาเพื่อการบูรณาการที่ลื่นไหลกับ Dev Tool และแอปพลิเคชันผู้ช่วยเขียนโค้ด ทำให้เกิดประสิทธิภาพการทำงานเพิ่มขึ้นในวงจรพัฒนาซอฟต์แวร์",
+      "pros_cons": "ข้อดีหลักคือประสิทธิภาพการเขียนโค้ดที่ดียิ่งขึ้นพร้อมราคาที่คุ้มค่า และการบูรณาการที่ง่ายกับเครื่องมือพัฒนาซอฟต์แวร์ ข้อจำกัดคือยังคงเป็นระดับ Sonnet ทำให้อาจไม่ถึงระดับการแก้ปัญหาที่ซับซ้อนขั้นสูงเหมือน Opus และอาจต้องทดสอบเพิ่มเติมเกี่ยวกับการจัดการ Context Window ในแต่ละโดเมน",
+      "actionable": "สำหรับ AI Engineer สามารถทดลองใช้ Claude Sonnet 5.6 เพื่อเพิ่มความเร็วการสร้างโค้ดใน CI/CD Pipeline หรือใช้เป็นเบสโมเดลสำหรับ Agent เขียนโค้ดได้ แนะนำให้ทดสอบเปรียบเทียบกับรุ่นก่อนในงานเฉพาะทาง เช่น Debug, Refactor และงานวิเคราะห์ข้อมูลเพื่อวัดค่าใช้จ่ายและผลผลิตจริง ไอเดียต่อยอดคือการบูรณาที่กับระบบ prompt routing เพื่อสลับใช้ระหว่าง Sonnet กับ Opus ขึ้นอยู่กับความซับซ้อนของงาน"
+    }
+  },
+  {
+    "id": "hn_51012173",
+    "timestamp": "2026-12-22T19:47:35.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Research",
+    "title_th": "Google เจาะลึกเบื้องหลังการพาทีม Gemini กลับสู่แนวหน้า",
+    "summary_th": "บทความเผยแพร่กระบวนการ Post-training และเบื้องหลังความสำเร็จของ Google DeepMind ในการพัฒนา Gemini | แสดงให้เห็นเทคนิคและแนวทางปรับปรุงโมเดลให้แข่งขันได้ในระดับแนวหน้า | นำไปประยุกต์ใช้เป็นแนวทางในการทำ Post-training และ Fine-tune โมเดลเอง",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "เจาะลึกกระบวนการ Post-training ของ Gemini ที่ทำให้โมเดลแข่งขันได้ระดับแนวหน้า. DeepMind ใช้เทคนิคการปรับปรุงข้อมูลและรางวัล (reward modeling) เพื่อเพิ่มความแม่นยำและความสามารถในการ推理. การรวมกลยุทธ์ Fine-tune กับ Post-training ช่วยลดความล่าช้าและปรับปรุงประสิทธิภาพโดยรวม",
+      "pros_cons": "ข้อดี: ทำให้โมเดลมีประสิทธิภาพสูงขึ้นโดยไม่ต้องฝึกฝนจากศูนย์ลดต้นทุนการคำนวณได้อย่างมีนัยสำคัญ. ข้อจำกัด: การออกแบบรางวัลโมเดลและ post-training ต้องมีความเชี่ยชชาญสูงและข้อมูลคุณภาพสูงจึงจะเห็นผลลัพธ์ที่ดี. สิ่งต้องระวัง: อาจเกิด overfitting หรือความไม่สมดุลของโมเดล หากข้อมูลฝึกหัดไม่ครอบคลุมประเภทคำขอที่หลากหลาย",
+      "actionable": "เริ่มต้นด้วยการเก็บข้อมูลตัวอย่างที่หลากหลายและสร้างรางวัลโมเดลที่ชัดเจนสำหรับโปรเจกต์ของคุณ. ทดลองใช้ pipeline ผสมระหว่าง Supervised Fine-tuning กับ Reinforcement Learning from Human Feedback (RLHF) เพื่อปรับปรุงประสิทธิภาพ. วัดผลผ่านตัวชี้วัดที่เกี่ยวข้องกับงานเฉพาะก่อนปรับใช้จริงเพื่อให้แน่ใจว่าตรงกับ KPI ที่ต้องการ"
+    }
+  },
+  {
+    "id": "bsky_bafyreihznh7pn6zsohprghbdvtocqdcmvbhzrtu6splyxh6eiqlpwzsqf4",
+    "timestamp": "2026-12-15T19:00:08.732350+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Qwen4-35B-A3B โมเดลโอเพนซอร์สประมวลผลเร็วกว่าเดิม",
+    "summary_th": "โมเดลโอเพนซอร์สขนาด 3B active รองรับ Multimodal, บริบท 1M, สัญญาอนุญาต Apache 2.0 | ทำงานเร็วขึ้นกว่ารุ่นก่อนหน้าถึง 5 เท่าและประหยัดทรัพยากร | นำไปรันบน Local เพื่อทำระบบวิเคราะห์ภาพ วิดีโอ หรือแอปพลิเคชันที่ต้องการ Response เร็ว",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4q54a5gy22m",
+    "tag": "Open Source",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
     "id": "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview",
     "timestamp": "2026-12-16T13:27:53.000Z",
     "score": 8,
@@ -2672,58 +2739,6 @@
     "title_th": "Anthropic เปิดใช้งาน Message threads บน Messages API ในรูปแบบ Public Beta",
     "summary_th": "ฟีเจอร์เก็บบันทึกบทสนทนาบนฝั่ง Server ของ Claude API | ช่วยลดการส่งข้อมูลซ้ำซ้อนโดยส่งแค่ข้อความใหม่กับ Message ID เดิม ประหยัด Token และแบนด์วิดท์ | นำไปพัฒนาแชทบอทหรือแอปพลิเคชันสนทนาได้อย่างมีประสิทธิภาพและประหยัดต้นทุนยิ่งขึ้น",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52MUdub21DXzlPOUhCQU5qeGp0cnR3a3NpeDlhZ29ybVJTVEtxN21oQ0pQOTV1SXp1RHZ5RkNjVkRocEVaR21YOE4zV1psZlpHd050WWpMMTBQbnhySjg5Yg?oc=5",
-    "tag": "Coding",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50346350",
-    "timestamp": "2026-11-03T00:32:32.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Research",
-    "title_th": "รายงานความเสี่ยงเรื่องการขโมย API Key ของโมเดล AI สร้างความเสียหายมหาศาล",
-    "summary_th": "บทความวิเคราะห์ภัยคุกคามจากการขโมย API Key (LLM-jacking) จนทำให้บริษัทหนึ่งเสียค่าใช้จ่ายเกือบ 1 ล้านดอลลาร์ | แจ้งเตือนช่องโหว่ด้านความปลอดภัยและการตั้งค่าสิทธิ์ที่หละหลวม | นำไปใช้เป็นแนวทางตรวจสอบความปลอดภัยของระบบ จัดการ rate limit และตั้งค่า Alert แจ้งเตือนค่าใช้จ่ายที่ผิดปกติ",
-    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/",
-    "tag": "LLM",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_61728efd89f67938",
-    "timestamp": "2026-11-03T00:09:30.000Z",
-    "score": 6,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Pando: ระบบ Git Backend ใหม่สำหรับ Monorepo ช่วยเพิ่มความเร็วให้ AI Agents",
-    "summary_th": "แบ็คอัปสถาปัตยกรรม Git ตัวใหม่ที่ออกแบบมาเพื่อรองรับ Monorepo ขนาดใหญ่และภาระงานของ AI Agents | ลด Latency ตอน Push ลงได้ถึง 80% และรองรับข้อมูลมหาศาลโดยไม่ต้องเปลี่ยนวิธีใช้งานเดิม | นำไปศึกษาเพื่อปรับปรุงโครงสร้างพื้นฐานในการจัดการโค้ดโปรเจกต์ขนาดใหญ่ที่ใช้ AI ช่วยพัฒนา",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFdjZfcEVSVzRJMHBtV2xZYjZuN0pKdk5fallLaFBNOWtQdDBSQ184YTVtNDJLUFdDcDVZcFNza0oyejdELXA5YWVTdkRNdUZkU29UbFFGSi12MmFoTzRUOQ?oc=5",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "or_z-ai_glm-5_3-flashx-legal",
-    "timestamp": "2026-11-02T13:29:14.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Z.ai เปิดตัว GLM-5.3-FlashX-Legal โมเดล Multimodal เฉพาะทางด้านกฎหมาย",
-    "summary_th": "โมเดลปัญญาประดิษฐ์แบบ Multimodal (รองรับข้อความ รูปภาพ และวิดีโอ) ที่ผ่านการฝึกอบรมเพิ่มเติมและใช้เทคนิค Reinforcement Learning เฉพาะทางด้านกฎหมาย | ช่วยให้การวิเคราะห์และประมวลผลเอกสารทางกฎหมายมีความแม่นยำสูงกว่าโมเดลทั่วไป | นำไปประยุกต์ใช้สร้างระบบค้นหาเอกสารทางกฎหมายอัตโนมัติหรือผู้ช่วยทนายความอัจฉริยะ",
-    "url": "https://openrouter.ai/z-ai/glm-5.3-flashx-legal",
-    "tag": "Open Source",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_c892bb76f5234548",
-    "timestamp": "2026-11-01T20:09:49.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "ทริคใหม่ Claude Code ด้วยคำสั่ง ultrathink เพิ่มพลังประมวลผลระหว่างทำงาน",
-    "summary_th": "คือฟีเจอร์คำสั่งลับใน Claude Code ที่ช่วยเพิ่มระดับความพยายาม (effort) ของโมเดลขณะรันงานยากๆ | ดีกว่าเดิมยังไง ช่วยให้แก้โจทย์ที่ซับซ้อนขึ้นได้ทันทีโดยไม่ต้องเริ่ม Prompt ใหม่ | เอาไปใช้อะไรต่อได้ พิมพ์คำว่า ultrathink ลงในเทอร์มินัลเมื่อ Claude กำลังติดบั๊กหรือเจอโจทย์ยาก",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41cThTTUxtS0lMS2JMSHI2RmFyUV9KVHBRTmFjaWFIY21EUGFUeG83TXVrQVEtdjh3cE1PenZEVmJrQUN6T1M2TVlYNDVmcEdJallXdDVuT2JlcVVyVExXeg?oc=5",
     "tag": "Coding",
     "heat_score": 80,
     "heat_level": 4
