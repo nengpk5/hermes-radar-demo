@@ -1,5 +1,67 @@
 [
   {
+    "id": "hf_mistralai_NemoChonk-Flash-422B-A24B-Preview",
+    "timestamp": "2026-12-16T13:27:53.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Mistral เปิดตัวโมเดลพรีวิว NemoChonk-Flash ขนาดใหญ่ 422B",
+    "summary_th": "คือโมเดล multimodal ขนาดใหญ่รุ่นพรีวิวจาก Mistral รองรับงานรูปภาพและข้อความ | ดีกว่าเดิมด้วยสถาปัตยกรรมล้ำสมัยที่ให้ประสิทธิภาพสูงขึ้นในการประมวลผลข้อมูลหลายรูปแบบ | นำไปใช้พัฒนาแอปพลิเคชัน AI ระดับองค์กร งานวิจัย หรือรันบนโครงสร้างพื้นฐานประสิทธิภาพสูง",
+    "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "tag": "Open Source",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "NemoChonk-Flash 422B เป็นโมเดลพรีวิว multimodal จาก Mistral ที่รวมภาพและข้อความในสถาปัตยกรรมล้ำสมัย ทำให้ประสิทธิภาพในการประมวลผลข้อมูลหลายรูปแบบสูงกว่ารุ่นก่อนหน้า สถาปัตยกรรมใหม่ใช้การจำลองความเร็วและความจำที่เพิ่มขึ้น ลด latency ในการตอบคำถามแบบหลายโหมด รองรับการรันบนคลัสเตอร์ GPU ขนาดใหญ่เพื่อการฝึกและทดลองที่มีประสิทธิภาพ",
+      "pros_cons": "ข้อดีหลักคือขนาด 422B พร้อม multimodal ทำให้เหมาะกับการพัฒนาแอป AI องค์กร งานวิจัย และการรันบนโครงสร้างพื้นฐาน HPC ข้อเสียคือยังเป็น preview อาจมี bugs, ความเสถียรไม่แน่นอน, และต้องใช้ทรัพยากร GPU สูงทำให้ค่าใช้จ่ายสูง",
+      "actionable": "นักพัฒนาสามารถทดลองใช้งานผ่าน HuggingFace API หรือ Docker image แล้วทำ fine‑tuning บนชุดข้อมูลเฉพาะอุตสาหกรรม ใช้กรณีใช้งานเช่นระบบ RAG multi‑modal, การสรุปอัตโนมัติจากภาพและข้อความ, หรือการประเมินโมเดลบนคลัสเตอร์ GPU"
+    }
+  },
+  {
+    "id": "hf_apple_FLiTo",
+    "timestamp": "2026-12-14T20:22:01.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Apple ปล่อยโมเดล FLiTo สำหรับงานแปลงภาพเป็นโมเดล 3D",
+    "summary_th": "คือโมเดล AI โอเพนซอร์สจาก Apple ที่เชี่ยวชาญด้านการแปลงภาพ 2D ให้เป็นโมเดล 3D | ดีกว่าเดิมด้วยความแม่นยำสูงในการสร้างโครงสร้างสามมิติจากรูปภาพเดี่ยว | นำไปใช้ในงาน AR/VR, การออกแบบเกม และอุตสาหกรรมสร้างโมเดล 3D อัตโนมัติ",
+    "url": "https://huggingface.co/apple/FLiTo",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
+    "id": "hn_51008586",
+    "timestamp": "2026-12-22T15:58:09.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Research",
+    "title_th": "Mistral Discovery: นำ AI ระดับแนวหน้าสู่นักวิทยาศาสตร์",
+    "summary_th": "คือโครงการและเครื่องมือใหม่จาก Mistral ที่ออกแบบมาเพื่อช่วยเหลืองานวิจัยทางวิทยาศาสตร์ | ดีกว่าเดิมในการเชื่อมโยงโมเดลภาษาเข้ากับบริบทงานวิจัยเชิงลึกและข้อมูลเฉพาะทาง | นำไปประยุกต์ใช้เร่งความเร็วในการวิจัยทางวิทยาศาสตร์และการวิเคราะห์ข้อมูลทดลอง",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "tag": "LLM",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
+    "id": "hn_50999634",
+    "timestamp": "2026-12-22T00:09:39.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Anthropic เปิดตัว Claude 5.6 Sonnet และ Opus พร้อมระบบความปลอดภัยใหม่",
+    "summary_th": "คือการอัปเดตโมเดลเรือธงรุ่นล่าสุดจาก Anthropic ทั้ง Claude 5.6 Sonnet และ Opus | ดีกว่าเดิมในด้านความฉลาด การเขียนโค้ด และการทำความเข้าใจบริบทที่ซับซ้อนยิ่งขึ้น | นำไปใช้พัฒนา AI Agent ขั้นสูง งานพัฒนาซอฟต์แวร์ และระบบอัตโนมัติที่ต้องการความแม่นยำสูง",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "tag": "Agents",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "Claude 5.6 ยกระดับสถาปัตยกรรมเพื่อเพิ่ม Reasoning Capability และประสิทธิภาพในการเขียนโค้ดที่แม่นยำขึ้น พร้อมระบบ Security Layer ใหม่ที่ลดอัตรา Hallucination ในบริบทที่ซับซ้อน",
+      "pros_cons": "ข้อดีคือความสามารถด้าน Logic และ Coding ที่ก้าวกระโดด เหมาะสำหรับงาน Enterprise อย่างไรก็ตามควรระวังเรื่อง Latency ของรุ่น Opus และการจัดการ Token Cost เมื่อใช้ Context Window ขนาดใหญ่ใน Production",
+      "actionable": "แนะนำให้ทดลองสร้าง Autonomous AI Agents สำหรับ Software Engineering Workflow หรือระบบวิเคราะห์เอกสารทางกฎหมายที่มีความซับซ้อนสูง โดยเน้นการใช้ Prompt Chaining เพื่อทดสอบขีดจำกัดของ Reasoning รุ่นใหม่"
+    }
+  },
+  {
     "id": "or_openai_gpt-6_2-cyber",
     "timestamp": "2026-12-21T21:25:42.000Z",
     "score": 8,
@@ -2665,57 +2727,5 @@
     "tag": "Coding",
     "heat_score": 80,
     "heat_level": 4
-  },
-  {
-    "id": "hf_speridlabs_idol",
-    "timestamp": "2026-10-28T15:55:17.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "speridlabs/idol โมเดลแปลงภาพ 2D เป็น 3D กำลังมาแรงบน Hugging Face",
-    "summary_th": "โมเดล Open-source ตระกูล Image-to-3D สำหรับสร้างโมเดล 3 มิติจากภาพนิ่ง 2D เพียงภาพเดียว | ช่วยลดความซับซ้อนและเวลาในการปั้นโมเดล 3D แบบ manual ให้ได้ผลลัพธ์รวดเร็วและแม่นยำยิ่งขึ้น | นำไปต่อยอดใน Generative 3D pipeline สำหรับงานพัฒนาเกม, AR/VR, และ E-commerce product visualization ได้ทันที",
-    "url": "https://huggingface.co/speridlabs/idol",
-    "tag": "Open Source",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "gn_3bcaee3d0ca29053",
-    "timestamp": "2026-11-01T18:23:52.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "การประยุกต์ใช้ Claude Code สั่งตัดต่อวิดีโออัตโนมัติผ่าน Command Line",
-    "summary_th": "เคสตัวอย่างการใช้ Claude Code เป็น Autonomous Agent ควบคุมการตัดต่อไฟล์วิดีโอดิบให้กลายเป็น Vlog สำเร็จรูปได้โดยตรง | ช่วยเขียนสคริปต์ ถอดเสียง และตัดต่อเรียงฟุตเทจตามสั่งอัตโนมัติผ่าน CLI โดยแทบไม่ต้องเปิดโปรแกรมตัดต่อแบบเดิม | AI Engineer สามารถนำ workflow นี้ไปต่อยอดทำ Automated Video Processing Agent หรือ Pipeline งานมัลติมีเดียได้",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1abmpaemNnVGpxaEVqSHU1c3RxbUZ1QjMyRHBoYnpjU3lvRllNaldna01xSzRDNktYMkcwSFBqMjFTYnl0aDkyd2R6bkpYaUJ3TkpwMHBiVlBKY3NFdXc?oc=5",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "gn_153b5c9a4015601b",
-    "timestamp": "2026-11-01T14:51:16.000Z",
-    "score": 8,
-    "vendor": "DeepSeek",
-    "category": "Dev Tool",
-    "title_th": "DeepSeek เปิดตัวโปรโตไทป์ Super-agent แบบโอเพนซอร์ส กระจายงานขนานลดเวลาเสร็จสิ้นลงครึ่งหนึ่ง",
-    "summary_th": "สถาปัตยกรรมต้นแบบ Super-agent จาก DeepSeek ที่ใช้ Router รับคำสั่งและส่งต่อให้ Worker ทำงานคู่ขนานแบบแยกส่วนผ่าน GitHub events | ช่วยลดค่าความหน่วง P95 จาก 29.5 นาทีเหลือเพียง 15.7 นาทีในการทดสอบจริง | AI Engineer สามารถนำแพทเทิร์นนี้ไปปรับใช้สร้างระบบ Multi-agent อัตโนมัติสำหรับจัดการ Issue และโค้ดบน GitHub ในระดับโปรดักชัน",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhYndmWHlWSmtJOHFnamFRWnRfOFlucVdxczg0M0RsMTZNdlRSRlhjblBlZFRtWTRQdS1SazBfMnBTMjh5QTVOdG1UVlM1RnMzWm9rNXB3Vm1zbWhvdTNYUmxB?oc=5",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_1a27595d63f67397",
-    "timestamp": "2026-11-01T19:37:54.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic สั่งห้ามใช้ Claude Code ทำวิศวกรรมย้อนกลับเพื่อลอกเลียนแบบวิดีโอเกม",
-    "summary_th": "การอัปเดตนโยบายการใช้งานของ Anthropic ที่แบนการใช้ Claude Code ในการ Reverse-engineer หรือสร้างเกมที่มีอยู่แล้วขึ้นมาใหม่ | ป้องกันความเสี่ยงทางกฎหมายและข้อพิพาทด้านลิขสิทธิ์ทรัพย์สินทางปัญญาจากการใช้งานโมเดลเขียนโค้ด | แจ้งเตือนให้นักพัฒนาและผู้ใช้ปรับแนวทางการทำ Prompt และหลีกเลี่ยง Use Case ที่สุ่มเสี่ยงต่อการถูกระงับสิทธิ์การใช้งาน API หรือเครื่องมือ",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lcmFsWV8wMFo4VUxkTkIzTlRpUlFsb1pNdVNldklzTERxdEFZejI3M2FVVkVxNGhZUnBLd0hCVktZeU4tUTBWclkybzdWc0Q5cUZNZTVKZVdZeUtCa3BRcHU5U04?oc=5",
-    "tag": "Coding",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
