@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-22T14:35:04.872Z",
-  "date_th": "22 ธ.ค. 2569",
-  "headline_th": "อัปเดตโมเดลธงรุ่นใหม่ครบครัน: Anthropic Claude Opus 5.6, Google Gemini Helium และ OpenAI GPT-6.2 Cyber ขยายขีดความสามารถสำหรับวิศวกร AI",
-  "trend_th": "โมเดลระดับธงรุ่นใหม่เพิ่มความสามารถด้านการเขียนโค้ด การเป็น Agent และมัลติมอดัลในราคาเท่าเดิม รวมถึงความปลอดภัยซอฟต์แวร์ ล้วนเป็นโอกาสสำคัญสำหรับวิศวกร AI ที่ต้องสร้างระบบที่ทันสมัยและปลอดภัย",
+  "generated_at": "2026-12-23T06:27:29.595Z",
+  "date_th": "23 ธ.ค. 2569",
+  "headline_th": "Anthropic และ OpenAI ปล่อยหมัดเด็ดอัปเดตโมเดลเรือธงและโมเดลเฉพาะทางรับปีใหม่",
+  "trend_th": "วงการ AI กำลังก้าวสู่ยุคของการใช้โมเดลเฉพาะทางขั้นสูง (Domain-specific Models) ควบคู่กับความสามารถ Multimodal ที่ทรงพลังยิ่งขึ้น เพื่อตอบโจทย์งานเฉพาะด้าน เช่น วิศวกรรม การเงิน และความปลอดภัยไซเบอร์",
   "top_stories": [
     {
-      "title_th": "Anthropic เปิดตัว Claude Opus 5.6 ยกระดับความสามารถในการเขียนโค้ดและเอเจนต์",
-      "why_it_matters": "โมเดลธงดาวรุ่นใหม่เพิ่มความสามารถทางการเขียนโค้ดและเหตุผลแบบ Long-horizon อย่างมีนัยสำคัญในราคาเดิม เหมาะสำหรับการสร้าง AI Agent ที่ทำงานต่อเนื่อง",
+      "title_th": "Anthropic เปิดตัว Claude 5.6 Sonnet และ Opus พร้อมระบบความปลอดภัยใหม่",
+      "why_it_matters": "วิศวกร AI สามารถนำไปอัปเกรดระบบ AI Agent และงานพัฒนาซอฟต์แวร์ที่ต้องการความแม่นยำสูง รวมถึงความสามารถด้านวิดีโอและฟิสิกส์ที่ดีเยี่ยม",
       "vendor": "Anthropic",
-      "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
-      "title_th": "Google เปิดตัวตระกูลโมเดล Gemini Helium รุ่นใหม่ล่าสุด",
-      "why_it_matters": "อัปเกรดจากรุ่น Hydrogen เพิ่มความสามารถ Multimodal ครบครัน ทั้งข้อความ ภาพ เสียง และวิดีโอ พร้อมเชื่อม Real-time Search และ Function calling สำหรับแอปพลิเคชัน Agent จริงจัง",
-      "vendor": "Google",
-      "url": "https://openrouter.ai/~google/gemini-helium-latest"
+      "title_th": "ChatGPT for Financial Services อัปเดตใหญ่ด้วย GPT-6.3 Astra",
+      "why_it_matters": "เปิดโอกาสให้นักพัฒนาและองค์กรนำความสามารถเชิงเหตุผลด้านการเงินขั้นสูงไปสร้างแอปพลิเคชันวิเคราะห์การลงทุนระดับองค์กรได้อย่างแม่นยำ",
+      "vendor": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ3lTeTZQcmpUWFVqTUFNSGRLMjhBTjVoS2JDYnVYdW1fdU5YMkJMbGRuQnh2YlF2d3p3Snc3MDBWLUhyZ0p4MVpyS0lqeXhEeUJLMXNqSFZjblk?oc=5"
     },
     {
       "title_th": "OpenAI เปิดตัว GPT-6.2 Cyber โมเดลเฉพาะทางด้านความปลอดภัยไซเบอร์",
-      "why_it_matters": "โมเดลเน้นวิเคราะห์รักษาความปลอดภัยทางไซเบอร์ อัตโนมัติได้ทั้งการตรวจจับ เขียนแพตช์ และตรวจสอบช่องโหว่ มุ่งไปสู่ระบบซอฟต์แวร์ที่ปลอดภัยด้วยตัวเอง",
+      "why_it_matters": "เป็นเครื่องมือสำคัญสำหรับวิศวกร Security ในการนำไปสร้างระบบตรวจสอบช่องโหว่ วิเคราะห์โค้ด และเขียนแพตช์รักษาความปลอดภัยแบบอัตโนมัติ",
       "vendor": "OpenAI",
       "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
     }
   ],
-  "model_used": "nvidia/nemotron-3.5-lightning:free"
+  "model_used": "gemini-3.5-flash-lite"
 }
