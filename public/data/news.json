@@ -1,5 +1,98 @@
 [
   {
+    "id": "bsky_bafyreibhe6k5jpujspm6sl6fij3j7onfi74vcuwivn3fm2kkcfnfl6sxvi",
+    "timestamp": "2026-12-15T16:30:07.047773+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Black Forest Labs เข้าซื้อกิจการบริษัทหุ่นยนต์ พร้อมเปิดตัว FLUX-mimic และ FLUX 3.1 Video",
+    "summary_th": "โมเดล Action Model สำหรับหุ่นยนต์ที่สร้างต่อยอดมาจากโมเดลวิดีโอ FLUX | ช่วยผสานขีดความสามารถด้านการมองเห็นเข้ากับระบบควบคุมหุ่นยนต์ได้อย่างแม่นยำ | นำไปพัฒนาหุ่นยนต์อัจฉริยะที่เข้าใจคำสั่งและสภาพแวดล้อมผ่านวิดีโอ",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4pupxkbyz2u",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "FLUX-mimic และ FLUX 3.1 Video ต่อยอดจากสถาปัตยกรรมโมเดลวิดีโอเดิมเพื่อแปลงเป็น Action Model สำหรับหุ่นยนต์โดยเฉพาะ ช่วยผสานความเข้าใจด้านการมองเห็นเข้ากับระบบควบคุมการเคลื่อนไหวได้อย่างแม่นยำสูง นับเป็นการขยายขีดความสามารถของ Foundation Model สู่โลกกายภาพ (Physical AI)",
+      "pros_cons": "ข้อดีคือช่วยให้หุ่นยนต์เข้าใจคำสั่งและสภาพแวดล้อมรอบตัวผ่านวิดีโอได้ดีขึ้นอย่างก้าวกระโดด แต่ข้อจำกัดคือความต้องการทรัพยากรประมวลผลสูงมากในระดับ Edge Device และต้องระวังเรื่อง Latency ในการตอบสนองแบบ Real-time บน Production",
+      "actionable": "นักพัฒนาสามารถนำโมเดลนี้ไปทดลองสร้าง Pipeline สำหรับจำลองพฤติกรรมหุ่นยนต์ (Robot Simulation) หรือต่อยอดใน Use Case ด้านระบบอัตโนมัติที่ต้องการความเข้าใจเชิงภาพและการวางแผนขั้นสูง โดยควรทดสอบความหน่วงและปรับแต่งโมเดลให้เข้ากับฮาร์ดแวร์เป้าหมายก่อนใช้งานจริง"
+    }
+  },
+  {
+    "id": "bsky_bafyreifx4qhkxue2dckesrkbiodsthteij54ckpcmr2hnlmzimigydlgle",
+    "timestamp": "2026-12-15T00:00:05.150381+00:00",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Ideogram เปิดตัว Ideogram 4.6 Dev ขนาด 9.3B รองรับการสร้างและแก้ไขภาพหลายรอบ",
+    "summary_th": "โมเดล Open Weights ขนาด 9.3B ที่รันบน GPU ขนาด 24GB ได้สบาย รองรับการแก้ไขภาพต่อเนื่องหลายรอบ | ขนาดเล็กแต่ประสิทธิภาพสูงและปรับแต่งได้ดี | นำมาใช้รันโมเดลสร้างภาพและแก้ไขภาพเชิงลึกบนเซิร์ฟเวอร์ส่วนตัว",
+    "url": "https://bsky.app/profile/altryne.bsky.social/post/3n4o5fnftmd2n",
+    "tag": "Open Source",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Ideogram 4.6 Dev ขนาด 9.3B พารามิเตอร์เปิดตัวแล้ว ทำงานราบคุณบน GPU 24GB โดยไม่ต้องปรับตั้งค่าที่ซับซ้อน รองรับการแก้ไขภาพหลายรอบ (multi-round editing) ได้อย่างต่อเนื่อง เหมาะสำหรับเวิร์กโฟลว์สร้างและปรับปรุงภาพเชิงลึก",
+      "pros_cons": "ข้อดี: ขนาดเบา รันได้บนฮาร์ดแวร์กลาง (24GPU) ประหยัดค่าใช้จ่าย ประสิทธิภาพสูงกว่าโมเดลขนาดใหญ่ และเปิดให้เข้าถึงโค้ดสำหรับปรับแต่งตามต้องการ ข้อจำกัด/สิ่งควรระวัง: ฟีเจอร์อาจยังไม่ครบครันเท่าที่โมเดลธุรกิจขนาดใหญ่ และความแม่นยำในบางกรณีอาจยังไม่ถึงขีดสุดของโมเดลขนาด 30B+ ยังต้องทดสอบการขยายผลบนเวิร์กโฟลว์ Production ที่หนักดั่ง",
+      "actionable": "ทดลองรันโมเดลบนเครื่องของคุณเองด้วย GPU รุ่น RTX 3090/4090 หรือเทียบเท่า เพื่อทดสอบความสามารถในการแก้ไขภาพหลายรอบ ใช้เป็นพื้นฐานสำหรับสร้างพื้นที่ทำงานอัตโนมัติ (workflow) สำหรับแก้ไขภาพเชิงลึกแบบซ้ำซ้อนด้วยโค้ดเปิด สำรอง IDE หรือ API ติดต่อกับโมเดลเพื่อพัฒนาตัวช่วยสร้างภาพที่ปรับแต่งได้ตามธีมเฉพาะทาง"
+    }
+  },
+  {
+    "id": "bsky_bafyreibs7caowqkybdswatbweixnzparul46bpo3oqubbbflliefjyenta",
+    "timestamp": "2026-12-21T23:50:37.414Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "รีวิว Claude Opus และ Sonnet 5.6: ความสามารถด้านวิดีโอทัดเทียมคู่แข่ง",
+    "summary_th": "การอัปเดตโมเดลเรือธง Claude Opus และ Sonnet 5.6 ที่มีความสามารถด้านการสร้างวิดีโอทัดเทียม GPT-6.3 | ประสิทธิภาพสูงขึ้นพร้อมความเข้าใจเชิงฟิสิกส์ที่ดีเยี่ยม | นำไปใช้สร้างแอปพลิเคชันที่ต้องการสื่อผสมและการจำลองภาพเคลื่อนไหวซับซ้อน",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+    "tag": "LLM",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 และ Sonnet 5.6 อัปเกรดความสามารถสร้างวิดีโอให้ทัดเทียม GPT-6.3 พร้อมความเข้าใจเชิงฟิสิกส์ที่ลึกซึ้งกว่า. โครงสรucture multimodal ถูกปรับให้ประมวลผลภาพเคลื่อนไหวและข้อมูลพร้อมกันได้อย่างมีประสิทธิภาพ",
+      "pros_cons": "ข้อดีหลักคือความสามารถวิดีโอระดับท็อปที่เทียบเท่โมเดลธงดำรง และประสิทธิภาพการคำนวณที่เพิ่มขึ้นทำให้สร้างเนื้อหาได้รวดเร็วขึ้น. ส่วนข้อจำกัดคือต้นทุน API ที่สูงกว่ารุ่นก่อน และความจำเป็นในการทดสอบความปลอดภัยของเนื้อหาที่สร้างขึ้นก่อนใช้งานจริง",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นทดลองใช้ API เหล่านี้สำหรับแอปสรวิดีโออัตโนมัติ การจำลองฟิสิกส์ หรือแอปช่วยสอนได้ทันที. แนะนำให้สร้าง pipeline รวบรวมข้อมูล multimodal มาทดลอง fine-tuning หรือ RAG เพิ่มความเฉพาะเจาะจน์ และต้องตั้งค่าตรวจสอบความปลอดภัยก่อนการ deploy"
+    }
+  },
+  {
+    "id": "gn_95b86b88b18d36bc",
+    "timestamp": "2026-12-22T22:08:44.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude 3D Builds เปิดให้ทดลองใช้งานแบบ Beta แล้ว",
+    "summary_th": "เครื่องมือแปลงคำบรรยายข้อความให้เป็นโมเดล 3 มิติพร้อมระบบจำลองการทำงานและพิมพ์ชิ้นงาน | ช่วยให้การออกแบบวัตถุกรณีเชิงกลไกทำได้รวดเร็วผ่าน AI | นำไปใช้สร้างและทดสอบต้นแบบชิ้นงานทางวิศวกรรมหรือของเล่นกลไกได้อย่างรวดเร็ว",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FcWstdDBqX3FuNldZbk15MlhfQ3RHOEtkVm95dFlhUFliMDByUUtuOWE3M0JDUU9oN2RaTTRGa2dQZ0xhb0FTR3B6MHRINWtXQ0J6WlFXeDM1bm5xSUE?oc=5",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
+    "id": "gn_8a081459eb101bad",
+    "timestamp": "2026-12-22T20:02:55.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "ChatGPT for Financial Services อัปเดตใหญ่ด้วย GPT-6.3 Astra",
+    "summary_th": "ชุดเครื่องมือวิเคราะห์การเงินที่ขับเคลื่อนด้วย GPT-6.3 Astra พร้อมระบบค้นหาข้อมูลเชิงลึกและ Company Screeners | มีความสามารถด้านเหตุผลทางการเงินที่แม่นยำและเข้าถึงข้อมูลเชิงลึกได้ดีขึ้น | นำไปใช้ทำวิเคราะห์การลงทุนและงานวิจัยด้านการเงินระดับองค์กร",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ3lTeTZQcmpUWFVqTUFNSGRLMjhBTjVoS2JDYnVYdW1fdU5YMkJMbGRuQnh2YlF2d3p3Snc3MDBWLUhyZ0p4MVpyS0lqeXhEeUJLMXNqSFZjblk?oc=5",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
+    "id": "gn_d9e6ff3ccba5fe8e",
+    "timestamp": "2026-12-22T22:01:14.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI เปิดตัว GPT-Ada โมเดลตัวแรกในโครงการ Voyager สำหรับพัฒนาเกม",
+    "summary_th": "โมเดลปัญญาประดิษฐ์เฉพาะทางที่ออกแบบมาเพื่อการพัฒนาเกมโดยเฉพาะ สร้างต้นแบบเกมเสร็จได้ภายในเวลาไม่กี่สัปดาห์ | ช่วยลดเวลาในการเขียนโค้ดและสร้างโปรโตไทป์ทำให้ทดลองไอเดียใหม่ๆ ได้เร็วขึ้น | นำไปใช้เร่งความเร็วในการพัฒนาเกมและทดลองแนวคิดเชิงสร้างสรรค์แบบคู่ขนาน",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Hd05wN3ZPSHlUQ1hXNTVxY09nQTAwVnFZbmtHSTV0YU5tV2JheURNMFk1Q1F0NHA3dDl1OVBSbk04Qy1CdUdJaVVpa05vSHdlNDRidVhLUXhMVUU?oc=5",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
     "id": "or_anthropic_claude-opus-5_6_batch",
     "timestamp": "2026-12-21T18:22:39.000Z",
     "score": 9,
@@ -2662,84 +2755,6 @@
     "summary_th": "งานวิจัยใหม่จาก Anthropic ที่นำเทคนิคคริปโตกราฟิกมาใช้ยืนยันที่มาของคำตอบจากโมเดล LLM | ช่วยให้ตรวจสอบได้อย่างแม่นยำว่าคำตอบนั้นมาจากโมเดล AI ที่กำหนดจริงหรือไม่ ป้องกันการปลอมแปลง | นำไปใช้สร้างระบบตรวจสอบความน่าเชื่อถือและความปลอดภัยในแอปพลิเคชันระดับองค์กรได้",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSk9YdFBHdlhoSHZTMDlNQm1lSlNTN01fSmtEcVlsRzYzUDc4QkxfNUdxRzk4U1l0d0JUSExscURhRFVpLXRuV0M5eW5GMklyT2ttb1ZRU1Y1dFhBakFhZHVB?oc=5",
     "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_1bc75626d6732056",
-    "timestamp": "2026-11-03T18:09:42.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude รองรับระบบ Auto-connect ปลั๊กอินผ่าน MCP Servers ที่เชื่อถือได้",
-    "summary_th": "ฟีเจอร์ใหม่ที่อนุญาตให้เชื่อมต่อปลั๊กอินและ MCP Servers อัตโนมัติเมื่อเข้าสู่ระบบ Claude โดยไม่ต้องกดขออนุญาตซ้ำซ้อน | ช่วยลดขั้นตอนยุ่งยากและทำให้ผู้ใช้เริ่มใช้งานเครื่องมือเสริมได้ทันที | นำไปใช้พัฒนาปลั๊กอินหรือ MCP สำหรับ Claude ให้เชื่อมต่อกับผู้ใช้งานได้อย่างราบรื่นไรรอยต่อ",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWG5Yc3JBbU53LVNUcVBidkNrNDA2eko3S25ZOU9VbW9HNGhFa3h3Zi04YXFlZUN4T3lLV053RTdSVkdaQUJiWG9TeXdnTUd4Z0pxUlpyRkllX3h1VmNsZA?oc=5",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hf_LiquidAI_LFM3-Omni-2B",
-    "timestamp": "2026-10-21T16:58:40.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "LiquidAI เปิดตัว LFM3-Omni-2B โมเดล Any-to-Any ขนาด 2B",
-    "summary_th": "โมเดลปัญญาประดิษฐ์แบบ Any-to-Any รองรับหลายโมดัลในขนาดกะทัดรัดเพียง 2 พันล้านพารามิเตอร์ ทำงานได้เร็ซและประหยัดทรัพยากรมากขึ้น เหมาะสำหรับนำไปพัฒนาแอปพลิเคชัน Edge AI หรือระบบมัลติมีเดียแบบเรียลไทม์",
-    "url": "https://huggingface.co/LiquidAI/LFM3-Omni-2B",
-    "tag": "Open Source",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50351111",
-    "timestamp": "2026-11-03T12:21:17.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "บทวิเคราะห์ตีแผ่ความเข้าใจผิดเรื่อง Astra อ่านและเขียน Weights ของ Qwen",
-    "summary_th": "บทความวิเคราะห์เจาะลึกที่ออกมาแก้ความเข้าใจผิดเกี่ยวกับการปรับแต่งน้ำหนัก (Weights) ของโมเดล Qwen โดย Astra ช่วยให้เข้าใจกลไกภายในของโมเดลภาษาได้ถูกต้องชัดเจนยิ่งขึ้น นำไปประยุกต์ใช้เป็นแนวทางในการศึกษาการปรับจูนโมเดลขั้นสูง",
-    "url": "https://honnibal.dev/blog/astra-read-write-misleading",
-    "tag": "LLM",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "hn_50353468",
-    "timestamp": "2026-11-03T15:48:35.000Z",
-    "score": 5,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "รวมบันทึกเชิงโต้ตอบเกี่ยวกับ RLHF, Attention, LoRA และ LLM Evals",
-    "summary_th": "เว็บรวมคอนเซปต์และโน้ตแบบอินเทอร์แอกทีฟสำหรับศึกษาหลักการสร้าง AI ช่วยให้เข้าใจกลไกเชิงลึกได้ง่ายผ่านภาพและตัวอย่าง นำไปใช้ทบทวนความรู้และปูพื้นฐานสำคัญก่อนลงมือพัฒนาหรือ fine-tune โมเดลภาษา",
-    "url": "https://concepts.laxmena.com/",
-    "tag": "Coding",
-    "heat_score": 50,
-    "heat_level": 2
-  },
-  {
-    "id": "gn_24164c753cfa2f26",
-    "timestamp": "2026-11-03T05:14:12.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic ปล่อย FlashProve ไลบรารีโอเพนซอร์สเพื่อการอนุมานแบบ Provable Inference",
-    "summary_th": "ไลบรารีโอเพนซอร์สช่วยตรวจสอบความถูกต้องของการอนุมานโมเดลขนาดใหญ่อย่าง Llama 4 Maverick ได้ดียิ่งขึ้น เพิ่มความน่าเชื่อถือและความปลอดภัยให้กับผลลัพธ์ของโมเดล นำไปใช้ผสานกับระบบ AI Production ที่ต้องการความแม่นยำสูง",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12V2tVSkxqREkzTjZhamZCZ19BT0NCTlo4WTMtNlZKd3dxdkptTHM1dE1ZblZTSlF0RmVMNF9jNzQ0THZ2cEh3cVlWM09Za2lacjdGWl96ODNSZw?oc=5",
-    "tag": "Coding",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_04d541e5e028b6dd",
-    "timestamp": "2026-11-02T19:06:08.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Anthropic เปิดใช้งาน Message threads บน Messages API ในรูปแบบ Public Beta",
-    "summary_th": "ฟีเจอร์เก็บบันทึกบทสนทนาบนฝั่ง Server ของ Claude API | ช่วยลดการส่งข้อมูลซ้ำซ้อนโดยส่งแค่ข้อความใหม่กับ Message ID เดิม ประหยัด Token และแบนด์วิดท์ | นำไปพัฒนาแชทบอทหรือแอปพลิเคชันสนทนาได้อย่างมีประสิทธิภาพและประหยัดต้นทุนยิ่งขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52MUdub21DXzlPOUhCQU5qeGp0cnR3a3NpeDlhZ29ybVJTVEtxN21oQ0pQOTV1SXp1RHZ5RkNjVkRocEVaR21YOE4zV1psZlpHd050WWpMMTBQbnhySjg5Yg?oc=5",
-    "tag": "Coding",
     "heat_score": 80,
     "heat_level": 4
   }
