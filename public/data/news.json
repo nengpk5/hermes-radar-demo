@@ -1,5 +1,72 @@
 [
   {
+    "id": "hn_51019266",
+    "timestamp": "2026-12-23T06:40:37.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "การประเมินอิสระด้านระบบควบคุมและตรวจสอบ Agent ของ Anthropic",
+    "summary_th": "รายงานวิจัยการทดสอบความปลอดภัยของ AI Agent ในการเข้าถึงโค้ดเบสและระบบควบคุม | ช่วยให้เข้าใจช่องโหว่และการป้องกันการแทรกแซงจาก AI | นำไปปรับใช้เพื่อออกแบบระบบความปลอดภัย (Guardrails) สำหรับ Agent ในองค์กร",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "รายงานการทดสอบอิสระของ Anthropic Agent ชี้ให้เห็นขอบเขตความสามารถในการเข้าถึงโค้ดเบสและระบบควบคุม การทดสอบใช้วิธีการแทรกแซงเชิงรุกเพื่อค้นหาช่องโหว่ด้านความปลอดภัยของ AI Agent ผลลัพธ์ช่วยให้เห็นภาพรวมเกี่ยวกับการออกแบบกลไกป้องกันที่จำเป็นสำหรับระบบอัตโนมัติ",
+      "pros_cons": "ข้อดีคือการได้ข้อมูลเชิงลึกสำหรับสร้างระบบ Guardrails ที่ชัดเจนและตรวจสอบได้ในองค์กร ข้อจำกัดคือผลลัพธ์อาจเปลี่ยนแปลงไปตามการอัปเดตรุ่นโมเดลและขนาดโค้ดเบสที่ซับซ้อน จึงจำเป็นต้องมีการทดสอบรอบซ้ำและประเมินผลก่อนนำไปใช้งานจริงใน Production",
+      "actionable": "นักพัฒนาควรใช้ผลการทดสอบเป็นเบสไลน์สำหรับกำหนดขอบเขตสิทธิ์และกลไกจำกัดการทำงานของ Agent รวมระบบตรวจสอบพฤติกรรมเข้าไปกับ Pipeline CI/CD เพื่อตรวจจับการเปลี่ยนแปลงก่อนการ Deploy จำลองสถานการณ์การแทรกแซงและปรับปรุงกลไกป้องกันก่อนวางระบบลง Production จริง"
+    }
+  },
+  {
+    "id": "gn_765c5be4aa3b9989",
+    "timestamp": "2026-12-22T16:10:00.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude เปิดตัวฟีเจอร์บันทึกการเข้าสู่ระบบ (Login) สำหรับงานอัตโนมัติ",
+    "summary_th": "ฟีเจอร์ให้ Claude จดจำการล็อกอินเว็บไซต์เพื่อทำงานต่อเนื่องได้โดยไม่ต้องกรอกใหม่ | ช่วยลดขั้นตอนการทำงานซ้ำซ้อนและเพิ่มความสามารถให้ Agent ทำงานข้ามแพลตฟอร์มได้จริง | ใช้พัฒนา AI Agent ที่ต้องโต้ตอบกับระบบภายนอกที่ต้องมีการยืนยันตัวตน",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52WVJyRTZTZEVJaFBzaWFXNWlqcjg5WlA3eUxBdlYzTUNFcjhzZkxjdDc2UkNBa0R0TE5fUDgwTUZmNy1IRWJiQlM2RDVyZnNubk5wc0ZqcU1CaDI4NGc?oc=5",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "คลอดฟีเจอร์จดจำการล็อกอินเว็บไซต์ ทำให้ Agent ทำงานต่อเนื่องโดยไม่ต้องกรอกใหม่. ช่วยลดขั้นตอนทำงานซ้ำซ้อนและเพิ่มความสามารถข้ามแพลตฟอร์ม",
+      "pros_cons": "ข้อดีลดความซ้ำซ้อนของการกรอก credential เพิ่มความน่าเชื่อถือของ Agent ข้ามไซต์. แต่ข้อจำกัดคือขึ้นอยู่กับบริการคลาวด์ของ Anthropic และต้องจัดการความเสี่ยงด้านความเป็นส่วนตัวของข้อมูลการล็อกอิน",
+      "actionable": "พัฒนา AI Agent ร่วมกับ Claude และ Playwright เพื่อให้รัน workflow ล็อกอินอัตโนมัติบนเว็บแอปที่ต้องการ authentication. ทดสอบการรักษา session ข้ามรอบการสนทนา ก่อน Deploy ลง Production พร้อมตั้งค่า encryption credential ผ่าน API Keys"
+    }
+  },
+  {
+    "id": "gn_3e473095d2cb9bae",
+    "timestamp": "2026-12-22T22:10:55.000Z",
+    "score": 9,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek V4.1 Flash 1214 พร้อมใช้งานผ่าน API แล้ว",
+    "summary_th": "โมเดลรุ่นใหม่ที่เน้นความเร็วและประหยัดต้นทุนสูงกว่าเดิมถึง 34 เท่า | ให้ประสิทธิภาพสูงในราคาที่ถูกลงมากเมื่อเทียบกับโมเดลขนาดใหญ่ | เหมาะสำหรับนำไปใช้ในงาน Production ที่ต้องการความเร็วสูงและจำกัดงบประมาณ",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aemw5eVBXUko4NjdxS3NyUkpGd0dhZlZ4TGliQzlCTExWYVlMZFNsTW03X0dWTG5PUjlMN1NwT0Y1Y2R3WmI5aU5pc3dvY3Fkd0lNNzNfR3FHbmhFb2FNRC05cnZ6VmM?oc=5",
+    "tag": "LLM",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "DeepSeek V4.1 Flash 1214 เป็นการอัปเดตสถาปัตยกรรมที่เน้นเพิ่มความเร็วในการประมวลผลและการอนุมาน (Inference) ให้สูงขึ้นอย่างก้าวกระโดด ส่งผลให้ต้นทุนการเรียกใช้งาน API ลดลงถึง 34 เท่าเมื่อเทียบกับรุ่นก่อนหน้า โดยยังคงรักษามาตรฐานความแม่นยำในระดับที่ใช้งานจริงได้",
+      "pros_cons": "ข้อดีคือประหยัดงบประมาณมหาศาลและตอบสนองได้รวดเร็ว เหมาะกับระบบสเกลใหญ่ แต่ข้อจำกัดคืออาจต้องระวังเรื่องความสามารถในการแก้โจทย์ที่มีความซับซ้อนสูงมากๆ ซึ่งอาจยังต้องพึ่งพารุ่นเรือธงขนาดใหญ่ (Flagship Models) อยู่",
+      "actionable": "เหมาะสำหรับนำไปประยุกต์ใช้ในระบบ Production ที่ต้องการ High Throughput เช่น แอปพลิเคชัน Chatbot แบบเรียลไทม์, ระบบ RAG ที่ต้องค้นหาและสรุปผลด่วน หรือการทำ Data Processing ปริมาณมาก แนะนำให้ตั้งค่าน้ำหนักทดสอบเปรียบเทียบ (A/B Testing) กับโมเดลเดิมทันทีเพื่อวัดความคุ้มค่า"
+    }
+  },
+  {
+    "id": "gn_c34775c5348f384a",
+    "timestamp": "2026-12-22T21:03:12.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Benchmark",
+    "title_th": "Claude Sonnet 5.6 ทำผลงานโดดเด่นบน Agent Arena Index",
+    "summary_th": "การทดสอบประสิทธิภาพโมเดลในงาน Agentic จริงกว่า 6,900 ครั้ง | มีความคุ้มค่า (Cost-to-Performance) สูงขึ้นและติดอันดับต้นๆ ของโลก | ใช้เป็นเกณฑ์อ้างอิงในการเลือกโมเดลสำหรับงาน Agentic Workflow ที่ซับซ้อน",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nVjZERUFZUmRDYTI4SHdnZHJqbi1kTDRNQ0I2Z0F2VndBZ1l3THpvTGgtVjZvOThrT2NaS0ZDcXJqdEJCancyc0dmZnlTXzgyQWxST2c3M19OZw?oc=5",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4
+  },
+  {
     "id": "bsky_bafyreibhe6k5jpujspm6sl6fij3j7onfi74vcuwivn3fm2kkcfnfl6sxvi",
     "timestamp": "2026-12-15T16:30:07.047773+00:00",
     "score": 8,
@@ -2703,58 +2770,6 @@
     "summary_th": "OpenAI เข้าซื้อกิจการสตาร์ทอัพ Pierre Computer เพื่อนำเทคโนโลยีจัดเก็บโค้ดมาผสานเข้ากับ Codex | ช่วยเสริมความสามารถด้านโครงสร้างพื้นฐานการพัฒนาโค้ดแข่งกับ GitHub | นำไปใช้พัฒนาต่อยอดระบบ AI Coding Assistants และ Agentic Workflows ให้สมบูรณ์ยิ่งขึ้น",
     "url": "https://twitter.com/pierrecomputer/status/2117999036175188183",
     "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "or_tencent_hy4",
-    "timestamp": "2026-11-04T04:20:31.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เทนเซ็นต์เปิดตัวโมเดล Hy4 อย่างเป็นทางการบน OpenRouter",
-    "summary_th": "โมเดลปัญญาประดิษฐ์รุ่นใหม่จาก Tencent ที่พัฒนาต่อยอดจากรุ่นพรีวิว | มีความสามารถด้าน Agentic และการทำงานระยะยาวในโลกจริงที่ดีขึ้นอย่างเห็นได้ชัด | นำไปประยุกต์ใช้สร้าง AI Agent ที่ซับซ้อนและงานที่ต้องอาศัยการวางแผนหลายขั้นตอนได้ดียิ่งขึ้น",
-    "url": "https://openrouter.ai/tencent/hy4",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "or_stealth_crouton-alpha",
-    "timestamp": "2026-11-03T01:38:50.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Crouton Alpha โมเดลขนาดเล็กสำหรับงาน Coding และ Agentic โดยเฉพาะ",
-    "summary_th": "โมเดลปัญญาประดิษฐ์น้ำหนักเบาที่ออกแบบมาเพื่อรองรับงานเขียนโค้ด งานเอเจนต์ และมัลติโมดอลโดยเฉพาะ | ทำงานประมวลผลย่อยและการใช้เครื่องมือได้รวดเร็วและคุ้มค่ากว่าเดิม | นำไปประยุกต์ใช้สร้าง Autonomous Agents หรือระบบวิเคราะห์เอกสารในปริมาณมากๆ ได้อย่างมีประสิทธิภาพ",
-    "url": "https://openrouter.ai/stealth/crouton-alpha",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50355251",
-    "timestamp": "2026-11-03T17:40:00.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "ทดลองรัน Qwen 3.8 27B บนแล็ปท็อปเพื่อตีความ Weight ของโมเดล AI",
-    "summary_th": "งานทดลองเชิงเทคนิคที่เจาะลึกการใช้โมเดล Open Source ขนาดกลางอย่าง Qwen บนเครื่องส่วนตัวเพื่ออ่านและตีความค่า Weight ภายในโมเดล | ช่วยให้เข้าใจกลไกภายในของโมเดลลึกซึ้งขึ้นโดยไม่ต้องพึ่งพา API คลาวด์ราคาแพง | นำไปใช้ศึกษาความโปร่งใสของโมเดล (Model Interpretability) และตรวจสอบพฤติกรรม AI เชิงลึกได้",
-    "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
-    "tag": "Open Source",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_d0b187f9a2d18ad4",
-    "timestamp": "2026-11-03T20:10:08.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Anthropic เปิดตัว FlashProve งานวิจัยการันตีคำตอบ LLM ด้วยเทคนิค Cryptography",
-    "summary_th": "งานวิจัยใหม่จาก Anthropic ที่นำเทคนิคคริปโตกราฟิกมาใช้ยืนยันที่มาของคำตอบจากโมเดล LLM | ช่วยให้ตรวจสอบได้อย่างแม่นยำว่าคำตอบนั้นมาจากโมเดล AI ที่กำหนดจริงหรือไม่ ป้องกันการปลอมแปลง | นำไปใช้สร้างระบบตรวจสอบความน่าเชื่อถือและความปลอดภัยในแอปพลิเคชันระดับองค์กรได้",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZSk9YdFBHdlhoSHZTMDlNQm1lSlNTN01fSmtEcVlsRzYzUDc4QkxfNUdxRzk4U1l0d0JUSExscURhRFVpLXRuV0M5eW5GMklyT2ttb1ZRU1Y1dFhBakFhZHVB?oc=5",
-    "tag": "LLM",
     "heat_score": 80,
     "heat_level": 4
   }
