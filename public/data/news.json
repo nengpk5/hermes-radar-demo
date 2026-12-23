@@ -1,5 +1,72 @@
 [
   {
+    "id": "hn_51028083",
+    "timestamp": "2026-12-23T19:56:25.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "เปรียบเทียบ Firecracker และ GVisor สำหรับทำ AI Agent Sandboxes",
+    "summary_th": "บทความวิเคราะห์ข้อดีข้อเสียระหว่าง Firecracker และ GVisor ในการรันโค้ดและ AI Agent อย่างปลอดภัย | ช่วยให้เลือกเทคโนโลยี Isolation ได้เหมาะสมกับสถาปัตยกรรมระบบมากขึ้น | นำไปประยุกต์ใช้ในการออกแบบระบบ Code Interpreter หรือ Agentic Workflows ที่มีความเสี่ยงสูงได้",
+    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "tag": "Agents",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
+    "id": "gn_1f8a9c6493d4e1bc",
+    "timestamp": "2026-12-23T19:46:38.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Dev Tool",
+    "title_th": "เปิดตัว Agents API Beta พร้อมพรีเซ็ต Agent สำหรับตรวจโค้ดและ CI",
+    "summary_th": "ฟีเจอร์ Agents API ในสถานะ Beta ที่มาพร้อม Agent สำเร็จรูป 3 ตัวสำหรับช่วยตรวจสอบ PR, วิเคราะห์ CI และตรวจความปลอดภัย | ช่วยลดเวลาในการพัฒนา Agent สำหรับงาน DevSecOps จากศูนย์ | นำไปเชื่อมต่อกับระบบ CI/CD ภายในองค์กรเพื่ออียกเลิกงานตรวจโค้ดซ้ำซ้อนได้ทันที",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Agents API อยู่ในระดับ Beta พร้อม Agent พรีเซ็ต 3 ตัวสำหรับตรวจสอบ PR, วิเคราะห์ CI และตรวจความปลอดภัย ทำให้การสร้าง Agent สำหรับ DevSecOps ทำได้เร็วขึ้น ลดเวลาในการพัฒนาจากศูนย์",
+      "pros_cons": "ข้อดีหลักคือการให้ Agent ที่พร้อมใช้งาน ลดเวลาและแรงงานในการพัฒนา รวมถึงการเชื่อมต่อโดยตรงกับ CI/CD ทำให้กระบวนการตรวจสอบอัตโนมัติมีประสิทธิภาพสูง ข้อจำกัดคือสถานะ Beta อาจมีความไม่เสถียร ความยืดหยุ่นในการกำหนดพฤติกรรมอาจจำกัด และต้องใช้ API ของ OpenAI ทำให้เกิดค่าใช้จ่ายและความเป็นส่วนตัวที่ต้องพิจารณา",
+      "actionable": "นักพัฒนา AI Engineer สามารถทดลองนำ Agents API ไปใช้ใน workflow ของ GitHub Actions หรือ Jenkins เพื่อทำการตรวจสอบ PR อัตโนมัติ เริ่มจากการตั้งค่า Agent พรีเซ็ต แล้วปรับ prompt ให้เหมาะกับโครงการของตนเอง เพื่อประเมินประสิทธิภาพและระบุข้อบกพร่องก่อนใช้ใน Production"
+    }
+  },
+  {
+    "id": "gn_6f02647be804b3ba",
+    "timestamp": "2026-12-23T20:16:51.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "Claude Opus 5.6 ขึ้นแท่นอันดับ 1 ด้านการแพทย์บน Artificial Analysis",
+    "summary_th": "โมเดล Claude Opus 5.6 ทำคะแนนนำใน Healthcare & Medical Index ด้วยความแม่นยำสูงและอัตราการ Hallucination ที่ลดลงถึง 25% | ได้ผลลัพธ์ที่น่าเชื่อถือมากขึ้นในสาขาเฉพาะทางด้านการแพทย์และการวิเคราะห์ข้อมูลสุขภาพ | นำไปพัฒนาแอปพลิเคชันช่วยเหลือทางการแพทย์หรือระบบวิเคราะห์เคสโรคที่ซับซ้อน",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FeUhIbGFkTDZnd2RSNllBMTB5UXhBMDYyaC0wYy1rbjd1ajA3MXJwSWhMcVFEWk52VFg4czVYY01HZ0VjM0FJSlhWVmc0dUhMMkZKcWdnYkx4aDcxNUFFT2NJaXFldXc?oc=5",
+    "tag": "LLM",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "Claude Opus 5.6 ปรับปรุงสถาปัตยกรรมให้เน้นความแม่นยำในโดเมนการแพทย์ โดยลดอัตรา Hallucination ลงถึง 25% เมื่อเทียบกับรุ่นก่อน โมเดลทำคะแนนนำใน Healthcare & Medical Index ของ Artificial Analysis ด้วยผลลัพธ์ที่เชื่อถือได้สูงขึ้นในงานวิเคราะห์ข้อมูลสุขภาพ",
+      "pros_cons": "ข้อดีคือความแม่นยำสูงในงานเฉพาะทางการแพทย์และลดความเสี่ยงจากการให้ข้อมูลเท็จ อย่างไรก็ตามยังคงไม่ควรใช้เป็นเครื่องมือวินิจฉัยโรคแทนแพทย์โดยตรง และจำเป็นต้องมีมนุษย์ควบคุม (Human-in-the-loop) ก่อนตัดสินใจทางคลินิกจริง",
+      "actionable": "นักพัฒนาสามารถสร้างแชตบอทช่วยทบทวนเคสโรคหรือระบบสรุปบันทึกทางการแพทย์เบื้องต้นได้ แนะนำให้เริ่มทดสอบกับข้อมูลสุขภาพที่ถูกทำให้ไม่ระบุตัวตน (De-identified) ก่อนนำสู่ Production ต่อยอดเป็นเครื่องมือช่วยแพทย์วิเคราะห์ความน่าจะเป็นของโรคหรือแนะนำแนวทางการรักษาเบื้องต้น"
+    }
+  },
+  {
+    "id": "gn_456e4e808c51fb60",
+    "timestamp": "2026-12-23T20:02:41.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Claude Code Projects อัปเดตใหม่ ให้โปรเจกต์คุยสื่อสารกันเองได้",
+    "summary_th": "ความสามารถใหม่ของ Claude Code ที่ช่วยให้แต่ละโปรเจกต์ที่มี Context แยกกันสามารถส่งข้อความหาและดึงข้อมูลระหว่างกันได้ | ช่วยขยายขอบเขตการทำงานของ AI ให้รองรับโปรเจกต์ขนาดใหญ่ที่แยกโมดูลออกจากกันได้ดีขึ้น | นำไปใช้จัดการงานโค้ดที่มีความซับซ้อนสูงและต้องดึงข้อมูลข้ามโปรเจกต์อัตโนมัติ",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wdm92MDQzZXJQS1BReU1maXJ2aXZaSmZSOHNNT1pqbUZFSVZ1NnRCNGJoMjBJdjVWdFc2cFdkcFdZdjMwemx6eE5wU0dOcFNzNHJnS3BzeVFXbW1KYWctaQ?oc=5",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Claude Code เพิ่มฟังก์ชันสื่อสารข้ามโปรเจกต์ ทำให้แต่ละโปรเจกต์ที่มี Context แยกกันสามารถส่งข้อความและดึงข้อมูลกันได้แบบเรียลทีม อัปเดตนี้เปลี่ยนโครงสร้างสถาปัตยกรรมให้รองรับการพัฒนาโค้ดขนาดใหญ่ในรูปแบบโมดูลอิสระ",
+      "pros_cons": "ข้อดี: ช่วยลดงาน duplicate และเพิ่มประสิทธิภาพในการจัดการโปรเจกต์ขนาดใหญ่ที่แยกโมดูลออกจากกัน ข้อจำกัด: ยังไม่รองรับการซิงค์ข้อมูลข้ามโปรเจกต์พร้อมกันเต็มรูปแบบ และอาจต้องจัดการ Config ให้ละเอียดอ่อนเพื่อป้องกันความขัดแย้งของ Context ใน Production",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นทดลองสร้างโปรเจกต์ตัวอย่าง 2 โปรเจกต์แลกเปลี่ยนข้อมูลเช่น ไฟล์ config หรือสถานะการทำงาน ผ่าน CLI ของ Claude Code การปรับใช้เป็น Pipeline สำหรับระบบ microservice หรือโมดูลที่ต้องดึงข้อมูลข้ามโปรเจกต์อัตโนมัติจะช่วยลดงาน manual ได้อย่างชัดเจน"
+    }
+  },
+  {
     "id": "hn_51022963",
     "timestamp": "2026-12-23T13:43:24.000Z",
     "score": 8,
@@ -2729,58 +2796,6 @@
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44bkRvd25vRUpvaFBNLVQ0Rk5mY1hEekN6UHlTNWJvRFd5eUZPQld3QVpDRDZxVGpNUGpVX2VzQVdkRnFONllDVnAyVUFvZDFlM1R5OGZCQ3lpeVk?oc=5",
     "tag": "LLM",
     "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "or_ricursiveai_ripple-65b-preview",
-    "timestamp": "2026-11-04T19:03:10.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "OpenRouter เปิดตัวโมเดล Ripple-65B-Preview รองรับ Native Tool Calling",
-    "summary_th": "คือโมเดลขนาด 65B จาก ricursiveAI ที่ออกแบบมาพร้อมความสามารถในการเรียกใช้เครื่องมือ (Tool Calling) แบบ Native ในตัว | ดีกว่าเดิมด้วยประสิทธิภาพการทำงานในรูปแบบ BF16 ที่แม่นยำและตอบโจทย์งาน Agent มากขึ้น | นำไปประยุกต์ใช้พัฒนา AI Agent ที่ซับซ้อนและการเชื่อมต่อกับภายนอกได้มีประสิทธิภาพสูง",
-    "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hf_moonshotai_Kimi-K3_1-Pro",
-    "timestamp": "2026-11-02T04:13:51.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "HuggingFace เผยแพร่ Moonshot AI Kimi-K3.1-Pro โมเดล Multimodal มาแรง",
-    "summary_th": "คือโมเดลใหม่จาก Moonshot AI ที่รองรับไปป์ไลน์แบบ Image-Text-to-Text กำลังได้รับความนิยมสูงบน HuggingFace | ดีกว่าเดิมในการประมวลผลข้อมูลภาพและข้อความร่วมกันด้วยความแม่นยำสูง | นำไปใช้พัฒนาแอปพลิเคชันวิเคราะห์ภาพ สรุปเอกสาร และระบบสนทนาที่รองรับมัลติมีเดีย",
-    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-    "tag": "Open Source",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_49da6db44c8cafd0",
-    "timestamp": "2026-11-04T19:29:39.000Z",
-    "score": 7,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Code อัปเดตระบบ Background Subagents ประหยัดโควต้าการใช้งานยิ่งขึ้น",
-    "summary_th": "คือการปรับปรุงระบบอัปเดตสถานะของ Subagent เบื้องหลังใน Claude Code โดยใช้ Haiku 5.5 เขียนสถานะจากบันทึกสั้นๆ แทน | ดีกว่าเดิมมากเพราะช่วยลดการอ่านบริบทบทสนทนาทั้งหมดซ้ำๆ ทุก 30 วินาที ทำให้ประหยัดการใช้โทเค็นและโควต้าได้อย่างมหาศาล | นำไปใช้รัน Agent งานเบื้องหลังระยะยาวได้อย่างประหยัดต้นทุนและมีประสิทธิภาพ",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0TFcwMUpFWUVBSFFuSDF5VUxrWGdSLTN4aFk1UFBtOU5VU09VNmpXdnFkRWJTVDZxUEJjY2JVbWV3Z1k2b0t5Ui1pY2t1TlBLa0hYRUszQkZ0cG5USFUtNQ?oc=5",
-    "tag": "Agents",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_fd019baba1dea03b",
-    "timestamp": "2026-11-04T15:15:43.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Tooling",
-    "title_th": "OpenAI เข้าซื้อกิจการ Pierre เสริมแกร่งเครื่องมือพัฒนาซอฟต์แวร์สำหรับทีม",
-    "summary_th": "คือดีลการเข้าซื้อกิจการสตาร์ตอัปเครื่องมือ Developer แบบ Open-Source อย่าง Pierre ของ OpenAI | ดีกว่าเดิมโดยช่วยเร่งวิสัยทัศน์ของแพลตฟอร์ม Codex ให้ทีมพัฒนาซอฟต์แวร์ทำงานร่วมกับ AI ได้ตั้งแต่ไอเดียแรกจนถึงขั้นตอนการ Deploy | นำไปใช้เป็นเครื่องมือหลักในการสร้างและบริหารจัดการโปรเจกต์โค้ดร่วมกับทีมผ่าน AI ได้อย่างไร้รอยต่อ",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOExrakJTUF9LYVJLMV85Sk9EVHJXdXlEZlZ0bTVMcjR1Wm1LZFVVejQ0UlZhaE0xNUhXNlh3OUFFTTIwSlVnODNyMmJFZHdiQXRNSFBja0s5UVNIbXUyY01FZkFyZw?oc=5",
-    "tag": "Open Source",
-    "heat_score": 80,
     "heat_level": 4
   }
 ]
