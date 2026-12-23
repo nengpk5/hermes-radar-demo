@@ -1,5 +1,41 @@
 [
   {
+    "id": "hn_51022963",
+    "timestamp": "2026-12-23T13:43:24.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "Inferrax: เอ็นจิ้นรัน LLM บน Rust และ Metal สำหรับรันโมเดล MoE ขนาดใหญ่",
+    "summary_th": "คือเอ็นจิ้นรัน LLM ที่ใช้ Rust และ Metal รองรับโมเดล 95B MoE ในหน่วยความจำเพียง 23 GiB | ช่วยให้รันโมเดลขนาดใหญ่บนอุปกรณ์ Apple Silicon ได้มีประสิทธิภาพสูงขึ้นมาก | นำไปปรับใช้กับการรันโมเดลขนาดใหญ่แบบ Local บน Mac เพื่อประหยัดต้นทุนฮาร์ดแวร์ได้",
+    "url": "https://github.com/erfanzar/inferrex",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Inferrex ใช้ Rust และ Metal เพื่อรันโมเดล MoE ขนาด 95B ได้ในหน่วยความจำเพียง 23 GiB บน Apple Silicon ทำให้ประสิทธิภาพการประมวลผลสูงขึ้นกว่าวิธีการทั่วไป สิ่งนี้เปลี่ยนเกมสำหรับนักพัฒนาที่ต้องการรัน LLM ขนาดใหญ่โดยไม่ต้องพึ่งคลาวด์",
+      "pros_cons": "ข้อดีหลักคือลดต้นทุนฮาร์ดแวร์ได้อย่างมีนัยสำคัญ และเหมาะสำหรับการ Deploy บนเครื่อง Mac แบบ Local ส่วนข้อจำกัดคือขึ้นอยู่กับอุปกรณ์ Apple Silicon เฉพาะเจาะจง และอาจยังมีขีดจำกัดสำหรับโมเดลที่ไม่ใช่ MoE ในสภาพแวดล้อมเดียวกัน",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นได้โดยการ Clone repo Inferrex จาก GitHub และคอมไพล์ใช้ Rust compiler ร่วมกับ Metal SDK บน Mac เพื่อทดสอบการรันโมเดล MoE ขนาดกลาง และปรับแต่งพารามิเตอร์เพื่อหาสมดุลระหว่างความแม่นยำกับทรัพยากร"
+    }
+  },
+  {
+    "id": "hn_51022703",
+    "timestamp": "2026-12-23T13:19:20.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "ประเด็นร้อน Claude 5.6 ยกเลิกฟีเจอร์การันตี JSON Output และคิดเงินเมื่อเกิดความผิดพลาด",
+    "summary_th": "เป็นการอัปเดตนโยบายและฟังก์ชันของ Claude 5.6 ที่กระทบต่อโครงสร้างการส่งออกข้อมูลเป็น JSON | ทำให้นักพัฒนาต้องปรับวิธีจัดการ Error และโครงสร้าง Prompt ใหม่เพื่อป้องกันค่าใช้จ่ายส่วนเกิน | นำไปใช้เป็นกรณีศึกษาในการออกแบบสถาปัตยกรรมระบบ AI Agent ที่ต้องพึ่งพาโครงสร้างข้อมูลที่แม่นยำ",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Claude 5.6 ได้ยกเลิกฟีเจอร์รับประกันการส่งคืนข้อมูลในรูปแบบ JSON แบบบังคับ เอนจิ้นจึงอาจส่งคืนข้อความหรือข้อมูลที่ไม่เป็นโครงสร้างได้ ทั้งนี้ยังมีการเรียกค่าใช้จ่ายเมื่อเกิด error ขึ้น ซึ่งบังคับให้พัฒนาต้องปรับโครงสร้าง prompt ใหม่",
+      "pros_cons": "ข้อดีนี้คือการเร่งให้ระบบมีความคล่องตัวในการจัดการข้อมูลที่หลากหลายมากขึ้น และลดการพึ่งพาโครงสร้างเดียว ข้อจำกัดคือผู้พัฒนาต้องเสียเวลาประยูนระบบ Error Handling และมีความเสี่ยงต่อค่าใช้จ่าย หากไม่ได้ตั้งค่า guardrail ที่ชัดเจน",
+      "actionable": "แนวทางปฏิบัติคือการสร้างเลเยอร์ตรวจสอบ JSON Schema แบบไดนามิกทั้งก่อนและหลังการเรียกใช้โมเดล เพื่อให้มั่นใจในโครงสร้างข้อมูล และต้องเฝ้าระวังเมตริคค่าใช้จ่ายขณะรันงานจริงเพื่อป้องกันค่าใช้จ่ายส่วนเกิน"
+    }
+  },
+  {
     "id": "hn_51019266",
     "timestamp": "2026-12-23T06:40:37.000Z",
     "score": 8,
@@ -2744,32 +2780,6 @@
     "summary_th": "คือดีลการเข้าซื้อกิจการสตาร์ตอัปเครื่องมือ Developer แบบ Open-Source อย่าง Pierre ของ OpenAI | ดีกว่าเดิมโดยช่วยเร่งวิสัยทัศน์ของแพลตฟอร์ม Codex ให้ทีมพัฒนาซอฟต์แวร์ทำงานร่วมกับ AI ได้ตั้งแต่ไอเดียแรกจนถึงขั้นตอนการ Deploy | นำไปใช้เป็นเครื่องมือหลักในการสร้างและบริหารจัดการโปรเจกต์โค้ดร่วมกับทีมผ่าน AI ได้อย่างไร้รอยต่อ",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOExrakJTUF9LYVJLMV85Sk9EVHJXdXlEZlZ0bTVMcjR1Wm1LZFVVejQ0UlZhaE0xNUhXNlh3OUFFTTIwSlVnODNyMmJFZHdiQXRNSFBja0s5UVNIbXUyY01FZkFyZw?oc=5",
     "tag": "Open Source",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_0f1688dd67846569",
-    "timestamp": "2026-11-04T17:06:16.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Voice Remixing สำหรับ Gemini 3.8 Flash TTS ใน Google AI Studio",
-    "summary_th": "คือฟีเจอร์ปรับแต่งเสียงพูด (Voice Remixing) สำหรับโมเดล Gemini 3.8 Flash TTS ที่รองรับเสียงพรีเซตกว่า 2,000 แบบ | ดีกว่าเดิมตรงที่สามารถใช้ Prompt สั่งปรับแต่งโทนเสียง ระดับเสียง ความเร็ว และสำเนียงได้อย่างละเอียดตามต้องการ | นำไปพัฒนาแอปพลิเคชันเสียงสังเคราะห์ ผู้ช่วยอัจฉริยะ หรือระบบ Voicebot ที่มีความเป็นธรรมชาติสูง",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xajRidGNic0lBRGh6aXZNMXZ3Rm9hbDdFY3VVVS1EaUprOEV1WTNqS1RJQWs4S3prVnpzSGhGa1RubEhBUWE2M0FtbzRrRkxJUGRDMHowQkx2U00?oc=5",
-    "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50366863",
-    "timestamp": "2026-11-04T15:21:21.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI เข้าซื้อกิจการ Pierre Computer เพื่อขยายตลาดเครื่องมือพัฒนาซอฟต์แวร์",
-    "summary_th": "OpenAI เข้าซื้อกิจการสตาร์ทอัพ Pierre Computer เพื่อนำเทคโนโลยีจัดเก็บโค้ดมาผสานเข้ากับ Codex | ช่วยเสริมความสามารถด้านโครงสร้างพื้นฐานการพัฒนาโค้ดแข่งกับ GitHub | นำไปใช้พัฒนาต่อยอดระบบ AI Coding Assistants และ Agentic Workflows ให้สมบูรณ์ยิ่งขึ้น",
-    "url": "https://twitter.com/pierrecomputer/status/2117999036175188183",
-    "tag": "Agents",
     "heat_score": 80,
     "heat_level": 4
   }
