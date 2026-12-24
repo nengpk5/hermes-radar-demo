@@ -1,5 +1,18 @@
 [
   {
+    "id": "or_tencent_hy4_1-flash",
+    "timestamp": "2026-12-24T04:01:42.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Tencent เปิดตัว Hy4.1 flash โมเดล Multimodal รองรับบริบท 1M โทเค็น",
+    "summary_th": "โมเดลโอเพนเวทตัวใหม่จาก Tencent ขนาด 12B พารามิเตอร์ที่รองรับทั้งข้อความและรูปภาพ พร้อม context window ยาวถึง 1 ล้านโทเค็น | ทำงานได้รวดเร็วและประหยัดกว่ารุ่นแฟลกชิปอย่าง Hy4 | เหมาะสำหรับนำไปพัฒนาแอปพลิเคชันที่ต้องวิเคราะห์เอกสารยาวๆ หรือประมวลผลข้อมูลมัลติมีเดียขนาดใหญ่",
+    "url": "https://openrouter.ai/tencent/hy4.1-flash",
+    "tag": "Open Source",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "gn_574f9e4cadd2cf65",
     "timestamp": "2026-12-23T20:03:44.000Z",
     "score": 6,
@@ -2783,19 +2796,6 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTzBfUmlPYzlSaVZDY2xLZEJsZkZpNkdRV3lURDh3OXJQeXNMR0V3NExsVF8tSkNqam5GWXlvWXlEYmp2SklKci04aVVCR1diYlRoVWVUQjBLdw?oc=5",
     "tag": "LLM",
     "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_cfd7c6d16496eff8",
-    "timestamp": "2026-11-04T20:52:16.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "อัปเดตเครื่องมือนักพัฒนา OpenAI ประจำเดือนตุลาคม เปิดตัว Decisions API",
-    "summary_th": "คืออะไร: อัปเดตเครื่องมือสำหรับนักพัฒนา OpenAI ประกอบด้วย Decisions API และแคชพรอมต์ 12 ชั่วโมง\nดีกว่าเดิมยังไง: ช่วยให้แอปและเอเจนต์ตัดสินใจใกล้เรียลไทม์ และนำบริบทกลับมาใช้ซ้ำได้ง่ายขึ้น\nเอาไปใช้อะไรต่อได้: สร้างเอเจนต์ที่ตอบสนองไวและลดต้นทุนโทเค็นจากการแคชบริบทระยะยาว",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhclR0RDlqLUlNR0x5Y3lSUDZvT01wd2F0NEtKQ19FcFRURUc2ZWtIRHJlbWxUQkQ3X1NscFJvdlJyZ3kybmM0TGZSVzB6Rk5RWVR0WDc1Rlc3aEo4LVVvbw?oc=5",
-    "tag": "Coding",
-    "heat_score": 80,
     "heat_level": 4
   }
 ]
