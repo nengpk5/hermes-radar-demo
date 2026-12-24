@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T06:27:29.595Z",
-  "date_th": "23 ธ.ค. 2569",
-  "headline_th": "Anthropic และ OpenAI ปล่อยหมัดเด็ดอัปเดตโมเดลเรือธงและโมเดลเฉพาะทางรับปีใหม่",
-  "trend_th": "วงการ AI กำลังก้าวสู่ยุคของการใช้โมเดลเฉพาะทางขั้นสูง (Domain-specific Models) ควบคู่กับความสามารถ Multimodal ที่ทรงพลังยิ่งขึ้น เพื่อตอบโจทย์งานเฉพาะด้าน เช่น วิศวกรรม การเงิน และความปลอดภัยไซเบอร์",
+  "generated_at": "2026-12-24T06:37:50.194Z",
+  "date_th": "24 ธ.ค. 2569",
+  "headline_th": "DeepSeek เปิดตัว V4.1 Flash API และประเด็นร้อน Claude 5.6 ปรับนโยบาย JSON Output",
+  "trend_th": "วงการ AI วันนี้เน้นไปที่การแข่งขันด้านประสิทธิภาพและความคุ้มค่าของโมเดลขนาดใหญ่ ทั้งการเปิดตัวโมเดลเน้นความเร็วราคาประหยัดจาก DeepSeek และการปรับเปลี่ยนนโยบายฟีเจอร์โครงสร้างข้อมูลของ Anthropic ที่วิศวกรต้องระวังเรื่องต้นทุน",
   "top_stories": [
     {
-      "title_th": "Anthropic เปิดตัว Claude 5.6 Sonnet และ Opus พร้อมระบบความปลอดภัยใหม่",
-      "why_it_matters": "วิศวกร AI สามารถนำไปอัปเกรดระบบ AI Agent และงานพัฒนาซอฟต์แวร์ที่ต้องการความแม่นยำสูง รวมถึงความสามารถด้านวิดีโอและฟิสิกส์ที่ดีเยี่ยม",
+      "title_th": "DeepSeek V4.1 Flash 1214 พร้อมใช้งานผ่าน API แล้ว",
+      "why_it_matters": "ให้ประสิทธิภาพสูงในราคาที่ถูกลงกว่าเดิมถึง 34 เท่า เหมาะสำหรับนำไปใช้ในงาน Production ที่ต้องการความเร็วสูงและจำกัดงบประมาณ",
+      "vendor": "DeepSeek",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aemw5eVBXUko4NjdxS3NyUkpGd0dhZlZ4TGliQzlCTExWYVlMZFNsTW03X0dWTG5PUjlMN1NwT0Y1Y2R3WmI5aU5pc3dvY3Fkd0lNNzNfR3FHbmhFb2FNRC05cnZ6VmM?oc=5"
+    },
+    {
+      "title_th": "ประเด็นร้อน Claude 5.6 ยกเลิกฟีเจอร์การันตี JSON Output และคิดเงินเมื่อเกิดความผิดพลาด",
+      "why_it_matters": "ทำให้นักพัฒนาต้องปรับวิธีจัดการ Error และโครงสร้าง Prompt ใหม่ เพื่อป้องกันค่าใช้จ่ายส่วนเกินในการออกแบบระบบ AI Agent ที่พึ่งพาโครงสร้างข้อมูล",
       "vendor": "Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
     },
     {
-      "title_th": "ChatGPT for Financial Services อัปเดตใหญ่ด้วย GPT-6.3 Astra",
-      "why_it_matters": "เปิดโอกาสให้นักพัฒนาและองค์กรนำความสามารถเชิงเหตุผลด้านการเงินขั้นสูงไปสร้างแอปพลิเคชันวิเคราะห์การลงทุนระดับองค์กรได้อย่างแม่นยำ",
+      "title_th": "เปิดตัว Agents API Beta พร้อมพรีเซ็ต Agent สำหรับตรวจโค้ดและ CI",
+      "why_it_matters": "ช่วยลดเวลาในการพัฒนา Agent สำหรับงาน DevSecOps จากศูนย์ และสามารถนำไปเชื่อมต่อกับระบบ CI/CD ภายในองค์กรเพื่ออัตโนมัติงานตรวจโค้ดได้ทันที",
       "vendor": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ3lTeTZQcmpUWFVqTUFNSGRLMjhBTjVoS2JDYnVYdW1fdU5YMkJMbGRuQnh2YlF2d3p3Snc3MDBWLUhyZ0p4MVpyS0lqeXhEeUJLMXNqSFZjblk?oc=5"
-    },
-    {
-      "title_th": "OpenAI เปิดตัว GPT-6.2 Cyber โมเดลเฉพาะทางด้านความปลอดภัยไซเบอร์",
-      "why_it_matters": "เป็นเครื่องมือสำคัญสำหรับวิศวกร Security ในการนำไปสร้างระบบตรวจสอบช่องโหว่ วิเคราะห์โค้ด และเขียนแพตช์รักษาความปลอดภัยแบบอัตโนมัติ",
-      "vendor": "OpenAI",
-      "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
     }
   ],
   "model_used": "gemini-3.5-flash-lite"
