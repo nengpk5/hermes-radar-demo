@@ -1,5 +1,41 @@
 [
   {
+    "id": "hn_51036170",
+    "timestamp": "2026-12-24T11:33:09.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Nvidia ประกาศเตรียมลุยตลาดโมเดล AI ระดับแนวหน้าอย่างเต็มตัว",
+    "summary_th": "ประกาศทิศทางใหม่ของ Nvidia ที่จะก้าวเข้ามาเป็นผู้พัฒนา Frontier AI Model ด้วยตนเอง | ทำให้ตลาดการแข่งขันโมเดล AI เข้มข้นขึ้นและอาจได้เห็นโมเดลเฉพาะทางจากฮาร์ดแวร์ Nvidia | เตรียมติดตามการปล่อยโมเดลและเครื่องมือใหม่ๆ เพื่อใช้งานร่วมกับโครงสร้างพื้นฐานของ Nvidia ได้ในอนาคต",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Nvidia ประกาศยยุทธศาสตร์ใหม่ในการพัฒนา Frontier AI Model ด้วยตนเอง เพื่อผสานรวมสถาปัตยกรรมโมเดลเข้ากับฮาร์ดแวร์ GPU ระดับแนวหน้าอย่างลึกซึ้ง การเปลี่ยนแปลงนี้มุ่งเน้นการรีดประสิทธิภาพการประมวลผลสูงสุด ลด Latency และสร้างโมเดลเฉพาะทางที่ออกแบบมาสำหรับโครงสร้างพื้นฐานของ Nvidia โดยเฉพาะ",
+      "pros_cons": "ข้อดีคือจะได้โมเดลที่optimizedกับฮาร์ดแวร์ของ Nvidia มาตรฐานสูงสุด ช่วยปลดล็อกคอขวดด้านประสิทธิภาพบน Production แต่อาจเพิ่มความเสี่ยงเรื่อง Vendor Lock-in และต้องพิจารณาต้นทุนการรันอินเฟอเรนซ์ที่สูงตามการใช้ทรัพยากรฮาร์ดแวร์เฉพาะกลุ่ม",
+      "actionable": "นักพัฒนาควรเตรียมติดตาม SDK และเครื่องมือใหม่ๆ ที่ Nvidia จะปล่อยออกมาเพื่อทดสอบ Benchmark บน Use Case จริง เช่น งานประมวลผลแบบ Real-time หรือ Generative AI ขนาดใหญ่ พร้อมทั้งออกแบบสถาปัตยกรรมระบบให้มีความยืดหยุ่นเพื่อรองรับการย้ายไปใช้โมเดลเฉพาะทางเหล่านี้ในอนาคต"
+    }
+  },
+  {
+    "id": "gn_eb25bd10b2a19d91",
+    "timestamp": "2026-12-24T06:08:16.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Model Release",
+    "title_th": "Google เปิดตัว Gemini Helium โมเดล Coding Agent ขนาดเล็กที่ประหยัดต้นทุนกว่าเดิม",
+    "summary_th": "โมเดล AI ขนาดเล็กสำหรับการเขียนโค้ดตัวใหม่จาก Google ที่ทำคะแนน Coding Agent Index ได้สูงใกล้เคียงรุ่นใหญ่แต่ใช้ต้นทุนและเวลาต่อทาสก์น้อยลง | ช่วยลดค่าใช้จ่ายและเพิ่มความเร็วในการรัน Agent สำหรับงานพัฒนาซอฟต์แวร์ | นำไปประยุกต์ใช้เป็นแบ็คเอนด์สำหรับ Coding Assistant หรือ Workflow Agent อัตโนมัติ",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3ROdmRKRWlPQlZrOXFqbGJyS21pd0l6UHd2ZWJ2VkpaT2kxREVPN1F0MWNaZ2FJM3loVVJpUzBKRUxzSXBpeTRPVFZCcVM0ZXlYOHNHcXNqZ0M2QU10WGhrOXBJOHM?oc=5",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Gemini Helium เป็นโมเดลขนาดเล็กที่รักษาคะแนน Coding Agent Index ใกล้เคียงกับรุ่นใหญ่ ขณะเดียวกันลดต้นทุนการฝึกและใช้เวลาต่อทาสท์น้อยลง ทำให้เหมาะกับการรัน Agent ในสภาพแวดล้อมที่ต้องการประสิทธิภาพสูงแต่ค่าใช้จ่ายต่ำ. architecture นี้ใช้ทรัพยากรน้อยกว่า ทำให้ Deploy ได้ง่ายบนอุปกรณ์ขอบ (edge) หรือเซิร์ฟเวอร์ขนาดเล็ก.",
+      "pros_cons": "ข้อดีหลักคือความคุ้มค่าด้านต้นทุนและความเร็วในการ推理 ทำให้ขยายใช้ในแอปพลิเคชัน Coding Assistant ได้โดยไม่ต้องลงทุนกับโมเดลขนาดใหญ่. ข้อจำกัดคืออาจไม่ครอบคลุมงานที่ซับซ้อนหรือต้องการความเข้าใจลึกซึ้งเหมือนรุ่นพี่ ทำให้ต้องประเมินความเสี่ยงต่อความถูกต้องในสภาพแวดล้อม Production.",
+      "actionable": "นักพัฒนา can ทดลองนำ Gemini Helium ไปใช้เป็น backend สำหรับ IDE plugins หรือ Workflow Automation tools เช่น GitHub Copilot หรือ Zapier Agent เพื่อลด latency และค่าใช้จ่าย. การทดสอบเริ่มต้นด้วยงานเขียนโค้ดระดับกลาง เช่น refactoring หรือการสร้างฟีเจอร์ใหม่ จะช่วยประเมินประสิทธิภาพที่เหมาะสมก่อนขยายscale ไปยังแอปพลิเคชันที่ซับซ้อนยิ่งขึ้น. โดยการใช้ API ที่ให้มาร่วมกับการ monitor ประสิทธิภาพ จะทำให้การบูรณาการใน Production มีความมั่นใจมากขึ้น."
+    }
+  },
+  {
     "id": "or_tencent_hy4_1-flash",
     "timestamp": "2026-12-24T04:01:42.000Z",
     "score": 6,
@@ -2770,32 +2806,6 @@
     "url": "https://openai.com/index/introducing-gpt-6-cyber/",
     "tag": "LLM",
     "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50380365",
-    "timestamp": "2026-11-05T15:31:43.000Z",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "Updated Model Spec - โมเดลที่ปรับปรุงเพื่อความสามารถสูงขึ้น",
-    "summary_th": "คืออะไร: เป็นเอกสารระบุรายละเอียดโมเดลใหม่จาก OpenAI ที่เพิ่มประสิทธิภาพและความสามารถ | ดีกว่าเดิม: มีการปรับปรุงอย่างสำคัญให้โมเดลทำงานได้อย่างเชื่อถือได้มากขึ้น | เอาไปใช้: ใช้เป็นฐานสำหรับการพัฒนาโมเดล AI ต่อไปในงานวิจัยและผลิต",
-    "url": "https://openai.com/index/updated-model-spec/",
-    "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_a32236720314b58f",
-    "timestamp": "2026-11-05T00:31:20.000Z",
-    "score": 7,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "GPT Image 2.6 ซันเบิร์สท์และแฟลร์เปิดตัวแล้ว วิ่งเร็วขึ้นเกือบสองเท่า",
-    "summary_th": "คืออะไร: โมเดลสร้างภาพเวอร์ชันใหม่จาก OpenAI ประกอบด้วยซันเบิร์สท์และแฟลร์\nดีกว่าเดิมยังไง: ทำงานเร็วขึ้นเกือบสองเท่าจากเวอร์ชัน 2.5 และติดอันดับต้นๆ ใน Text-to-Image Arena\nเอาไปใช้อะไรต่อได้: นำไปประยุกต์ใช้ในแอปด้านสร้างภาพ การ์ตูน และแอนิเมชันได้ทันที",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTzBfUmlPYzlSaVZDY2xLZEJsZkZpNkdRV3lURDh3OXJQeXNMR0V3NExsVF8tSkNqam5GWXlvWXlEYmp2SklKci04aVVCR1diYlRoVWVUQjBLdw?oc=5",
-    "tag": "LLM",
-    "heat_score": 70,
     "heat_level": 4
   }
 ]
