@@ -1,5 +1,18 @@
 [
   {
+    "id": "gn_574f9e4cadd2cf65",
+    "timestamp": "2026-12-23T20:03:44.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "อัปเดต Widget ใหม่บนมือถือจาก Claude รองรับ Claude Opus 5.6",
+    "summary_th": "ฟีเจอร์เพิ่ม Widget บนหน้าจอ Lock Screen และ Control Center ของ iOS และ Android โดยเชื่อมต่อกับโมเดล Claude Opus 5.6 | ช่วยให้เรียกใช้งานและสร้างสไตล์วิดเจ็ตตามต้องการได้สะดวกรวดเร็วยิ่งขึ้นโดยไม่ต้องเปิดแอป | นำไปประยุกต์สร้าง Shortcut หรือหน้าจอ Monitor สำหรับงาน AI Assistant ส่วนตัวบนมือถือ",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmWDJiRlJvWnB5Um8wTTh2NGxDbDVxRnpDYUhlZ0dpNV8xZG5waENFLVNhTDhXNS1uY0szU3NqSTVSRmRtSVpsenBtWUswc214eExjV2dlWFVxVHNSLWc?oc=5",
+    "tag": "Coding",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hn_51028083",
     "timestamp": "2026-12-23T19:56:25.000Z",
     "score": 7,
@@ -2783,19 +2796,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhclR0RDlqLUlNR0x5Y3lSUDZvT01wd2F0NEtKQ19FcFRURUc2ZWtIRHJlbWxUQkQ3X1NscFJvdlJyZ3kybmM0TGZSVzB6Rk5RWVR0WDc1Rlc3aEo4LVVvbw?oc=5",
     "tag": "Coding",
     "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_aa206f821b89fecd",
-    "timestamp": "2026-11-04T23:35:18.000Z",
-    "score": 7,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "เปิดตัวโมเดลภาพใหม่ GPT-Image-2.6 Flare และ Sunburst สำหรับนักพัฒนา",
-    "summary_th": "คือโมเดลสร้างภาพตัวใหม่สองตัวจาก OpenAI สำหรับนักพัฒนา ได้แก่ Flare ที่สร้างภาพเร็วสุด 6 วินาที และ Sunburst ที่ให้คุณภาพสูงและสม่ำเสมอเมื่อแก้ไขภาพ | ดีกว่าเดิมตรงที่สร้างภาพเร็วขึ้น 50% รองรับการส่งออก SVG และแก้ไขเฟรมภาพได้ละเอียดขึ้น | เอาไปใช้สร้างคอนเทนต์ภาพในแอป ระบบตัดต่อภาพอัตโนมัติ หรือเพิ่มฟีเจอร์สร้างภาพให้ผู้ใช้งานได้ทันทีผ่าน API",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44bkRvd25vRUpvaFBNLVQ0Rk5mY1hEekN6UHlTNWJvRFd5eUZPQld3QVpDRDZxVGpNUGpVX2VzQVdkRnFONllDVnAyVUFvZDFlM1R5OGZCQ3lpeVk?oc=5",
-    "tag": "LLM",
-    "heat_score": 70,
     "heat_level": 4
   }
 ]
