@@ -1,5 +1,18 @@
 [
   {
+    "id": "hn_51051727",
+    "timestamp": "2026-12-25T17:35:19.000Z",
+    "score": 7,
+    "vendor": "Google",
+    "category": "Dev Tool",
+    "title_th": "Google เผยวิธีสร้างแพลตฟอร์มซัพพลายเชนศูนย์ข้อมูลด้วย ADK และ MCP",
+    "summary_th": "แนวทางปฏิบัติจาก Google ในการใช้ Agent Development Kit (ADK) และ Model Context Protocol (MCP) | ช่วยให้เชื่อมต่อระบบ AI กับข้อมูลองค์กรได้เป็นระบบและยืดหยุ่นขึ้น | นำไปประยุกต์ใช้เป็นสถาปัตยกรรมอ้างอิงสำหรับการสร้างระบบ Enterprise Agent ซับซ้อน",
+    "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+    "tag": "Agents",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
     "id": "or_moonshotai_kimi-k3_2-flash",
     "timestamp": "2026-12-25T13:57:46.000Z",
     "score": 7,
@@ -2798,19 +2811,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAySGFwS1pIbU95UGNjMHFySXgyR1VaQ2hNVURvcy1ib09PUGF3cUVVbUItMmNxNDhkZTRvMFF0bjR2cTVEOU8xdDlBTHJvTVJmMzVqaENGc2RicFlSZjNOWVpR?oc=5",
     "tag": "LLM",
     "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "or_google_gemini-omni-1_2-flash",
-    "timestamp": "2026-11-05T17:16:01.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini Omni 1.2 Flash - โมเดลการสร้างวิดีโอแบบมัลติโมดัล",
-    "summary_th": "คืออะไร: เป็นโมเดลการสร้างวิดีโอแบบมัลติโมดัลจาก Google ที่สร้างคลิปยาวถึง 15 วินาที | ดีกว่าเดิม: มีคุณภาพวิดีโอสูงกว่าและใช้เวลาได้อย่างมีประสิทธิภาพมากขึ้น | เอาไปใช้: สร้างวิดีโอจากข้อความหรือรูปภาพสำหรับแอปพลิเคชันต่างๆ",
-    "url": "https://openrouter.ai/google/gemini-omni-1.2-flash",
-    "tag": "LLM",
-    "heat_score": 80,
     "heat_level": 4
   }
 ]
