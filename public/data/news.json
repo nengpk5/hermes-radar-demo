@@ -1,5 +1,18 @@
 [
   {
+    "id": "or_moonshotai_kimi-k3_2-flash",
+    "timestamp": "2026-12-25T13:57:46.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Moonshot AI เปิดตัว Kimi K3.2 Flash โมเดลประมวลผลเร็วบน OpenRouter",
+    "summary_th": "โมเดลเหตุผลร่วม Multimodal ขนาดเล็กที่เน้นความเร็วและความคุ้มค่าจาก Moonshot AI | ทำงานได้ไวและต้นทุนต่ำกว่ารุ่นใหญ่ เหมาะกับงานปริมาณมาก | นำไปใช้ทำแอปพลิเคชันที่ต้องการ Response time ต่ำและงานแชททั่วไป",
+    "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+    "tag": "Open Source",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
     "id": "gn_29899c42cbdfe99a",
     "timestamp": "2026-12-24T18:29:15.000Z",
     "score": 9,
@@ -2796,19 +2809,6 @@
     "title_th": "Gemini Omni 1.2 Flash - โมเดลการสร้างวิดีโอแบบมัลติโมดัล",
     "summary_th": "คืออะไร: เป็นโมเดลการสร้างวิดีโอแบบมัลติโมดัลจาก Google ที่สร้างคลิปยาวถึง 15 วินาที | ดีกว่าเดิม: มีคุณภาพวิดีโอสูงกว่าและใช้เวลาได้อย่างมีประสิทธิภาพมากขึ้น | เอาไปใช้: สร้างวิดีโอจากข้อความหรือรูปภาพสำหรับแอปพลิเคชันต่างๆ",
     "url": "https://openrouter.ai/google/gemini-omni-1.2-flash",
-    "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "or_google_gemini-omni-1_1-flash",
-    "timestamp": "2026-11-04T20:54:28.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini Omni 1.1 Flash - โมเดลการสร้างวิดีโอแบบมัลติโมดัล",
-    "summary_th": "คืออะไร: เป็นโมเดลการสร้างวิดีโอแบบมัลติโมดัลจาก Google ที่รองรับการแปลงภาพเป็นวิดีโอและข้อความเป็นวิดีโอ | ดีกว่าเดิม: มีคุณภาพการสร้างวิดีโอสูงกว่าและรองรับคลิปยาวถึง 15 วินาที | เอาไปใช้: ใช้ในการสร้างเนื้อหาวิดีโอสำหรับแอปพลิเคชันและโครงการสื่อ",
-    "url": "https://openrouter.ai/google/gemini-omni-1.1-flash",
     "tag": "LLM",
     "heat_score": 80,
     "heat_level": 4
