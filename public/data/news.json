@@ -1,5 +1,18 @@
 [
   {
+    "id": "hn_51055600",
+    "timestamp": "2026-12-26T00:25:10.000Z",
+    "score": 5,
+    "vendor": "OpenSource",
+    "category": "Research",
+    "title_th": "บล็อกโพสต์ชี้ Bash อาจเป็นเครื่องมือเดียวที่ Coding Agent ต้องการ",
+    "summary_th": "บทความวิเคราะห์ว่าการให้ Coding Agent เข้าถึงคำสั่ง Bash โดยตรงมีประสิทธิภาพและยืดหยุ่นสูงกว่าการใช้เครื่องมือเฉพาะทางหลายตัว | ลดความซับซ้อนในการออกแบบสถาปัตยกรรม Agent และลดข้อจำกัดของ API | นำไปประยุกต์ใช้ในการสร้างและปรับแต่ง AI Developer Agents ที่เน้นการรันคำสั่งผ่านเทอร์มินัล",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "tag": "Agents",
+    "heat_score": 50,
+    "heat_level": 3
+  },
+  {
     "id": "hn_51051727",
     "timestamp": "2026-12-25T17:35:19.000Z",
     "score": 7,
@@ -2796,19 +2809,6 @@
     "title_th": "Gemini Omni 1.2 Flash โมเดลวิดีโอใหม่จาก Google เร็วขึ้นและต้นทุนต่ำลง",
     "summary_th": "คือโมเดลสร้างวิดีโอเวอร์ชันอัปเดตจาก Google DeepMind ให้ความสอดคล้องและการควบคุมสร้างสรรค์ที่ดีขึ้น | ราคาถูกลงประมาณ 30% สามารถร่างภาพที่ 360p หรือ 720p ในราคาเริ่มต้น 0.07 ดอลลาร์ต่อวินาที | เหมาะสำหรับนักพัฒนาที่ต้องการสร้างหรือแก้ไขวิดีโอด้วย AI แบบหลายรอบพร้อมต้นทุนที่คุ้มค่า",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DaHBTX0JSTExKWXJ0Y0pWaVJQQ1FXc2FEb3Vyd0tKdFlTeTV5TnJWTjc5NnZhNTM1OFhpa0M1VGxQMFRWYU1FNFlQVG51OVNmREZ1b09hcHJFUDg?oc=5",
-    "tag": "LLM",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_79124b390d45d414",
-    "timestamp": "2026-11-05T17:21:00.000Z",
-    "score": 7,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "OpenAI เปิดตัว GPT-6 Cyber โมเดลด้านความมั่นคงปลอดภัยไซเบอร์",
-    "summary_th": "คือโมเดลเฉพาะทางด้านความมั่นคงปลอดภัยที่ออกแบบมาเพื่อค้นหาและยืนยันช่องโหว่ภายในขอบเขตการทดสอบที่ได้รับอนุญาต | สามารถค้นพบช่องโหว่ร้ายแรงที่ยังไม่มีใครรู้จักใน Firefox ได้ถึง 81 รายการ | เหมาะสำหรับวิศวกร AI ที่ทำงานด้านระบบรักษาความปลอดภัยหรือการทดสอบการเจาะระบบอัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAySGFwS1pIbU95UGNjMHFySXgyR1VaQ2hNVURvcy1ib09PUGF3cUVVbUItMmNxNDhkZTRvMFF0bjR2cTVEOU8xdDlBTHJvTVJmMzVqaENGc2RicFlSZjNOWVpR?oc=5",
     "tag": "LLM",
     "heat_score": 70,
     "heat_level": 4
