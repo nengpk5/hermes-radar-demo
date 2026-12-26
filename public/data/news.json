@@ -1,5 +1,23 @@
 [
   {
+    "id": "gn_fa88ee23b5296906",
+    "timestamp": "2026-12-26T07:18:29.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "แนวทางการใช้งาน Claude Code สำหรับโปรเจกต์ขนาดใหญ่บนคลาวด์",
+    "summary_th": "บทความแนะนำวิธีสั่งงาน Claude Code ให้จัดการงานที่มีความซับซ้อนและมีขนาดใหญ่ขึ้น | ช่วยให้จัดการโปรเจกต์ได้มีประสิทธิภาพผ่านระบบ Cloud และการทำ Agentic Testing | นำไปประยุกต์ใช้เป็นแนวทางพัฒนาซอฟต์แวร์ด้วย AI Agent ในระดับโปรดักชันได้ทันที",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12Rnk5YTdQNzJyM1puVmxtLVJudE00Q01pd0pxX29NbFNlMHhmN1c5b0RrVm5HWU0teFVhUERiZ2ltM2R6MXNEWVhsVzBhVHVwdHo5V3lPcm42Wk1vNnBQVQ?oc=5",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Claude Code ใช้ระบบ Agentic Testing พร้อมการจัดการ workload บนคลาวด์ ทำให้การทดสอบและจัดการโค้ดขนาดใหญ่ทำได้เร็วและอัตโนมัติได้ อย่างไรก็ตามยังคงต้องประสานกับโครงสร้างพื้นฐานคลาวด์ที่มีความเสถียรเพื่อให้ผลลัพธ์คงที่",
+      "pros_cons": "ข้อดีหลักคือการลดเวลาในการพัฒนาโดยอัตโนมัติการทดสอบและจัดการโค้ดขนาดใหญ่ในสภาพแวดล้อมคลาวด์ แต่ข้อจำกัดคือต้องใช้ทรัพยากรคลาวด์ที่เพียงพอและอาจเพิ่มความซับซ้อนของการตั้งค่า รวมถึงความเสี่ยงด้านความปลอดภัยของโค้ดที่ถูกอัตโนมัติ",
+      "actionable": "นักพัฒนาสามารถเริ่มทดลองโดยติดตั้ง Claude Code บนอินสตานซ์คลาวด์ขนาดเล็ก ใช้กับโปรเจกต์ย่อยเพื่อสร้าง Agentic Testing workflow แล้วค่อยขยายscale ไปยังโปรเจกต์ผลิตในระบบ CI/CD เพื่อประเมินผลกระทบต่อประสิทธิภาพและต้นทุน"
+    }
+  },
+  {
     "id": "or_tencent_hy4_1-flash_tee",
     "timestamp": "2026-12-24T04:01:42.000Z",
     "score": 6,
@@ -2797,19 +2815,6 @@
     "summary_th": "คือโมเดล AI แบบโอเพนซอร์สตัวใหม่จาก Tencent ที่ถูกจัดอยู่ในกลุ่มโมเดลชั้นนำของโลก | มาพร้อมประสิทธิภาพสูงและเปิดให้นักพัฒนาใช้งานอย่างอิสระ | สามารถนำไปปรับแต่งหรือใช้เป็นพื้นฐานในการสร้างแอปพลิเคชัน AI ได้ทันที",
     "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
     "tag": "LLM",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "gn_cf1fb27303995a35",
-    "timestamp": "2026-11-05T16:54:19.000Z",
-    "score": 6,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "OpenAI เปิดตัว Private Safety Processing ตรวจสอบความปลอดภัย API โดยไม่เก็บข้อมูลผู้ใช้",
-    "summary_th": "คือฟีเจอร์ความปลอดภัยใหม่ที่ให้ OpenAI ตรวจสอบคำขอ API ด้านความปลอดภัยโดยไม่เก็บบันทึกคำถามหรือคำตอบของผู้ใช้ | ข้อมูลยังคงอยู่ในสภาพแวดล้อมของผู้ใช้และถูกตรวจสอบโดยระบบอัตโนมัติ ไม่ใช่บุคลากรของ OpenAI | ช่วยให้นักพัฒนาที่กังวลเรื่องความเป็นส่วนตัวสามารถใช้งาน API ได้อย่างมั่นใจมากขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mT3ZjcVdkQjJSRi1lcUQ1Y2RMWEJfeHN3MzlabkZjLVJrV09DYml3cU9hY1BOa1I5NWJncDNNOXhNa3RtYWRlanJJaV9EdUZnLTlNa3RrWmRWZnJ0OW5sag?oc=5",
-    "tag": "Coding",
     "heat_score": 60,
     "heat_level": 3
   }
