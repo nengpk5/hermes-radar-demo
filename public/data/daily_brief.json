@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T06:50:15.001Z",
-  "date_th": "25 ธ.ค. 2569",
-  "headline_th": "Gemini 4, Claude Opus 5.6 และ OpenAI Agents API Beta เปิดศักยภาพ AI ใหม่ด้านการแพทย์, ประสิทธิภาพ และ DevSecOps",
-  "trend_th": "การเน้นโมเดลความเชี่ยวชาญเฉพาะทางร่วมกับเครื่องมือ Agent และ Sandbox ทำให้ AI มีความแม่นยำ, ความปลอดภัย และอัตโนมัติในการพัฒนา",
+  "generated_at": "2026-12-26T06:32:20.317Z",
+  "date_th": "26 ธ.ค. 2569",
+  "headline_th": "ยุคใหม่ของ Coding และ Healthcare AI เมื่อโมเดลเฉพาะทางและ Agent API ทะยานขึ้นแท่นมาตรฐานใหม่",
+  "trend_th": "วงการ AI กำลังเคลื่อนตัวไปสู่การใช้งานแบบ Multi-Agent ที่มีความเฉพาะทางสูง ทั้งในด้านการพัฒนาซอฟต์แวร์และการแพทย์ พร้อมทั้งความท้าทายใหม่ด้านต้นทุนโครงสร้างพื้นฐานและการจัดการ Error ในระดับโปรดักชัน",
   "top_stories": [
     {
-      "title_th": "Gemini 4 เปิดตัวความสามารถทางการแพทย์และการวิจัยคลินิก",
-      "why_it_matters": "ช่วยให้ AI มีความแม่นยำสูงในด้านการวินิจฉัยโรคและวิจัยมะเร็ง ลดต้นทุนการพัฒนาโมเดล",
-      "vendor": "Google",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04dGFPbjNvRllEX1RBLVlJSThnNkFUeEowTWpCeGxEUWROcWpOUDVPRGEzWHJIUkthbVRCd3NtV09zb3otT2k4dDFrclhmbTRYUjJNZ1BJTzhfR2VfNDJpT1lGcw?oc=5"
+      "title_th": "เปิดตัว Agents API Beta พร้อมพรีเซ็ต Agent สำหรับตรวจโค้ดและ CI",
+      "why_it_matters": "ช่วยให้วิศวกร AI สามารถลัดขั้นตอนการพัฒนา DevSecOps Agents และเชื่อมต่อเข้ากับระบบ CI/CD ภายในองค์กรได้ทันทีโดยไม่ต้องเริ่มสร้างจากศูนย์",
+      "vendor": "OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
     },
     {
-      "title_th": "Claude Opus 5.6 ขึ้นแท่นอันดับ 1 ด้านการแพทย์",
-      "why_it_matters": "ทำคะแนน Healthcare ดominant พร้อมลด Hallucination 25% ทำให้การใช้ AI ในระบบสาธารณสุขมีความเชื่อถือได้",
+      "title_th": "Claude Opus 5.6 ขึ้นแท่นอันดับ 1 ด้านการแพทย์บน Artificial Analysis",
+      "why_it_matters": "ตอกย้ำความสามารถของโมเดลในการใช้งานเฉพาะทางระดับสูงด้วยอัตรา Hallucination ที่ลดลง เหมาะสำหรับการนำไปต่อยอดสร้างแอปพลิเคชันวิเคราะห์ข้อมูลสุขภาพและเคสโรคซับซ้อน",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FeUhIbGFkTDZnd2RSNllBMTB5UXhBMDYyaC0wYy1rbjd1ajA3MXJwSWhMcVFEWk52VFg4czVYY01HZ0VjM0FJSlhWVmc0dUhMMkZKcWdnYkx4aDcxNUFFT2NJaXFldXc?oc=5"
     },
     {
-      "title_th": "OpenAI Agents API Beta มาพร้อม Agent ตรวจสอบ CI และความปลอดภัย",
-      "why_it_matters": "ช่วยให้ทีม DevSecOps ลดเวลาเขียน Agent จากศูนย์และเชื่อมต่อกับ CI/CD อย่างรวดเร็ว",
-      "vendor": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
+      "title_th": "ประเด็นร้อน Claude 5.6 ยกเลิกฟีเจอร์การันตี JSON Output และคิดเงินเมื่อเกิดความผิดพลาด",
+      "why_it_matters": "เป็นจุดเปลี่ยนสำคัญที่บังคับให้นักพัฒนาต้องปรับปรุงกลยุทธ์การจัดการ Error และโครงสร้าง Prompt ใหม่ เพื่อควบคุมต้นทุนและป้องกันความเสียหายในสถาปัตยกรรม AI Agent",
+      "vendor": "Anthropic",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
     }
   ],
-  "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+  "model_used": "gemini-3.5-flash-lite"
 }
