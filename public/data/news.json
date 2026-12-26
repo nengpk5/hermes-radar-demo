@@ -1,5 +1,23 @@
 [
   {
+    "id": "gn_bf1e302974618442",
+    "timestamp": "2026-12-21T19:36:51.000Z",
+    "score": 9,
+    "vendor": "Anthropic",
+    "category": "Model Release",
+    "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 รุ่นใหม่ล่าสุด",
+    "summary_th": "โมเดล AI ตระกูล Claude รุ่นใหม่ที่ฉลาดขึ้นอย่างมาก | รองรับงานเขียนโค้ด การวิเคราะห์ และการออกแบบได้ดีขึ้น พร้อมระบบความปลอดภัยที่เข้มงวด | นำไปใช้พัฒนา AI Agent ขั้นสูงและระบบผู้ช่วยเขียนโค้ดที่มีความซับซ้อนสูงได้",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5",
+    "tag": "Agents",
+    "heat_score": 90,
+    "heat_level": 5,
+    "deep_dive_th": {
+      "highlights": "โมเดล Claude Opus 5.6 และ Sonnet 5.6 เพิ่มศักยภาพทางการเขียนโค้ดและการวิเคราะห์อย่างมีนัยสำคัญ สถาปัตยกรรมใหม่ปรับปรุงให้มีประสิทธิภาพสูงขึ้นและระบบความปลอดภัยเข้มงวดกว่าเดิม",
+      "pros_cons": "ข้อดีคือความเร็วและความแม่นยำที่เพิ่มขึ้นเหมาะสำหรับ AI Agent และช่วยเขียนโค้ดระดับสูง ข้อจำกัดคือต้นทุนการใช้งานอาจสูงกว่ารุ่นก่อนและต้องการการทดสอบความปลอดภัยอย่างละเอียดก่อน deploy",
+      "actionable": "นักพัฒนาสามารถทดลองใช้ Claude 5.6 สร้าง AI Agent ที่เขียนและปรับโค้ดเองได้ ระบบเหมาะสำหรับพัฒนาช่วยเขียนโค้ดอัจฉริยะที่ต้องการความเข้าใจบริบทลึก"
+    }
+  },
+  {
     "id": "hn_51062875",
     "timestamp": "2026-12-26T16:19:19.000Z",
     "score": 8,
@@ -2812,19 +2830,6 @@
     "summary_th": "อัปเดตข่าวสารและเครื่องมือ AI ใหม่รวมถึง GPT-6 Cyber จาก OpenAI | ช่วยให้มีความสามารถด้านความปลอดภัยและประสิทธิภาพการประมวลผลสูงขึ้น | นำไปประยุกต์ใช้กับงานระบบความปลอดภัยไซเบอร์และพัฒนาเอเจนต์ขั้นสูงได้",
     "url": "https://bsky.app/profile/altryne.bsky.social/post/3mzmkclp5522h",
     "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_64bec8ad64e0dc78",
-    "timestamp": "2026-11-05T17:08:19.000Z",
-    "score": 8,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Gemini Omni 1.2 Flash ประสิทธิภาพสูงขึ้นและคุ้มค่ากว่าเดิม",
-    "summary_th": "โมเดล Multimodal เล็กรุ่นใหม่จาก Google ที่เพิ่มความคุ้มค่าด้านต้นทุน ขยายขีดจำกัดการสร้างวิดีโอเป็น 15 วินาทีพร้อมความต่อเนื่องของฉากที่ดีขึ้น | ดีกว่าเดิมด้วยการประหยัดต้นทุนและปรับปรุงเสียงตัวละครให้สมจริงยิ่งขึ้น | เหมาะสำหรับนำไปพัฒนาแอปพลิเคชันด้านวิดีโอ การตัดต่ออัตโนมัติ และระบบสนทนาเสียงแบบเรียลไทม์",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPSkVZVExtVGJfeHR4dFBVeFZPVkYwRlNTQkZLUlpoeHN0all6WEE2RUdGYnB4UUZ1bnFGVzRZcnBwZFdoek9OakZiSml0d2VIdnNxY3FZWC13S0ExMHc?oc=5",
-    "tag": "Open Source",
     "heat_score": 80,
     "heat_level": 4
   }
