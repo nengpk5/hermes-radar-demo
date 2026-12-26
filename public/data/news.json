@@ -1,5 +1,18 @@
 [
   {
+    "id": "or_tencent_hy4_1-flash_tee",
+    "timestamp": "2026-12-24T04:01:42.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เทนเซนต์เปิดตัว Hy4.1 Flash (TEE) บน OpenRouter",
+    "summary_th": "โมเดล Multimodal Reasoning แบบ Open-weight ขนาด 12B พารามิเตอร์จาก Tencent รองรับอินพุตภาพและข้อความ พร้อมความยาว Context ยาวถึง 1 ล้านโทเค็น | ทำงานได้รวดเร็วและประหยัดต้นทุนกว่ารุ่นเรือธง | เหมาะสำหรับนำไปพัฒนาแอปพลิเคชัน AI ที่ต้องวิเคราะห์เอกสารยาวๆ หรือประมวลผลภาพร่วมกับข้อความ",
+    "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
+    "tag": "Open Source",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hn_51055600",
     "timestamp": "2026-12-26T00:25:10.000Z",
     "score": 5,
@@ -2799,18 +2812,5 @@
     "tag": "Coding",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "gn_6bc1650b876783bc",
-    "timestamp": "2026-11-05T17:10:05.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Gemini Omni 1.2 Flash โมเดลวิดีโอใหม่จาก Google เร็วขึ้นและต้นทุนต่ำลง",
-    "summary_th": "คือโมเดลสร้างวิดีโอเวอร์ชันอัปเดตจาก Google DeepMind ให้ความสอดคล้องและการควบคุมสร้างสรรค์ที่ดีขึ้น | ราคาถูกลงประมาณ 30% สามารถร่างภาพที่ 360p หรือ 720p ในราคาเริ่มต้น 0.07 ดอลลาร์ต่อวินาที | เหมาะสำหรับนักพัฒนาที่ต้องการสร้างหรือแก้ไขวิดีโอด้วย AI แบบหลายรอบพร้อมต้นทุนที่คุ้มค่า",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DaHBTX0JSTExKWXJ0Y0pWaVJQQ1FXc2FEb3Vyd0tKdFlTeTV5TnJWTjc5NnZhNTM1OFhpa0M1VGxQMFRWYU1FNFlQVG51OVNmREZ1b09hcHJFUDg?oc=5",
-    "tag": "LLM",
-    "heat_score": 70,
-    "heat_level": 4
   }
 ]
