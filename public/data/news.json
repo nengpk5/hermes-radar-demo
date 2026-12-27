@@ -1,5 +1,18 @@
 [
   {
+    "id": "hf_TelegramMessenger_TinyASR",
+    "timestamp": "2026-12-17T03:48:21.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "TelegramMessenger ปล่อยโมเดล TinyASR สำหรับแปลงเสียงเป็นข้อความ",
+    "summary_th": "โมเดล Speech Recognition ขนาดเล็กจาก Telegram บน HuggingFace | ทำงานได้รวดเร็วและใช้ทรัพยากรน้อยกว่าเดิม | นำไปประยุกต์ใช้ทำระบบถอดเสียงแบบเรียลไทม์หรือแอปพลิเคชันแชทบอทเสียง",
+    "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+    "tag": "Open Source",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hn_51074534",
     "timestamp": "2026-12-27T15:01:07.000Z",
     "score": 8,
@@ -2823,19 +2836,6 @@
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
     "tag": "Open Source",
     "heat_score": 90,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50393235",
-    "timestamp": "2026-11-06T15:07:47.000Z",
-    "score": 7,
-    "vendor": "Tooling",
-    "category": "Dev Tool",
-    "title_th": "Agentic Identity Broker เครื่องมือจัดการ OAuth Delegation สำหรับ AI Agents",
-    "summary_th": "ระบบจัดการสิทธิ์และยืนยันตัวตนสำหรับ AI Agents ผ่าน OAuth | ช่วยให้ตัวแทน AI สามารถขอสิทธิ์เข้าถึงบริการต่างๆ ได้อย่างปลอดภัยและมีการควบคุมที่ดี | นำไปใช้รักษาความปลอดภัยในสถาปัตยกรรมระบบ Multi-Agent ที่ต้องเข้าถึง API ภายนอก",
-    "url": "https://github.com/zalando-incubator/agentic-identity-broker",
-    "tag": "Agents",
-    "heat_score": 70,
     "heat_level": 4
   }
 ]
