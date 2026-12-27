@@ -1,75 +1,81 @@
 {
-  "generated_at": "2026-12-22T14:36:59.255Z",
-  "period_th": "16 ธ.ค. – 22 ธ.ค. พ.ศ. 2569",
-  "items_analyzed": 40,
-  "executive_summary_th": "สัปดาห์นี้วงการ AI ร้อนแรงด้วยการเปิดตัวโมเดลเรือธงรุ่นใหม่ ทั้ง Claude 5.6 จาก Anthropic, GPT-6.2 จาก OpenAI และตระกูล Gemini จาก Google ที่ยกระดับความสามารถด้าน Agent และการเขียนโค้ดอย่างก้าวกระโดด พร้อมการเติบโตของเครื่องมือ Developer Tool อย่าง Claude Ship และระบบความปลอดภัยขั้นสูง",
+  "generated_at": "2026-12-27T18:41:55.490Z",
+  "period_th": "22 ธ.ค. – 28 ธ.ค. พ.ศ. 2569",
+  "items_analyzed": 37,
+  "executive_summary_th": "สัปดาห์นี้วงการ AI คึกคักด้วยการเปิดตัวโมเดลตระกูลเรือธงรุ่นใหม่จาก Anthropic (Claude 5.6 Sonnet และ Opus) ที่ยกระดับความสามารถในการเขียนโค้ดและรัน Long-horizon agent ได้อย่างก้าวกระโดด ขณะที่ฝั่ง OpenAI และ Google ก็มีการปล่อยโมเดลเฉพาะทางด้านการเงิน ความปลอดภัย และการแพทย์ รวมถึงเครื่องมือ Developer Tools ใหม่ๆ ที่ช่วยสนับสนุนการสร้าง AI Agent ในระดับโปรดักชัน",
   "top_models": [
     {
       "name": "Claude Opus 5.6",
       "vendor": "Anthropic",
-      "takeaway_th": "โมเดลเรือธงรุ่นใหม่ที่ยกระดับความสามารถด้านเหตุผลซับซ้อนและการเขียนโค้ดสำหรับ Long-horizon agentic work ในราคาเดิม",
+      "takeaway_th": "โมเดลเรือธงรุ่นใหม่ที่ยกระดับความสามารถด้านการเขียนโค้ด การแก้ปัญหาซับซ้อน และการทำ Long-horizon agentic work ได้อย่างยอดเยี่ยม",
       "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
-    },
-    {
-      "name": "GPT-6.2 Astra",
-      "vendor": "OpenAI",
-      "takeaway_th": "โมเดลตัวใหม่ที่สร้างสถิติทำลายสถิติ Code Golf ของวิศวกร Google ได้เป็นรุ่นแรก โดดเด่นด้านการเขียนโค้ดกระชับและมีประสิทธิภาพสูง",
-      "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
     },
     {
       "name": "Claude Sonnet 5.6",
       "vendor": "Anthropic",
-      "takeaway_th": "โมเดลคลาส Sonnet รุ่นใหม่ที่ฉลาดขึ้น รองรับงานโค้ดปริมาณมากและงานเอเจนต์ได้ดียิ่งขึ้น เหมาะสำหรับ AI Coding Assistant",
+      "takeaway_th": "โมเดลระดับท็อปสำหรับงานเขียนโค้ดและงานความรู้ทั่วไป ที่เพิ่มประสิทธิภาพสูงขึ้นแต่ยังคงราคาต่อโทเค็นเดิม",
       "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
     },
     {
-      "name": "Gemini 4 Neon",
+      "name": "Gemini Helium",
       "vendor": "Google",
-      "takeaway_th": "โมเดลตระกูลใหม่จาก Google ที่เน้นงานเขียนโค้ดซับซ้อนและการให้เหตุผลเชิงวิเคราะห์ระดับองค์กร",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tMGpOVVpWR1NfUURuQzUzanpyN3ZLNTJGZDllYmlsWmVGbDZobVR2NUdRRm1mSmdiV2htNnV5X3plRjktaEN3TmZoNl9WM3NYSlN5eVZta3hZUUk?oc=5"
+      "takeaway_th": "โมเดล Coding Agent ขนาดเล็กจาก Google ที่ให้คะแนนทักษะการเขียนโค้ดใกล้เคียงรุ่นใหญ่แต่ประหยัดต้นทุนและเวลามากกว่า",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ob3ROdmRKRWlPQlZrOXFqbGJyS21pd0l6UHd2ZWJ2VkpaT2kxREVPN1F0MWNaZ2FJM3loVVJpUzBKRUxzSXBpeTRPVFZCcVM0ZXlYOHNHcXNqZ0M2QU10WGhrOXBJOHM?oc=5"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "vendor": "DeepSeek",
+      "takeaway_th": "โมเดลเน้นความเร็วและความคุ้มค่ารุ่นใหม่ผ่าน API ที่ช่วยประหยัดต้นทุนในการรันงาน Production ได้มหาศาล",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aemw5eVBXUko4NjdxS3NyUkpGd0dhZlZ4TGliQzlCTExWYVlMZFNsTW03X0dWTG5PUjlMN1NwT0Y1Y2R3WmI5aU5pc3dvY3Fkd0lNNzNfR3FHbmhFb2FNRC05cnZ6VmM?oc=5"
+    },
+    {
+      "name": "GPT-6.2 Cyber",
+      "vendor": "OpenAI",
+      "takeaway_th": "โมเดลเหตุผลวิเคราะห์เฉพาะทางด้านความปลอดภัยไซเบอร์ ช่วยตรวจโค้ด เขียนแพตช์ และตรวจสอบช่องโหว่ได้อย่างแม่นยำ",
+      "url": "https://openrouter.ai/openai/gpt-6.2-cyber"
     }
   ],
   "top_tools": [
     {
-      "name": "Claude Ship",
-      "takeaway_th": "เครื่องมือช่วยอัตโนมัติในการรีวิว Pull Request แก้ไขโค้ด และอนุมัติการทำงานตามนโยบายทีมเพื่อเร่งความเร็ว CI/CD",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GNlUzNi1Vd0xSUFpXWEhOeTJyNVFrOWFCMUhIS2w4RjJjbl9nWC1RS1lNWGtVZ3pwMEdKbVdvME5MT0lZRUxhazkzVnh3RWtmZVN1dmdpREZha2U3bURVMg?oc=5"
+      "name": "Agents API Beta",
+      "takeaway_th": "ชุด API พร้อมพรีเซ็ต Agent สำเร็จรูปจาก OpenAI สำหรับตรวจโค้ด วิเคราะห์ CI และตรวจสอบความปลอดภัย ช่วยลดเวลาพัฒนา DevSecOps",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
     },
     {
-      "name": "Gemini API CLI",
-      "takeaway_th": "Command Line Tool ที่ช่วยให้การเชื่อมต่อโมเดล Gemini เข้ากับ Coding Agent และ Terminal Workflow ทำได้ง่ายและรวดเร็วขึ้น",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwYkNYcldEM3A5WC1XN2tFRVZnUkZyV1VCRUs5UG0yaVpIYXVZTnk0RXFaVW0yRkk5dm5hX0NGTGpsUGNsdUFJNUtKVGhMWGt6SzgtQVRWZVo2Ni12NzJzbUdIdVl0dw?oc=5"
+      "name": "Inferrax",
+      "takeaway_th": "เอ็นจิ้นรัน LLM บน Rust และ Metal ช่วยให้รันโมเดล MoE ขนาดใหญ่ 95B บนอุปกรณ์ Apple Silicon ได้ด้วยหน่วยความจำที่น้อยลง",
+      "url": "https://github.com/erfanzar/inferrex"
     },
     {
-      "name": "Shirudo",
-      "takeaway_th": "รันไทม์ eBPF จาก OpenAI และ Cisco ที่ช่วยให้ AI เอเจนต์เขียนกฎป้องกันช่องโหว่บน Linux ได้แบบเรียลไทม์",
-      "url": "https://openai.com/index/introducing-shirudo/"
+      "name": "Claude Code Projects",
+      "takeaway_th": "ฟีเจอร์ใหม่ที่ช่วยให้โปรเจกต์ AI ที่มี Context แยกกันสามารถสื่อสารและดึงข้อมูลข้ามโมดูลกันเองได้ เหมาะกับงานโค้ดขนาดใหญ่",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wdm92MDQzZXJQS1BReU1maXJ2aXZaSmZSOHNNT1pqbUZFSVZ1NnRCNGJoMjBJdjVWdFc2cFdkcFdZdjMwemx6eE5wU0dOcFNzNHJnS3BzeVFXbW1KYWctaQ?oc=5"
     }
   ],
   "vendor_highlights": [
     {
       "vendor": "Anthropic",
-      "summary_th": "เปิดตัว Claude Opus 5.6 และ Sonnet 5.6 พร้อมเครื่องมือใหม่อย่าง Claude Ship และฟีเจอร์เดสก์ท็อปแอปพลิเคชันสำหรับ Artifacts"
-    },
-    {
-      "vendor": "OpenAI",
-      "summary_th": "เปิดตัว GPT-6.2 Cyber และ GPT-6.2 Astra พร้อมความร่วมมือกับ Cisco เปิดตัวรันไทม์ความปลอดภัย Shirudo"
+      "summary_th": "เปิดตัวโมเดลตระกูล Claude 5.6 ทั้ง Sonnet และ Opus พร้อมอัปเดตฟีเจอร์สำหรับ Developer Tools และความสามารถด้าน Agent ที่โดดเด่นในสัปดาห์นี้"
     },
     {
       "vendor": "Google",
-      "summary_th": "เปิดตัวตระกูลโมเดล Gemini 4 Neon และ Gemini Helium พร้อมเครื่องมือ Gemini API CLI สำหรับนักพัฒนา"
+      "summary_th": "เน้นการพัฒนาโมเดลเฉพาะทาง เช่น Gemini Helium สำหรับงานโค้ด และการประยุกต์ใช้โมเดลทางการแพทย์ รวมถึงแนวทางสร้างระบบ Agent ด้วย ADK และ MCP"
     },
     {
-      "vendor": "OpenSource",
-      "summary_th": "มีการปล่อยโมเดลใหม่เช่น Meta Muse Glimmer 1.5 และโปรเจกต์ Bare Metal Qwen สำหรับรันโมเดลบนฮาร์ดแวร์โดยตรง"
+      "vendor": "OpenAI",
+      "summary_th": "เปิดตัว Agents API ในสถานะ Beta พร้อมโมเดลเฉพาะทางด้านการเงินและไซเบอร์อย่าง GPT-6.2 Cyber เพื่อเจาะตลาดองค์กรและนักพัฒนา"
     },
     {
       "vendor": "DeepSeek",
-      "summary_th": "ปล่อย DeepSeek-V4.1-Flash บน HuggingFace เพื่อเพิ่มความเร็วและลดต้นทุนการทำ Inference"
+      "summary_th": "ปล่อยโมเดล DeepSeek V4.1 Flash เน้นจุดเด่นด้านความเร็วและต้นทุนที่ถูกลงอย่างมากเพื่อตอบโจทย์งาน Production"
+    },
+    {
+      "vendor": "OpenSource",
+      "summary_th": "มีความเคลื่อนไหวของโมเดลขนาดเล็กอย่าง Tencent Hy4.1 Flash และการเติบโตของเครื่องมือ Local-first บนแล็ปท็อป"
     },
     {
       "vendor": "Tooling",
-      "summary_th": "การอัปเดต Llama.cpp สำหรับชิป AMD และการเปิดตัวแพลตฟอร์ม Moat เป็นทางเลือกใหม่แทน OpenRouter"
+      "summary_th": "Intel อัปเดตซอฟต์แวร์รองรับ GPU D270 สำหรับรันโมเดล AI ยุคใหม่บนฮาร์ดแวร์ของตนเอง"
     }
   ],
   "model_used": "gemini-3.5-flash-lite"
