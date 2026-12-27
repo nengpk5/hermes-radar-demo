@@ -1,5 +1,18 @@
 [
   {
+    "id": "hn_51070459",
+    "timestamp": "2026-12-27T04:46:00.000Z",
+    "score": 5,
+    "vendor": "Tooling",
+    "category": "Dev Tool",
+    "title_th": "Intel เปิดตัวซอฟต์แวร์รองรับ GPU D270 สำหรับโมเดล AI ยุคใหม่",
+    "summary_th": "คืออะไร: อัปเดตซอฟต์แวร์ของ Intel สำหรับจัดการ GPU D270 รองรับโมเดล AI รุ่นใหม่ๆ | ดีกว่าเดิมยังไง: ช่วยเพิ่มประสิทธิภาพและความเข้ากันได้ในการรัน AI บนฮาร์ดแวร์ Intel | เอาไปใช้อะไรต่อได้: ใช้ปรับแต่งและรันโมเดล AI บนโครงสร้างพื้นฐานที่เป็นฮาร์ดแวร์ Intel",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "tag": "Hardware",
+    "heat_score": 50,
+    "heat_level": 3
+  },
+  {
     "id": "gn_bf1e302974618442",
     "timestamp": "2026-12-21T19:36:51.000Z",
     "score": 9,
@@ -2819,18 +2832,5 @@
     "tag": "LLM",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "bsky_bafyreigyhofl6tytiejqiofeiblninhtmqwijtae5p3ovewaqypygbwneu",
-    "timestamp": "2026-11-06T04:30:06.957991+00:00",
-    "score": 8,
-    "vendor": "OpenAI",
-    "category": "Model Release",
-    "title_th": "สรุปประเด็นร้อนวงการ AI: OpenAI เปิดตัว GPT-6 Cyber พร้อมเทคโนโลยีอัปเดตโมเดล",
-    "summary_th": "อัปเดตข่าวสารและเครื่องมือ AI ใหม่รวมถึง GPT-6 Cyber จาก OpenAI | ช่วยให้มีความสามารถด้านความปลอดภัยและประสิทธิภาพการประมวลผลสูงขึ้น | นำไปประยุกต์ใช้กับงานระบบความปลอดภัยไซเบอร์และพัฒนาเอเจนต์ขั้นสูงได้",
-    "url": "https://bsky.app/profile/altryne.bsky.social/post/3mzmkclp5522h",
-    "tag": "LLM",
-    "heat_score": 80,
-    "heat_level": 4
   }
 ]
