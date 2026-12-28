@@ -1,5 +1,23 @@
 [
   {
+    "id": "gn_b76f4f4bf206df8c",
+    "timestamp": "2026-12-27T21:56:34.000Z",
+    "score": 8,
+    "vendor": "DeepSeek",
+    "category": "Model Release",
+    "title_th": "DeepSeek V4.1 Flash เปิดให้ใช้งานฟรีผ่าน Perplexity แล้ว",
+    "summary_th": "โมเดลภาษาขนาดใหญ่รุ่นใหม่ DeepSeek V4.1 Flash ที่เปิดให้ทดลองใช้ฟรีบนแอปและ CLI | มีความเร็วสูงและประสิทธิภาพการประมวลผลโค้ดที่ดีขึ้นกว่าเดิม | นำไปใช้ทดสอบเขียนโค้ดและช่วยงานพัฒนาซอฟต์แวร์ผ่าน Perplexity ได้ทันที",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FaDNwNDBJUkxwbVZ3WUFyLXRJbEpPeTBFaldZZkhRSG9Hd1d0QUlDbk9URTBYdUNzRjNFcUlxbzM5NEZ1Y2t5RkNGRWJpY0xDMHkxRmJnSzVmS19aN0d6Q1BZUms?oc=5",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "DeepSeek V4.1 Flash มาพร้อมความเร็วการประมวลผลที่เพิ่มขึ้นและความสามารถด้านโค้ดที่ลดล่ะเวลา (latency) ได้ดีกว่ารุ่นก่อนหน้า ทั้งยังเปิดให้ทดลองใช้ฟรีทั้งทางแอปมือถือและ CLI ทำให้การเข้าถึงเป็นไปได้ง่ายขึ้นกว่าเดิม นอกจากนี้โมเดลยังแสดงประสิทธิภาพในการเขียนและ refactor โค้ดที่ชัดเจนกว่า",
+      "pros_cons": "ข้อดีหลักคือความเร็วสูง ประสิทธิภาพด้านการเขียนโค้ดที่ดีขึ้น และการให้บริการฟรีผ่าน Perplexity ที่ลดต้นทุนการใช้งาน ข้อจำกัดคือขีดจำกัดของสิทธิ์ฟรีเทียร์อาจส่งผลต่อปริมาณการใช้งานสูง และความพร้อมสำหรับการใช้งานระดับองค์กรอาจต้องมีการทดสอบเพิ่มเติมเกี่ยวกับความเป็นส่วนตัวและคุณภาพผลลัพธ์",
+      "actionable": "นักพัฒนาสามารถเริ่มต้นได้ทันทีโดยใช้ CLI ของ Perplexity เพื่อทดสอบการสร้างหรือปรับปรุงโค้ดในโปรเจกต์จริง และนำผลลัพธ์ไป Benchmark เปรียบเทียบกับรุ่นก่อนหรือโมเดลคู่แข่ง เพื่อพิจารณานำไปใช้ใน Pipeline Development ได้ หากผลลัพธ์ตรงตามเป้าหมาย"
+    }
+  },
+  {
     "id": "hf_TelegramMessenger_TinyASR",
     "timestamp": "2026-12-17T03:48:21.000Z",
     "score": 6,
@@ -2824,18 +2842,5 @@
     "tag": "Open Source",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "hn_50392118",
-    "timestamp": "2026-11-06T13:35:27.000Z",
-    "score": 9,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google เปิดตัว Gemini Omni 1.2 Flash สำหรับนักพัฒนา",
-    "summary_th": "โมเดลตระกูล Omni รุ่นใหม่เน้นความเร็วและการประมวลผลแบบ Multimodal | ทำงานได้รวดเร็วและมีประสิทธิภาพสูงขึ้นกว่ารุ่นก่อนหน้า เหมาะกับงาน Real-time | นำไปพัฒนาแอปพลิเคชันเสียงและแชทบอทที่ต้องการตอบสนองทันทีได้ดี",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-    "tag": "Open Source",
-    "heat_score": 90,
-    "heat_level": 4
   }
 ]
