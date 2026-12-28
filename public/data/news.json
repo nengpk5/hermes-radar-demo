@@ -1,5 +1,23 @@
 [
   {
+    "id": "hn_51086720",
+    "timestamp": "2026-12-28T12:43:26.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้วผ่าน FastMCP",
+    "summary_th": "คือการเพิ่มซัพพอร์ต MCP (Model Context Protocol) เข้าไปในเฟรมเวิร์ก FastAPI | ช่วยให้นักพัฒนาสร้างและเชื่อมต่อ AI Agents กับ Tool ภายนอกได้ง่ายและมีมาตรฐานยิ่งขึ้น | นำไปประยุกต์ใช้สร้าง Custom MCP Servers สำหรับเชื่อมต่อฐานข้อมูลหรือ API ภายในองค์กรได้อย่างรวดเร็ว",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการผ่าน FastMCP ทำให้การสร้างและเชื่อมต่อ AI Agents กับ Tool ภายนอกเป็นเรื่องง่ายและมีมาตรฐาน รวมถึงการพัฒนา Custom MCP Servers เพื่อเชื่อมต่อฐานข้อมูลหรือ API ภายในองค์กรได้อย่างรวดเร็ว การใช้งานนี้ช่วยลดเวลาในการสร้างโซลูชัน AI Agent ที่ต้องการเข้าถึงฟังก์ชันการทำงานของระบบได้อย่างมีประสิทธิภาพ",
+      "pros_cons": "ข้อดีหลักคือการมาตรฐานการสื่อสารระหว่าง AI Agents กับ Tool ทำให้การพัฒนาโซลูชันเป็น scales ได้เร็วขึ้นและลดความซับซ้อนในการเชื่อมต่อ API ภายในองค์กร ข้อจำกัดคือต้องมีการดำเนินการสร้าง MCP Server ตัวเองอาจเพิ่มงานพัฒนาและอาจมีปัญหาด้านประสิทธิภาพหรือความเข้ากันกับโครงสร้างเก่า",
+      "actionable": "ลองสร้าง MCP Server ง่ายๆ เช่น เชื่อมต่อกับฐานข้อมูล SQLite แล้วรวมเข้ากับ FastAPI เพื่อให้ AI Agent สามารถเรียกใช้งานผ่าน endpoint ที่กำหนดเอง ใช้กรณีนี้เพื่อทดสอบการทำงานของ Agent frameworks เช่น LangChain หรือ LlamaIndex ในสภาพแวดล้อม Production"
+    }
+  },
+  {
     "id": "gn_ce94796a99e2457b",
     "timestamp": "2026-12-27T21:03:49.000Z",
     "score": 8,
@@ -2833,19 +2851,6 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZSmNIWUJQYzVFYkQ5X3hUTE16T3pvUUNqZ09EcEVkLUQ2eGRydWFPZkNoRG9VcGRlTkdjc3FrQVFXWFk5bE5xblBRVGgyNXFZS01DLW1zajVERHJtb202Rk9R?oc=5",
     "tag": "Agents",
     "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_3f91fd3ea61c6289",
-    "timestamp": "2026-11-06T19:08:57.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Benchmark",
-    "title_th": "เปิดตัว BioBasicsBench วัดประสิทธิภาพ AI Agent ด้านการวิเคราะห์ห้องปฏิบัติการเปียก",
-    "summary_th": "คือ Benchmark ใหม่ที่พัฒนาขึ้นร่วมกับ Ligo สำหรับทดสอบความสามารถ AI Agent ในงานวิเคราะห์ข้อมูลการทดลองชีววิทยาและออกแบบเอนไซม์ | ดีกว่าเดิมยังไง มีชุดทดสอบจากงานทดลองจริงถึง 100 งาน ช่วยให้วัดผลความแม่นยำของ Agent ในงานวิทยาศาสตร์ได้ชัดเจนขึ้น | นำไปใช้ประเมินและพัฒนา AI Agent สำหรับงานวิจัยด้าน Biotech และห้องปฏิบัติการอัตโนมัติ",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4walprN05lOGczWlNMYTlPOUV1MjNrV2xSNjNIZHVjTHZkV0VNb3JvNVkwUE11cTRDQUd3bC1uRjNWd2JHZGtiMThjOGotR3JmTjR4YUFMZ29QNXM?oc=5",
-    "tag": "Agents",
-    "heat_score": 70,
     "heat_level": 4
   }
 ]
