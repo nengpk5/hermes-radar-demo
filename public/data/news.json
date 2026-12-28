@@ -1,5 +1,23 @@
 [
   {
+    "id": "gn_ce94796a99e2457b",
+    "timestamp": "2026-12-27T21:03:49.000Z",
+    "score": 8,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "ดราม่า Anthropic ฝังโมดูลตรวจสอบเครื่องใน Claude Desktop",
+    "summary_th": "คือระบบตรวจสอบเครื่อง (Umber Finch) ใน Claude Desktop ที่ถูกพบว่าทำงานโดยอิงจากเซิร์ฟเวอร์ | ดีกว่าเดิมยังไง ช่วยให้บริษัทตรวจจับฟาร์มบัญชีและการขายสิทธิ์ต่อได้ แต่กระทบความเป็นส่วนตัว | นำไปใช้วิเคราะห์ความปลอดภัยและการจัดการสิทธิ์การใช้งานแอปพลิเคชันเดสก์ท็อป",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MbTdnODRsM0I3TXJkX2FNcVRzMVJKMlRZelR1N055bVk4MFgyQ1NxYkhwaWVhbW40R1NwZWt5YjFjNkRGejJTUFZHZmJNaHRkMXpIa3REeWFaRkVQUUQw?oc=5",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "คลอดดีสก์ท็อปเวอร์ชันใหม่มีโมดูล อัมเบอร์ ฟินช์ ทำงานแบบ server-side เพื่อตรวจสอบกิจกรรมบนเครื่อง ช่วยให้ตรวจจับฟาร์มบัญชีและการโอนย้ายสิทธิ์ได้จริง",
+      "pros_cons": "ข้อดีคือเพิ่มความปลอดภัยและตรวจสอบลิขสิทธิ์เชิงรุกในแอปเดสก์ท็อป แต่ข้อจำกัดคืออาจกระทบความเป็นส่วนตัวและความไว้วางใจของผู้ใช้หากไม่เปิดเผยการทำงาน",
+      "actionable": "นักพัฒนาควรทดสอบใช้งานเพื่อ Monitor การใช้สิทธิ์ในองค์กร และควรเพิ่มตัวเลือกให้ผู้ใช้เปิดปิดโมดูลเพื่อความโปร่งใส พร้อมทั้งใช้ข้อมูลปรับปรุงนโยบายการใช้งานแอป"
+    }
+  },
+  {
     "id": "gn_b76f4f4bf206df8c",
     "timestamp": "2026-12-27T21:56:34.000Z",
     "score": 8,
@@ -2829,18 +2847,5 @@
     "tag": "Agents",
     "heat_score": 70,
     "heat_level": 4
-  },
-  {
-    "id": "hf_ricursiveAI_Ripple-65B-Preview",
-    "timestamp": "2026-11-04T02:41:21.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว Ripple-65B-Preview โมเดลโอเพนซอร์สขนาด 65B บน HuggingFace",
-    "summary_th": "โมเดลภาษาขนาดใหญ่รุ่นพรีวิว 65B ที่กำลังได้รับความนิยมสูงบน HuggingFace | มีขนาดพารามิเตอร์ใหญ่ช่วยให้ความสามารถในการเข้าใจบริบทดีขึ้น | นำไปทดลองรันแบบ Local หรือปรับแต่ง (Fine-tune) สำหรับงานเฉพาะทางได้",
-    "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
-    "tag": "Open Source",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
