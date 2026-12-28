@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-27T06:21:53.993Z",
-  "date_th": "27 ธ.ค. 2569",
-  "headline_th": "ศึก Frontier เดือด! Claude 5.6 ชน Gemini 4 พร้อม Agent Tooling มาเต็ม",
-  "trend_th": "วันนี้ทั้ง Anthropic และ Google ปล่อยโมเดลเรือธงรุ่นใหม่ออกมาเกือบพร้อมกัน ขณะที่ระบบนิเวศ Agent Tooling (Agents API, Claude Code, Playable Pages) กำลังปิดช่องว่างระหว่างโมเดลกับการใช้งาน Production จริง วิศวกร AI ควรตั้งรับด้วยสถาปัตยกรรม Agent แบบ Multi-Vendor และ Benchmark ต้นทุนต่อ Task ก่อนตัดสินใจอัปเกรด",
+  "generated_at": "2026-12-28T07:16:43.148Z",
+  "date_th": "28 ธ.ค. 2569",
+  "headline_th": "DeepSeek, Anthropic และ Google เปิดตัวโมเดลใหม่ที่เร่งประสิทธิภาพและขยายการใช้งาน AI สำหรับวิศวกร",
+  "trend_th": "AI กำลังมุ่งสู่การผสานโมเดลขนาดใหญ่กับเครื่องมือการพัฒนาแบบ open-source และการทำงานบนอุปกรณ์ท้องถิ่น ทำให้การสร้างระบบ AI ที่มีประสิทธิภาพและเป็นส่วนตัวเพิ่มขึ้น",
   "top_stories": [
     {
-      "title_th": "Anthropic เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 โมเดลเรือธงรุ่นใหม่",
-      "why_it_matters": "โมเดลฉลาดขึ้นอย่างมากทั้งงานเขียนโค้ด วิเคราะห์ และออกแบบ พร้อมระบบความปลอดภัยที่เข้มงวด เหมาะนำไปพัฒนา AI Agent ขั้นสูงและผู้ช่วยเขียนโค้ดซับซ้อน ควร Benchmark เทียบกับ Pipeline เดิมก่อนอัปเกรด Production",
+      "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 รุ่นใหม่ล่าสุด",
+      "why_it_matters": "โมเดล Claude Opus 5.6 และ Sonnet 5.6 มีความสามารถในการเขียนโค้ด การวิเคราะห์และการออกแบบที่เหนือกว่า พร้อมระบบความปลอดภัยที่เข้มงวด ทำให้วิศวกรสามารถสร้าง AI Agent ระดับสูงและระบบช่วยเขียนโค้ดที่ซับซ้อนได้",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5"
     },
     {
-      "title_th": "Google เผยศักยภาพ Gemini 4 ด้านการแพทย์และการวิจัยทางคลินิก",
-      "why_it_matters": "โมเดลทำคะแนนเกณฑ์มาตรฐานทางการแพทย์และจีโนมิกส์ได้แม่นยำสูงขึ้นในต้นทุนที่ลดลง นำไปต่อยอดพัฒนา AI ช่วยวินิจฉัยโรคและวิจัยมะเร็งวิทยาได้ โดยเฉพาะการประเมินโมเดล Vertical Domain ด้วย Benchmark เฉพาะทาง",
+      "title_th": "เปิดตัวความสามารถของ Gemini 4 ด้านการแพทย์และการวิจัยทางคลินิก",
+      "why_it_matters": " Gemini 4 มอบความสามารถในการแพทย์และการวิจัยคลินิกที่แม่นยำสูง พร้อมประสิทธิภาพที่ลดต้นทุน ทำให้วิศวกรสามารถพัฒนาระบบ AI ช่วยวินิจฉัยและสนับสนุนการวิจัยทางคลินิกได้อย่างมีประสิทธิภาพ",
       "vendor": "Google",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04dGFPbjNvRllEX1RBLVlJSThnNkFUeEowTWpCeGxEUWROcWpOUDVPRGEzWHJIUkthbVRCd3NtV09zb3otT2k4dDFrclhmbTRYUjJNZ1BJTzhfR2VfNDJpT1lGcw?oc=5"
     },
     {
-      "title_th": "OpenAI เปิด Agents API Beta พร้อม Agent สำเร็จรูปตรวจโค้ดและ CI",
-      "why_it_matters": "มี Agent พร้อมใช้ 3 ตัวสำหรับตรวจ PR, วิเคราะห์ CI และตรวจความปลอดภัย ช่วยลดเวลา Develop Agent งาน DevSecOps จากศูนย์ เชื่อมกับ CI/CD ภายในองค์กรเพื่อลดงานตรวจโค้ดซ้ำซ้อนได้ทันที",
-      "vendor": "OpenAI",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uVkUtTUhncFFkaFVQMjFfT2FuYkNCQjhVZ05LUVJXM2NYNFJycE1uRU81bXlXREM5cE0wYlJoYlpxWU1DUjVhcjluc3F3ZG5HbzZ0bGpxOHJLc01hODlkMw?oc=5"
+      "title_th": "DeepSeek V4.1 Flash เปิดให้ใช้งานฟรีผ่าน Perplexity แล้ว",
+      "why_it_matters": " DeepSeek V4.1 Flash ให้ใช้งานฟรีผ่าน Perplexity พร้อมความเร็วและประสิทธิภาพการประมวลผลโค้ดที่เพิ่มขึ้น ทำให้วิศวกรสามารถทดสอบและพัฒนาโค้ดได้ทันทีโดยไม่ต้องเสียค่าใช้จ่าย",
+      "vendor": "DeepSeek",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FaDNwNDBJUkxwbVZ3WUFyLXRJbEpPeTBFaldZZkhRSG9Hd1d0QUlDbk9URTBYdUNzRjNFcUlxbzM5NEZ1Y2t5RkNGRWJpY0xDMHkxRmJnSzVmS19aN0d6Q1BZUms?oc=5"
     }
   ],
-  "model_used": "prime-intellect/intellect-4:free"
+  "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
 }
