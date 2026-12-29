@@ -1,5 +1,18 @@
 [
   {
+    "id": "hn_51102137",
+    "timestamp": "2026-12-29T11:30:35.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "Trapman: ระบบเขาวงกต Honeypot สำหรับดักจับ AI Attack Agents",
+    "summary_th": "คือเครื่องมือสร้างเขาวงกตเสมือนจริงเพื่อล่อและบล็อก AI Agents ที่พยายามโจมตีระบบ | ดีกว่าเดิมตรงที่ออกแบบมาเฉพาะเจาะจงสำหรับภัยคุกคามจาก Autonomous AI Agents | นำไปประยุกต์ใช้เป็นชั้นป้องกันความปลอดภัย (Security Layer) เพิ่มเติมให้กับระบบ API หรือ Agent ของคุณ",
+    "url": "https://github.com/colombo-77/trapman",
+    "tag": "Agents",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hn_51104011",
     "timestamp": "2026-12-29T14:16:35.000Z",
     "score": 8,
@@ -2849,18 +2862,5 @@
     "tag": "LLM",
     "heat_score": 50,
     "heat_level": 2
-  },
-  {
-    "id": "gn_7e3570634302e73c",
-    "timestamp": "2026-11-07T18:17:43.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "การประยุกต์ใช้ Claude Code ช่วยออกแบบชิ้นงานเฟอร์นิเจอร์และคำนวณรายการวัสดุ",
-    "summary_th": "การใช้ Claude Code ช่วยออกแบบเฟอร์นิเจอร์ทีละชิ้นพร้อมทำรายการวัสดุ (BOM) เพื่อสั่งซื้อ | ช่วยลดขั้นตอนการทำงานและประหยัดต้นทุนกว่าซื้อแบรนด์สำเร็จรูป | นำไปประยุกต์ใช้สร้างระบบ Agent ช่วยออกแบบทางวิศวกรรมหรือสถาปัตยกรรมเบื้องต้นได้",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnLUhfYWF6aC1uaS1ESjhSRHJtQmNMQUFMemY0NWZyWVZmd0ktU0p2TU91Q2VfbEdKb25ibXVIYmh2OUxSRjlhZnFvZlNhcVMtNGpWVUFCRlh3Q0NwY0E?oc=5",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
