@@ -1,5 +1,31 @@
 [
   {
+    "id": "hn_51097527",
+    "timestamp": "2026-12-29T01:30:04.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Dev Tool",
+    "title_th": "แพลตฟอร์มรวบรวมโมเดล AI แบบไม่มีการเซ็นเซอร์",
+    "summary_th": "คืออะไร: บริการรวบรวมและเปิดให้ใช้งานโมเดล AI ที่ปลดล็อกการจำกัดเนื้อหา | ดีกว่าเดิมยังไง: ช่วยให้นักพัฒนาเข้าถึงโมเดลดิบที่ไม่มีการกรองข้อจำกัดจากผู้ให้บริการหลัก | เอาไปใช้อะไรต่อได้: นำไปประยุกต์ใช้กับงานวิจัย, การทดสอบขีดจำกัด หรือกรณีศึกษาที่ต้องการโมเดลที่ไม่ถูกบล็อกการตอบ",
+    "url": "https://openuncensored.com",
+    "tag": "Coding",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
+    "id": "gn_d618f9c91bd059c0",
+    "timestamp": "2026-12-29T01:41:27.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "Anthropic ชี้แจงดราม่าการเก็บข้อมูลฮาร์ดแวร์บน Claude Desktop",
+    "summary_th": "คืออะไร: แถลงการณ์จาก Anthropic กรณีแอป Claude Desktop มีการเก็บข้อมูลฮาร์ดแวร์โดยระบุว่าเป็นบททดสอบป้องกันการทุจริต | ดีกว่าเดิมยังไง: ทำให้ผู้ใช้และนักพัฒนาทราบเหตุผลและขอบเขตการเก็บข้อมูลเชิงลึกมากขึ้น | เอาไปใช้อะไรต่อได้: ใช้เป็นข้อมูลประกอบการตัดสินใจเรื่องความปลอดภัยและความเป็นส่วนตัวในการเลือกใช้เครื่องมือพัฒนา",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZMWl0M0NZQjc3VFlDaUhUZC1aS2ZCaVRBYzNrMWJISEdiMzd0T2VTRUJxMlA4QlVEcGYyOV9JRDhYMkNKWmkycnJzcFpEMGRyYXBKenhEN2lGUlZCN1R6dA?oc=5",
+    "tag": "Coding",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
     "id": "hf_neuphonic_neutts-mini-1",
     "timestamp": "2026-12-15T14:57:55.000Z",
     "score": 6,
@@ -2830,32 +2856,6 @@
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUDVYR2ZBY0VKTWVzMXRsci1hWFVQREN2aG14MmJKQWJNVGxsaXd2SzR4d09jajRwRHFNaTgxcXNBYkxTZ2xYVWprZV9sNXgxTjE5SS1LTW1GeVV0QVJRLXJxT0lodTg?oc=5",
     "tag": "Coding",
     "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "hn_50402212",
-    "timestamp": "2026-11-07T06:39:04.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "เจาะลึกองค์ประกอบสำคัญของหน่วยความจำสำหรับ AI Agent จาก Anthropic",
-    "summary_th": "บทความวิจัยจาก Anthropic ที่อธิบายโครงสร้างและองค์ประกอบของระบบความจำ (Memory) สำหรับ AI Agent | ช่วยให้เข้าใจวิธีออกแบบหน่วยความจำระยะสั้นและระยะยาว ทำให้ Agent จดจำบริบทได้ดีขึ้น | นำไปประยุกต์ใช้กับการสร้าง Multi-turn Agent ที่ซับซ้อนและต้องการความต่อเนื่องสูง",
-    "url": "https://www.anthropic.com/research/components-of-agent-memory",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_59ce6c6b440d5b71",
-    "timestamp": "2026-11-06T19:58:33.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Claude Code รองรับการตั้งค่าสภาพแวดล้อมและบันทึก Session บนคลาวด์อัตโนมัติ",
-    "summary_th": "อัปเดตฟีเจอร์ใหม่ใน Claude Code ที่ช่วยตรวจจับ Dependencies, เครือข่าย และ API Keys แล้วบันทึกสภาพแวดล้อมบนคลาวด์ไว้ใช้ต่อได้ทันที | สะดวกและประหยัดเวลาในการตั้งค่าโปรเจกต์ใหม่บน Pro, Max และ Ultra | นำไปใช้พัฒนาซอฟต์แวร์ผ่าน Cloud Session ได้อย่างรวดเร็วโดยไม่ต้องตั้งค่าซ้ำซ้อน",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CWTRoNVBiTzN4aG1fUDVLRHpXQ0dqT0hmbWRuNF9Oc3N2M04tU3EzWERNeUk4SXp6d2kwV20yMktOeG1KMkdBX1FJWmlFQzk4Y2NDMkctOHczcUNFN1RCZA?oc=5",
-    "tag": "Coding",
-    "heat_score": 80,
     "heat_level": 4
   }
 ]
