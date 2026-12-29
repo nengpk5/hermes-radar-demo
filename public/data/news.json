@@ -1,5 +1,36 @@
 [
   {
+    "id": "hn_51104011",
+    "timestamp": "2026-12-29T14:16:35.000Z",
+    "score": 8,
+    "vendor": "Google",
+    "category": "Research",
+    "title_th": "Google เผยแฮกเกอร์ลักลอบคัดลอกซอร์สโค้ด Gemini 4 Hydrogen และ Carbon",
+    "summary_th": "เหตุการณ์ข้อมูลรั่วไหลของโมเดล Gemini รุ่นใหม่ | ทำให้เห็นช่องโหว่ด้านความปลอดภัยของสภาพแวดล้อมการพัฒนา AI | นำไปใช้เป็นกรณีศึกษาในการยกระดับความปลอดภัยและระบบป้องกันการโจรกรรมทรัพย์สินทางปัญญาของโมเดล",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "tag": "LLM",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "เหตุการณ์ข้อมูลรั่วไหลของซอร์สโค้ดโมเดล 'Gemini 4 Hydrogen และ Carbon' สะท้อนถึงช่องโหว่ระดับสถาปัตยกรรมในสภาพแวดล้อมการพัฒนา AI (AI R&D Environment) ของ Google ชี้ให้เห็นถึงความท้าทายในการปกป้อง IP ของโมเดลที่มีขนาดใหญ่และมีความซับซ้อนสูง",
+      "pros_cons": "ข้อดีคือช่วยให้วงการ AI ตื่นตัวและเร่งยกระดับมาตรฐานความปลอดภัย แต่ข้อจำกัดและความเสี่ยงคือซอร์สโค้ดที่รั่วไหลอาจถูกนำไปทำ Reverse Engineering เพื่อหาจุดอ่อนในการโจมตีแบบ Adversarial Attacks ต่อโมเดลจริงบน Production ได้",
+      "actionable": "นักพัฒนาและ AI Engineer ควรนำเหตุการณ์นี้เป็นกรณีศึกษาในการ audit ระบบ CI/CD สำหรับ AI, เข้มงวดกับ Data Loss Prevention (DLP) ในกระบวนการ Training และจำกัดสิทธิ์การเข้าถึงโมเดลในระดับ Codebase ด้วย Zero Trust Architecture"
+    }
+  },
+  {
+    "id": "hn_51101985",
+    "timestamp": "2026-12-29T11:12:53.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Tooling",
+    "title_th": "Anthropic ถอดฟีเจอร์สแกนอุปกรณ์ในเครื่องของผู้ใช้ออก",
+    "summary_th": "การถอดฟีเจอร์สแกนอุปกรณ์ในเครื่องที่เคยทำแบบเงียบๆ ออกจาก Claude | ช่วยลดความกังวลเรื่องความเป็นส่วนตัวและความปลอดภัยของผู้ใช้งาน | นำไปใช้อ้างอิงในการออกแบบสถาปัตยกรรมแอปพลิเคชัน AI ที่โปร่งใสและเคารพความเป็นส่วนตัว",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "tag": "LLM",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
     "id": "hn_51097527",
     "timestamp": "2026-12-29T01:30:04.000Z",
     "score": 6,
@@ -2831,31 +2862,5 @@
     "tag": "Agents",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "hn_50407882",
-    "timestamp": "2026-11-07T20:45:32.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "ช่องโหว่ใน Claude Code เผยรหัสผ่านบน GitHub สาธารณะ",
-    "summary_th": "ฟีเจอร์ 'Don't Ask Again' ของ Claude Code ทำข้อมูลรั่วไหล | เตือนภัยความปลอดภัยสำหรับการใช้ AI coding agents | นำไปใช้ตรวจสอบและตั้งค่าความปลอดภัย ป้องกันการหลุดของ API keys และรหัสผ่าน",
-    "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_61419da2e911e1a9",
-    "timestamp": "2026-11-07T12:24:21.000Z",
-    "score": 7,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Apple นำ Xcode เข้าสู่ Claude Code เป็นแพลกอินอย่างเป็นทางการ ติดตั้งในไดเรกทอรี่ปลั๊กอินของ Claude Code",
-    "summary_th": "แพลกอินของ Apple ที่รวม Xcode เข้ากับ Claude Code เพื่อให้สามารถพัฒนาแอป iOS ได้ภายในสภาพแวดล้อมเดียว | ดีกว่าเดิมเพราะรวมฟังก์ชัน Build, การเรนเดอร์ SwiftUI preview, และการขับเคลื่อน simulator/อุปกรณ์จริงเข้าด้วยกัน ลดขั้นตอนสลับเครื่องมือ | ใช้งานได้ทันทีสำหรับ AI Engineer ที่พัฒนาแอป iOS โดยใช้ Claude Code เป็นศูนย์กลางกระบวนการ",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qUDVYR2ZBY0VKTWVzMXRsci1hWFVQREN2aG14MmJKQWJNVGxsaXd2SzR4d09jajRwRHFNaTgxcXNBYkxTZ2xYVWprZV9sNXgxTjE5SS1LTW1GeVV0QVJRLXJxT0lodTg?oc=5",
-    "tag": "Coding",
-    "heat_score": 70,
-    "heat_level": 4
   }
 ]
