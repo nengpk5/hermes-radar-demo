@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-28T07:16:43.148Z",
-  "date_th": "28 ธ.ค. 2569",
-  "headline_th": "DeepSeek, Anthropic และ Google เปิดตัวโมเดลใหม่ที่เร่งประสิทธิภาพและขยายการใช้งาน AI สำหรับวิศวกร",
-  "trend_th": "AI กำลังมุ่งสู่การผสานโมเดลขนาดใหญ่กับเครื่องมือการพัฒนาแบบ open-source และการทำงานบนอุปกรณ์ท้องถิ่น ทำให้การสร้างระบบ AI ที่มีประสิทธิภาพและเป็นส่วนตัวเพิ่มขึ้น",
+  "generated_at": "2026-12-29T07:36:55.528Z",
+  "date_th": "29 ธ.ค. 2569",
+  "headline_th": "วงการ AI คึกคักรับโมเดลตระกูลใหม่และการบูรณาการมาตรฐาน Agent ด้วย Model Context Protocol (MCP)",
+  "trend_th": "วันนี้วงการ AI เน้นไปที่การเปิดตัวโมเดลเรือธงรุ่นใหม่ (เช่น Claude Opus/Sonnet 5.6 และ DeepSeek V4.1 Flash) ควบคู่ไปกับการผลักดันมาตรฐาน Model Context Protocol (MCP) ในเฟรมเวิร์กยอดนิยม เพื่อเร่งการพัฒนา AI Agents ให้เชื่อมต่อกับเครื่องมือและระบบภายนอกได้ราบรื่นยิ่งขึ้น",
   "top_stories": [
     {
       "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 รุ่นใหม่ล่าสุด",
-      "why_it_matters": "โมเดล Claude Opus 5.6 และ Sonnet 5.6 มีความสามารถในการเขียนโค้ด การวิเคราะห์และการออกแบบที่เหนือกว่า พร้อมระบบความปลอดภัยที่เข้มงวด ทำให้วิศวกรสามารถสร้าง AI Agent ระดับสูงและระบบช่วยเขียนโค้ดที่ซับซ้อนได้",
+      "why_it_matters": "ช่วยยกระดับขีดความสามารถในการเขียนโค้ด การวิเคราะห์ และการสร้าง AI Agent ขั้นสูง นักพัฒนาสามารถนำไปประยุกต์ใช้กับงานที่ซับซ้อนและต้องการความแม่นยำสูงขึ้นได้ทันที",
       "vendor": "Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5"
     },
     {
-      "title_th": "เปิดตัวความสามารถของ Gemini 4 ด้านการแพทย์และการวิจัยทางคลินิก",
-      "why_it_matters": " Gemini 4 มอบความสามารถในการแพทย์และการวิจัยคลินิกที่แม่นยำสูง พร้อมประสิทธิภาพที่ลดต้นทุน ทำให้วิศวกรสามารถพัฒนาระบบ AI ช่วยวินิจฉัยและสนับสนุนการวิจัยทางคลินิกได้อย่างมีประสิทธิภาพ",
-      "vendor": "Google",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04dGFPbjNvRllEX1RBLVlJSThnNkFUeEowTWpCeGxEUWROcWpOUDVPRGEzWHJIUkthbVRCd3NtV09zb3otT2k4dDFrclhmbTRYUjJNZ1BJTzhfR2VfNDJpT1lGcw?oc=5"
+      "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้วผ่าน FastMCP",
+      "why_it_matters": "ทำให้นักพัฒนาสามารถสร้างและเชื่อมต่อ AI Agents กับ Tool หรือฐานข้อมูลภายในองค์กรได้ง่ายและมีมาตรฐานยิ่งขึ้น เหมาะสำหรับการทำ Custom MCP Servers ในระดับโปรดักชัน",
+      "vendor": "OpenSource",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
     },
     {
       "title_th": "DeepSeek V4.1 Flash เปิดให้ใช้งานฟรีผ่าน Perplexity แล้ว",
-      "why_it_matters": " DeepSeek V4.1 Flash ให้ใช้งานฟรีผ่าน Perplexity พร้อมความเร็วและประสิทธิภาพการประมวลผลโค้ดที่เพิ่มขึ้น ทำให้วิศวกรสามารถทดสอบและพัฒนาโค้ดได้ทันทีโดยไม่ต้องเสียค่าใช้จ่าย",
+      "why_it_matters": "มอบทางเลือกโมเดลภาษาขนาดใหญ่ที่มีความเร็วสูงและประสิทธิภาพการประมวลผลโค้ดที่ดีเยี่ยม เหมาะแก่การนำมาใช้ทดสอบและช่วยงานพัฒนาซอฟต์แวร์ได้อย่างคุ้มค่าต้นทุน",
       "vendor": "DeepSeek",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FaDNwNDBJUkxwbVZ3WUFyLXRJbEpPeTBFaldZZkhRSG9Hd1d0QUlDbk9URTBYdUNzRjNFcUlxbzM5NEZ1Y2t5RkNGRWJpY0xDMHkxRmJnSzVmS19aN0d6Q1BZUms?oc=5"
     }
   ],
-  "model_used": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+  "model_used": "gemini-3.5-flash-lite"
 }
