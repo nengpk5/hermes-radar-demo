@@ -1,5 +1,36 @@
 [
   {
+    "id": "hf_neuphonic_neutts-mini-1",
+    "timestamp": "2026-12-15T14:57:55.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดล Text-to-Speech น้ำหนักเบา neuphonic/neutts-mini-1",
+    "summary_th": "โมเดลแปลงข้อความ ป็นเสียงพูดขนาดเล็กที่กำลังได้รับความนิยมบน HuggingFace | ทำงานได้รวดเร็วและใช้ทรัพยากรน้อยกว่าโมเดลขนาดใหญ่ทั่วไป | นำไปประยุกต์ใช้สร้างระบบเสียงพากย์หรือ Assistant ในแอปพลิเคชันที่ต้องการ Real-time",
+    "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+    "tag": "Open Source",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
+    "id": "gn_c8fea79707e65920",
+    "timestamp": "2026-12-28T18:38:40.000Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Dev Tool",
+    "title_th": "ฟีเจอร์ใหม่ Codex Cloud รองรับการสร้างและพรีวิวแอป iOS จากมือถือโดยตรง",
+    "summary_th": "เครื่องมือช่วยพัฒนาแอปพลิเคชันผ่าน Codex Cloud ที่รองรับการเขียนและพรีวิวแอป iOS/iPadOS แบบเรียลไทม์ | สะดวกยิ่งขึ้นเพราะไม่ต้องตั้งค่าสภาพแวดล้อม Xcode บนเครื่องเดสก์ท็อป | นำไปใช้พัฒนาและทดสอบไอเดียแอป iOS ได้สะดวกรวดเร็วทุกที่ทุกเวลา",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RSExDbTBUOGZoT2pUM2Jmdmh3Y21NY1JPRWI1XzI5TzYySl8tWDBNQzByOUtzWGJudkF4SXJfaWxvSktLaWJmMEJYLUNvYU1yZkpkNzREbHJPZ3lKQ2N5bA?oc=5",
+    "tag": "Coding",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Codex Cloud ย้ายสภาพแวดล้อมการพัฒนา iOS ไปยังคลาวด์เต็มรูปแบบ ลดความซับซ้อนจากการติดตั้ง Xcode บนเดสก์ท็อป รองรับการเขียนโค้ดและพรีวิวแอปแบบเรียลไทม์ผ่านมือถือโดยตรง",
+      "pros_cons": "ข้อดีคือพัฒนาและทดสอบไอเดียแอป iOS ได้ทุกที่โดยไม่ต้องเตรียมเครื่อง Mac หรือติดตั้ง Xcode ข้อจำกัดคือการพึ่งพาการเชื่อมต่ออินเทอร์เน็ต ความหน่วงในการพรีวิว และขั้นตอนการส่ง App Store ที่ยังอาจต้องใช้เครื่องจริงในบางกรณี",
+      "actionable": "เหมาะสำหรับนักพัฒนาที่ต้องการสร้างต้นแบบแอป iOS อย่างรวดเร็วหรือพรีวิวการเปลี่ยนแปลง UI ระหว่างเดินทาง วิศวกรสามารถนำไปต่อยอดเป็นเครื่องมือสาธิตแนวคิดหรือใช้ร่วมกับ Codex ในการสร้างโค้ดโครงสร้างแอปเบื้องต้นได้ทันที"
+    }
+  },
+  {
     "id": "hn_51086720",
     "timestamp": "2026-12-28T12:43:26.000Z",
     "score": 8,
@@ -2824,32 +2855,6 @@
     "summary_th": "อัปเดตฟีเจอร์ใหม่ใน Claude Code ที่ช่วยตรวจจับ Dependencies, เครือข่าย และ API Keys แล้วบันทึกสภาพแวดล้อมบนคลาวด์ไว้ใช้ต่อได้ทันที | สะดวกและประหยัดเวลาในการตั้งค่าโปรเจกต์ใหม่บน Pro, Max และ Ultra | นำไปใช้พัฒนาซอฟต์แวร์ผ่าน Cloud Session ได้อย่างรวดเร็วโดยไม่ต้องตั้งค่าซ้ำซ้อน",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CWTRoNVBiTzN4aG1fUDVLRHpXQ0dqT0hmbWRuNF9Oc3N2M04tU3EzWERNeUk4SXp6d2kwV20yMktOeG1KMkdBX1FJWmlFQzk4Y2NDMkctOHczcUNFN1RCZA?oc=5",
     "tag": "Coding",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "or_liquid_lfm-3-1_7b",
-    "timestamp": "2026-11-06T23:57:57.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "เปิดตัว LiquidAI LFM3-1.7B โมเดลจิ๋วขนาด 1.7B พารามิเตอร์ แต่รองรับ Context ยาวถึง 256K",
-    "summary_th": "คือโมเดลภาษาขนาดเล็ก 1.7B พารามิเตอร์ที่ถูกปรับแต่งมาเพื่องงาน Agent, การเรียกใช้งาน Tool และ Structured Outputs โดยเฉพาะ | ดีกว่าเดิมด้วยความสามารถในการคิดวิเคราะห์ก่อนตอบ (Reasoning) และรองรับ Context Window สูงถึง 256K ในขนาดที่กะทัดรัด | นำไปประยุกต์ใช้สร้างระบบ Agent ท้องถิ่น หรือระบบประมวลผลเอกสารขนาดยาวที่ประหยัดต้นทุนได้",
-    "url": "https://openrouter.ai/liquid/lfm-3-1.7b",
-    "tag": "Agents",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_e6b644b8302deaea",
-    "timestamp": "2026-11-06T21:16:17.000Z",
-    "score": 8,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "Anthropic เผยแพร่ระบบความจำ Claude ที่จำลองการนอนฝันเพื่อจัดระเบียบข้อมูล",
-    "summary_th": "คือบทความวิศวกรรมจาก Anthropic เกี่ยวกับระบบหน่วยความจำที่ให้ Claude \"ฝัน\" เพื่อจัดระเบียบสิ่งที่เรียนรู้ แก้ไขข้อผิดพลาด และดึงข้อมูลได้ดีขึ้น | ดีกว่าเดิมยังไง ช่วยให้โมเดลมีความจำระยะยาวและการเรียนรู้จากประสบการณ์จริงที่มีประสิทธิภาพสูงขึ้น | นำไปประยุกต์ออกแบบระบบ Agent หรือ RAG ที่ต้องการหน่วยความจำขั้นสูงและการเรียนรู้จากประวัติการทำงาน",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZSmNIWUJQYzVFYkQ5X3hUTE16T3pvUUNqZ09EcEVkLUQ2eGRydWFPZkNoRG9VcGRlTkdjc3FrQVFXWFk5bE5xblBRVGgyNXFZS01DLW1zajVERHJtb202Rk9R?oc=5",
-    "tag": "Agents",
     "heat_score": 80,
     "heat_level": 4
   }
