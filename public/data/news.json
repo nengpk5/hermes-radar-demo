@@ -1,5 +1,31 @@
 [
   {
+    "id": "gn_ac0169c405b3c46d",
+    "timestamp": "2026-12-30T15:37:53.000Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "วิศวกร SpaceX ใช้โมเดล Anthropic ช่วยเทรน Grok",
+    "summary_th": "การใช้โมเดลของ Anthropic เพื่อเปรียบเทียบและปรับปรุงคุณภาพคำตอบของ Grok | ช่วยให้การทำ RLHF หรือการปรับจูนโมเดลมีประสิทธิภาพสูงขึ้นผ่านการเปรียบเทียบเชิงคุณภาพ | นำไปประยุกต์ใช้ในการทำ Model Distillation หรือการทำ Benchmarking โมเดลของตนเองเทียบกับ SOTA",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EZGhXaTFZTGo0MEZWQU1HVVpxT2t4NDh4MklFbDlzUVlqakNhXzhvREFjNTl3M3VpN1I3blg3S1lTR1M0QTVQaUpkRDFiM2tqblJwbGRocllJZ1dEV0NHMEVFbw?oc=5",
+    "tag": "LLM",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
+    "id": "gn_12f8915e89bdf8e7",
+    "timestamp": "2026-12-30T08:15:17.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Dev Tool",
+    "title_th": "พบการส่งข้อมูล Fingerprint ใน Claude Desktop",
+    "summary_th": "การตรวจพบว่า Claude Desktop มีการส่งพารามิเตอร์ระบุตัวตนไปยังเซิร์ฟเวอร์ก่อนการประมวลผล | สร้างความกังวลเรื่องความเป็นส่วนตัวและความปลอดภัยของข้อมูลในระดับเครื่องผู้ใช้ | นักพัฒนาควรตรวจสอบการตั้งค่า Network และความปลอดภัยเมื่อใช้งานเครื่องมือ AI ในสภาพแวดล้อมองค์กร",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41NHA3LU03d05mT0lKVlNPaWVPcUhaeFg4YW44ZndIaXJmNEpDbWlJVjI0aWxnWEJESDZsZF95enYxTEhsSEkyY2hSWXVOckZTSWNDVVBHc3JETWc5NkZJVEFB?oc=5",
+    "tag": "Coding",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hf_openbmb_MiniCPM-o-5_5",
     "timestamp": "2026-12-28T07:14:29.000Z",
     "score": 7,
@@ -2841,31 +2867,5 @@
     "tag": "Coding",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "gn_2e8a17f18447ef21",
-    "timestamp": "2026-11-08T01:18:13.000Z",
-    "score": 5,
-    "vendor": "Anthropic",
-    "category": "Model Release",
-    "title_th": "Anthropic ทยอยอัปเดตระบบ Reasoning Summarizer สำหรับผู้ใช้รายบัญชี",
-    "summary_th": "การปรับปรุงฟีเจอร์สรุปกระบวนการคิดของโมเดลให้มีคุณภาพดีขึ้น | แก้ไขปัญหาขั้นตอนการคิดที่เคยอ่านไม่รู้เรื่องโดยไม่ลดทอนประสิทธิภาพ | นำไปอ้างอิงและตรวจสอบพฤติกรรมการให้เหตุผลของโมเดลได้แม่นยำขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91VDhTMjFOVXpLSy1rbFktSGFxR1V2N1VOc3U0aFd6enYydVJDYXZFMVZnUlZoUzU1MEV0WkFTT20ydFVFSFQtS3UyS082QVJFTzdGOEl4VHA?oc=5",
-    "tag": "LLM",
-    "heat_score": 50,
-    "heat_level": 2
-  },
-  {
-    "id": "hn_50411961",
-    "timestamp": "2026-11-08T10:22:04.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Research",
-    "title_th": "รันโมเดล DeepSeek ขนาด 284B บน RAM 64GB โดยไม่ใช้ GPU ด้วย Llama-modchip",
-    "summary_th": "เครื่องมือช่วยรันโมเดลขนาดใหญ่บนฮาร์ดแวร์จำกัด | ทำให้รันโมเดลหลักร้อยพันล้านพารามิเตอร์ได้โดยไม่ต้องใช้การ์ดจอราคาแพง | นำไปประยุกต์ใช้รัน Local LLM ขนาดใหญ่บนเครื่องคอมพิวเตอร์ทั่วไปสำหรับการทดลองและพัฒนา",
-    "url": "https://github.com/synchopate/llama-modchip",
-    "tag": "Hardware",
-    "heat_score": 70,
-    "heat_level": 4
   }
 ]
