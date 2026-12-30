@@ -1,5 +1,18 @@
 [
   {
+    "id": "hn_51121955",
+    "timestamp": "2026-12-30T18:09:34.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "SpaceX ถูกรายงานว่าใช้โมเดล AI ของ Anthropic ในการพัฒนาและฝึกโมเดลของตัวเอง",
+    "summary_th": "ข่าวกรณีศึกษาการนำโมเดล Claude ของ Anthropic ไปใช้เทรนระบบแข่งขัน จนกระทั่งถูกระงับการเข้าถึง | สะท้อนมาตรการความปลอดภัยและข้อจำกัดการใช้งาน API ที่เข้มงวดขึ้น | ใช้เป็นบรรทัดฐานในการปฏิบัติตาม ToS และนโยบายการใช้งานเชิงพาณิชย์ของ AI provider",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "tag": "Coding",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "gn_ac0169c405b3c46d",
     "timestamp": "2026-12-30T15:37:53.000Z",
     "score": 7,
@@ -2854,18 +2867,5 @@
     "tag": "Agents",
     "heat_score": 70,
     "heat_level": 4
-  },
-  {
-    "id": "hn_50415628",
-    "timestamp": "2026-11-08T18:16:07.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "Goldman Sachs สั่งถอด Claude Code ออกจากการใช้งานของวาณิชธนากรและเทรดเดอร์",
-    "summary_th": "ข่าวการจำกัดการใช้เครื่องมือ Claude Code ภายในองค์กรการเงินใหญ่ | สะท้อนข้อจำกัดด้านความปลอดภัยและการควบคุมข้อมูลองค์กร | AI Engineer ต้องคำนึงถึงนโยบายความปลอดภัยและการปฏิบัติตามกฎระเบียบเมื่อนำ AI มาใช้ในภาคการเงิน",
-    "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
-    "tag": "Coding",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
