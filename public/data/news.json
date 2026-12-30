@@ -1,5 +1,23 @@
 [
   {
+    "id": "bsky_bafyreifg2h4xybf4aaedrkutemshtw6p6n3fjmjhh74twh2wyajla75ujq",
+    "timestamp": "2026-12-30T01:30:43.472Z",
+    "score": 8,
+    "vendor": "OpenAI",
+    "category": "Model Release",
+    "title_th": "OpenAI Skydive กับประสบการณ์สั่งงานด้วยเสียงระดับ Tony Stark",
+    "summary_th": "คือฟีเจอร์สั่งการคอมพิวเตอร์ด้วยเสียงขั้นสูงจาก OpenAI | ดีกว่าเดิมตรงที่ตอบสนองแบบเรียลไทม์และแม่นยำสูงจนสามารถสั่งสร้างโมเดล 3D แล้วส่งเข้าเครื่องพิมพ์ได้ทันที | นำไปประยุกต์สร้าง Agent ที่ควบคุมซอฟต์แวร์ผ่านเสียงพูดได้จริงเหมือนในภาพยนตร์",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "จุดเปลี่ยนสำคัญของ Skydive คือการย้ายจากการสั่งงานแบบ Asynchronous (พูด → รอ transcript → รอ model → รอ tool call) มาเป็นสตรีมมิ่งสองทางแบบCalled real-time ที่ประสานเสียงเข้า-ออกกับ function calling ได้ในจังหวะเดียว ทำให้ perceived latency ต่ำพอให้ผู้ใช้พูดแก้ไขคำสั่งกลางอากาศได้เหมือนสั่งงานผู้ช่วยมนุษย์ ด้านความแม่นยำมาจากการออกแบบให้โมเดลเข้าใจบริบทหน้าจอ/แอปที่กำลังเปิดร่วมกับคำพูด แทนที่จะถอดเสียงเป็นข้อความเปล่า ๆ แล้วโยนเข้า tool แบบเดิม ซึ่งลดปัญหา intent mismatch ในงานที่ต้องระบุพารามิเตอร์ต่อเนื่องหลายขั้น เช่น การสั่งสร้างโมเดล 3D แล้วส่งไป slicer/เครื่องพิมพ์ต่อในชุดคำสั่งเดียว",
+      "pros_cons": "ข้อได้เปรียบหลักคือเปลี่ยน UX ของ Agent จาก chat box เป็น hands-free control plane ที่นักพัฒนาสามารถ map เสียง→action ได้โดยไม่ต้องสร้าง pipeline ASR+LLM+tool แยกสามท่อนเอง และเปิดทางให้workflow ต่อเนื่องแบบ multi-step ที่ user แก้ไขระหว่างทางได้ ข้อควรระวังคือ latency และคุณภาพยังขึ้นกับ network jitter กับไมโครโฟน/สภาพเสียงรบกวนในสภาพจริง อีกทั้งเสียงเป็น input ที่ตรวจสอบย้อนหลังยาก จึงควรมี confirmation gate และ audit log สำหรับ action ที่ย้อนกลับไม่ได้ (เขียนไฟล์ สั่งพิมพ์ ส่งคำสั่งเข้าระบบ) รวมถึงต้องประเมินค่าใช้จ่ายต่อนาทีและ data governance ก่อนขึ้น production",
+      "actionable": "เริ่มทดลองด้วย use case แคบ ๆ ที่ผลลัพธ์ผิดแล้วเสียหายต่ำก่อน เช่น voice-driven CAD/3D scene editing, สั่งรันสคริปต์ใน sandbox หรือควบคุม dashboard ภายใน แล้ววัด time-to-first-action และอัตราการต้องแก้คำสั่งซ้ำเป็นตัวชี้วัดหลัก แนวทางสถาปัตยกรรมที่แนะนำคือทำ thin orchestration layer ที่กำหนด tool schema แบบ strict + idempotency key และบังคับ two-step confirm สำหรับ destructive action จากนั้นค่อยขยายเป็น multi-agent ที่ตัว planner ฟังเสียงและ delegator เรียก sub-tool ตามลำดับ โดยเก็บ trace ของทั้ง audio และ tool call ไว้ทำ eval regression ก่อน general release"
+    }
+  },
+  {
     "id": "hn_51102137",
     "timestamp": "2026-12-29T11:30:35.000Z",
     "score": 6,
@@ -2849,18 +2867,5 @@
     "tag": "Agents",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "hn_50410107",
-    "timestamp": "2026-11-08T03:11:48.000Z",
-    "score": 5,
-    "vendor": "Anthropic",
-    "category": "Research",
-    "title_th": "เจาะลึกมุมมองนักพัฒนาที่ย้ายจากการใช้งาน Claude ไปสู่ Pi",
-    "summary_th": "บทความแชร์ประสบการณ์การเปลี่ยนผ่านการใช้งานเครื่องมือ AI จาก Claude มาเป็น Pi | ช่วยให้เห็นข้อดีข้อเสียเปรียบเทียบในมุมมองการทำงานจริง | นำไปประเมินเลือกใช้โมเดลและเครื่องมือให้เหมาะกับงานพัฒนาได้ดีขึ้น",
-    "url": "https://caleb.software/posts/claude-to-pi.html",
-    "tag": "LLM",
-    "heat_score": 50,
-    "heat_level": 2
   }
 ]
