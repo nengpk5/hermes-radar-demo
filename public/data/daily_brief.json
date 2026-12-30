@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-29T07:36:55.528Z",
-  "date_th": "29 ธ.ค. 2569",
-  "headline_th": "วงการ AI คึกคักรับโมเดลตระกูลใหม่และการบูรณาการมาตรฐาน Agent ด้วย Model Context Protocol (MCP)",
-  "trend_th": "วันนี้วงการ AI เน้นไปที่การเปิดตัวโมเดลเรือธงรุ่นใหม่ (เช่น Claude Opus/Sonnet 5.6 และ DeepSeek V4.1 Flash) ควบคู่ไปกับการผลักดันมาตรฐาน Model Context Protocol (MCP) ในเฟรมเวิร์กยอดนิยม เพื่อเร่งการพัฒนา AI Agents ให้เชื่อมต่อกับเครื่องมือและระบบภายนอกได้ราบรื่นยิ่งขึ้น",
+  "generated_at": "2026-12-30T07:05:10.661Z",
+  "date_th": "30 ธ.ค. 2569",
+  "headline_th": "ยกระดับความปลอดภัย AI และการพัฒนา Agent ควบคุมด้วยเสียงข้ามขีดจำกัด",
+  "trend_th": "วงการ AI วันนี้เน้นไปที่การขยายขีดความสามารถของ Voice Agent ให้สั่งการระบบซอฟต์แวร์ได้แบบเรียลไทม์ ควบคู่ไปกับการตื่นตัวเรื่องความปลอดภัยของโมเดลและการปกป้องความเป็นส่วนตัวของผู้ใช้งาน",
   "top_stories": [
     {
-      "title_th": "เปิดตัว Claude Opus 5.6 และ Claude Sonnet 5.6 รุ่นใหม่ล่าสุด",
-      "why_it_matters": "ช่วยยกระดับขีดความสามารถในการเขียนโค้ด การวิเคราะห์ และการสร้าง AI Agent ขั้นสูง นักพัฒนาสามารถนำไปประยุกต์ใช้กับงานที่ซับซ้อนและต้องการความแม่นยำสูงขึ้นได้ทันที",
+      "title_th": "OpenAI Skydive กับประสบการณ์สั่งงานด้วยเสียงระดับ Tony Stark",
+      "why_it_matters": "ช่วยให้วิศวกรสามารถนำไปประยุกต์สร้าง Agent ที่ควบคุมซอฟต์แวร์ผ่านเสียงพูดได้แบบเรียลไทม์และมีความแม่นยำสูง",
+      "vendor": "OpenAI",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p"
+    },
+    {
+      "title_th": "Google เผยแฮกเกอร์ลักลอบคัดลอกซอร์สโค้ด Gemini 4 Hydrogen และ Carbon",
+      "why_it_matters": "เป็นกรณีศึกษาสำคัญในการยกระดับความปลอดภัยและระบบป้องกันการโจรกรรมทรัพย์สินทางปัญญาของโมเดล AI ในสภาพแวดล้อมการพัฒนา",
+      "vendor": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title_th": "Anthropic ถอดฟีเจอร์สแกนอุปกรณ์ในเครื่องของผู้ใช้ออก",
+      "why_it_matters": "ใช้อ้างอิงในการออกแบบสถาปัตยกรรมแอปพลิเคชัน AI ที่โปร่งใสและเคารพความเป็นส่วนตัวของผู้ใช้งานมากยิ่งขึ้น",
       "vendor": "Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqX2toX3lsTHNybnR3TWV4dWVfbjBUa21OZVRTV2k4REpUYlVBYzQ5MEhyX1FVc0g1dXNvZnMxbUdadzNEbVpFa25wLVY0blN2aDJfbWo3REV4QklxQUE?oc=5"
-    },
-    {
-      "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้วผ่าน FastMCP",
-      "why_it_matters": "ทำให้นักพัฒนาสามารถสร้างและเชื่อมต่อ AI Agents กับ Tool หรือฐานข้อมูลภายในองค์กรได้ง่ายและมีมาตรฐานยิ่งขึ้น เหมาะสำหรับการทำ Custom MCP Servers ในระดับโปรดักชัน",
-      "vendor": "OpenSource",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
-    },
-    {
-      "title_th": "DeepSeek V4.1 Flash เปิดให้ใช้งานฟรีผ่าน Perplexity แล้ว",
-      "why_it_matters": "มอบทางเลือกโมเดลภาษาขนาดใหญ่ที่มีความเร็วสูงและประสิทธิภาพการประมวลผลโค้ดที่ดีเยี่ยม เหมาะแก่การนำมาใช้ทดสอบและช่วยงานพัฒนาซอฟต์แวร์ได้อย่างคุ้มค่าต้นทุน",
-      "vendor": "DeepSeek",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FaDNwNDBJUkxwbVZ3WUFyLXRJbEpPeTBFaldZZkhRSG9Hd1d0QUlDbk9URTBYdUNzRjNFcUlxbzM5NEZ1Y2t5RkNGRWJpY0xDMHkxRmJnSzVmS19aN0d6Q1BZUms?oc=5"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     }
   ],
-  "model_used": "gemini-3.5-flash-lite"
+  "model_used": "gemini-flash-lite-latest"
 }
