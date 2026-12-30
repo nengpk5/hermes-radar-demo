@@ -1,5 +1,18 @@
 [
   {
+    "id": "hf_openbmb_MiniCPM-o-5_5",
+    "timestamp": "2026-12-28T07:14:29.000Z",
+    "score": 7,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัวโมเดล MiniCPM-o-2.5 รองรับการทำงานแบบ Any-to-Any บน HuggingFace",
+    "summary_th": "โมเดล Open Source แบบ Multimodal ที่รองรับการแปลงและประมวลผลข้อมูลหลายรูปแบบพร้อมกัน (Any-to-Any) | ทำงานได้ยืดหยุ่นและมีประสิทธิภาพสูงขึ้นในขนาดที่เล็ก | นำไปพัฒนาแอปพลิเคชัน AI ที่ต้องรับส่งข้อมูลเสียง ภาพ และข้อความแบบเรียลไทม์",
+    "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+    "tag": "Open Source",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
     "id": "bsky_bafyreifg2h4xybf4aaedrkutemshtw6p6n3fjmjhh74twh2wyajla75ujq",
     "timestamp": "2026-12-30T01:30:43.472Z",
     "score": 8,
@@ -2854,18 +2867,5 @@
     "tag": "Hardware",
     "heat_score": 70,
     "heat_level": 4
-  },
-  {
-    "id": "hn_50411467",
-    "timestamp": "2026-11-08T08:40:23.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Dev Tool",
-    "title_th": "ข้อเสนอรูปแบบ Open Agent Memory Format สำหรับจัดการหน่วยความจำของ AI Agent",
-    "summary_th": "มาตรฐานกลางในการจัดเก็บและจัดการหน่วยความจำของ AI Agent | ช่วยให้ระบบ Agent สามารถบันทึก ดึงข้อมูล และแชร์ context ข้ามระบบได้ดีขึ้น | นำไปใช้พัฒนาสถาปัตยกรรม Multi-agent ที่ต้องการระบบจัดการ Memory แบบเป็นมาตรฐานเดียวกัน",
-    "url": "https://www.lorekit.io/blog/open-agent-memory-format",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
