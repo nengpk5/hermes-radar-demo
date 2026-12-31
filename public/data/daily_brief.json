@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-30T07:05:10.661Z",
-  "date_th": "30 ธ.ค. 2569",
-  "headline_th": "ยกระดับความปลอดภัย AI และการพัฒนา Agent ควบคุมด้วยเสียงข้ามขีดจำกัด",
-  "trend_th": "วงการ AI วันนี้เน้นไปที่การขยายขีดความสามารถของ Voice Agent ให้สั่งการระบบซอฟต์แวร์ได้แบบเรียลไทม์ ควบคู่ไปกับการตื่นตัวเรื่องความปลอดภัยของโมเดลและการปกป้องความเป็นส่วนตัวของผู้ใช้งาน",
+  "generated_at": "2026-12-31T07:08:32.978Z",
+  "date_th": "31 ธ.ค. 2569",
+  "headline_th": "FastAPI รองรับ MCP อย่างเป็นทางการ, OpenAI เปิดตัว Skydive สั่งการเสียงระดับท็อป และ Google เผยเหตุข้อมูลโค้ด Gemini หลุด",
+  "trend_th": "วงการ AI กำลังก้าวสู่ยุคที่ Agent และการเชื่อมต่อระบบมีความเป็นมาตรฐานสูงขึ้น (เช่น ผ่าน MCP) พร้อมๆ กับความท้าทายด้านความปลอดภัยของโมเดลและการปกป้องทรัพย์สินทางปัญญาที่เข้มข้นยิ่งขึ้น",
   "top_stories": [
     {
+      "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้วผ่าน FastMCP",
+      "why_it_matters": "ช่วยให้นวิศวกร AI สามารถสร้างและเชื่อมต่อ AI Agents กับ Tool ภายนอกได้อย่างรวดเร็วและมีมาตรฐาน นำไปประยุกต์สร้าง Custom MCP Servers สำหรับเชื่อมต่อฐานข้อมูลภายในองค์กรได้ทันที",
+      "vendor": "OpenSource",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+    },
+    {
       "title_th": "OpenAI Skydive กับประสบการณ์สั่งงานด้วยเสียงระดับ Tony Stark",
-      "why_it_matters": "ช่วยให้วิศวกรสามารถนำไปประยุกต์สร้าง Agent ที่ควบคุมซอฟต์แวร์ผ่านเสียงพูดได้แบบเรียลไทม์และมีความแม่นยำสูง",
+      "why_it_matters": "ยกระดับการโต้ตอบด้วยเสียงแบบเรียลไทม์ที่แม่นยำสูงจนสามารถสั่งสร้างและจัดการชิ้นงานได้ทันที เหมาะกับการนำไปต่อยอดสร้าง Autonomous Voice Agents ควบคุมซอฟต์แวร์",
       "vendor": "OpenAI",
       "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p"
     },
     {
       "title_th": "Google เผยแฮกเกอร์ลักลอบคัดลอกซอร์สโค้ด Gemini 4 Hydrogen และ Carbon",
-      "why_it_matters": "เป็นกรณีศึกษาสำคัญในการยกระดับความปลอดภัยและระบบป้องกันการโจรกรรมทรัพย์สินทางปัญญาของโมเดล AI ในสภาพแวดล้อมการพัฒนา",
+      "why_it_matters": "สะท้อนถึงความเสี่ยงด้านความปลอดภัยของโครงสร้างพื้นฐาน AI และเป็นกรณีศึกษาสำคัญในการยกระดับระบบป้องกันการโจรกรรมทรัพย์สินทางปัญญาและข้อมูลลับของโมเดลในองค์กร",
       "vendor": "Google",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-    },
-    {
-      "title_th": "Anthropic ถอดฟีเจอร์สแกนอุปกรณ์ในเครื่องของผู้ใช้ออก",
-      "why_it_matters": "ใช้อ้างอิงในการออกแบบสถาปัตยกรรมแอปพลิเคชัน AI ที่โปร่งใสและเคารพความเป็นส่วนตัวของผู้ใช้งานมากยิ่งขึ้น",
-      "vendor": "Anthropic",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     }
   ],
-  "model_used": "gemini-flash-lite-latest"
+  "model_used": "gemini-3.5-flash-lite"
 }
