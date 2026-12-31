@@ -1,4 +1,12 @@
 [
+  "hn_51130170",
+  "hn_51130327",
+  "hn_51129875",
+  "hn_51130664",
+  "gn_168b24df5128271c",
+  "gn_fde16addeb0dc3b4",
+  "gn_8c89403fdf869417",
+  "gn_8a0f9ad50bf280c9",
   "hn_51128612",
   "hn_51127182",
   "gn_a6e7ea4c3aa14f6b",
@@ -490,13 +498,5 @@
   "or_openai_gpt-6_2-astra-pro_batch",
   "or_openai_gpt-6_2-astra",
   "or_openai_gpt-6_2-astra_batch",
-  "or_openai_gpt-6_2-sol-pro",
-  "or_openai_gpt-6_2-sol-pro_batch",
-  "or_openai_gpt-6_2-sol",
-  "or_openai_gpt-6_2-sol_batch",
-  "hf_chatrlabs_Qwen-Image-2_1-Uncensored-Omni-Quantized",
-  "hn_50535230",
-  "hn_50536468",
-  "hn_50535740",
-  "bsky_bafyreifuu2y6jbrukz6i35t5xguralbwc2u3fcm43ge34izmn7thsw2tki"
+  "or_openai_gpt-6_2-sol-pro"
 ]

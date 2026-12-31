@@ -1,5 +1,44 @@
 [
   {
+    "id": "hn_51130170",
+    "timestamp": "2026-12-31T08:50:46.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "การขุดคุ้ยและวิเคราะห์เบื้องหลังระบบ Sift Beacon ในแอป Claude",
+    "summary_th": "นี่คือประเด็นถกเถียงและหลักฐานบน Hacker News เกี่ยวกับโค้ดติดตามพฤติกรรม (Fingerprint/Tracker) ที่แอบฝังมาในแอป Claude | ช่วยให้วิศวกรเห็นความสำคัญของการตรวจสอบความปลอดภัยและการเข้าถึงข้อมูลเบื้องหลังของ AI Client | นำไปใช้เป็นกรณีศึกษาในการตรวจสอบ Privacy และ Network Traffic ของ AI Tools ที่ใช้งานในองค์กร",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "tag": "LLM",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
+    "id": "hn_51130664",
+    "timestamp": "2026-12-31T09:58:59.000Z",
+    "score": 5,
+    "vendor": "Google",
+    "category": "Dev Tool",
+    "title_th": "Google Gemini ประกาศขึ้นราคาค่า API สำหรับรุ่น Flash",
+    "summary_th": "การปรับขึ้นราคาค่าบริการ Gemini Flash API สองเท่าตัวตั้งแต่ช่วงต้นปี | ทำให้ต้นทุนการเรียกใช้งานโมเดลราคาประหยัดสูงขึ้น ส่งผลต่อการคำนวณ Cost ในระบบ Production | นำไปใช้เป็นข้อมูลประกอบการตัดสินใจ Optimize Prompt หรือพิจารณาเลือกใช้ Model Provider ทางเลือกอื่นเพื่อควบคุมต้นทุน",
+    "url": "https://news.ycombinator.com/item?id=51130664",
+    "tag": "Coding",
+    "heat_score": 50,
+    "heat_level": 3
+  },
+  {
+    "id": "gn_8a0f9ad50bf280c9",
+    "timestamp": "2026-12-31T01:01:18.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Benchmark",
+    "title_th": "อัปเดตกราฟเปรียบเทียบความฉลาดกับเวลาที่ใช้ต่อภารกิจของ AI รุ่นล่าสุด",
+    "summary_th": "การวิเคราะห์เปรียบเทียบความสามารถของ AI Model (Artificial Analysis Intelligence Index) เทียบกับระยะเวลาที่ใช้ในการประมวลผลงานจริง | ช่วยให้เห็นภาพรวมความคุ้มค่าและความเร็วของโมเดลใหม่ๆ ที่เพิ่งเปิดตัวในช่วงเดือนที่ผ่านมา | นำไปใช้เป็นเกณฑ์มาตรฐานในการเลือกโมเดลให้ตอบโจทย์ทั้งด้านความฉลาดและ Speed สำหรับงาน Agent",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kZndTRjBrMGx2dldpQkQ0b2p2Sjdjc0NQcjlzSkFzUW51ZGYxV2h3eHBZYzVqX1Z3SnJsZ3E5MHlrNVA3MndxRzNMemJvUVFiVG5PVk5ENTRSQmZpX0VLN0xhdl90Y1U?oc=5",
+    "tag": "Agents",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hn_51121955",
     "timestamp": "2026-12-30T18:09:34.000Z",
     "score": 6,
@@ -2828,44 +2867,5 @@
     "tag": "Coding",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "hf_NousResearch_Arete-27B",
-    "timestamp": "2026-11-06T19:31:28.000Z",
-    "score": 6,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "โมเดลโอเพนซอร์สใหม่ NousResearch/Arete-27B บน Hugging Face",
-    "summary_th": "โมเดลภาษาขนาด 27B ตัวใหม่จาก NousResearch ที่ได้รับความนิยมสูง | มีประสิทธิภาพที่ดีขึ้นในการสร้างข้อความและประมวลผลงานเฉพาะด้าน | นำไป fine-tune หรือปรับใช้รันเป็นโมเดลท้องถิ่นสำหรับงานประมวลผลภาษาธรรมชาติ",
-    "url": "https://huggingface.co/NousResearch/Arete-27B",
-    "tag": "Open Source",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "gn_180239031dfdebed",
-    "timestamp": "2026-11-08T18:10:03.000Z",
-    "score": 7,
-    "vendor": "DeepSeek",
-    "category": "Model Release",
-    "title_th": "DeepSeek เผยตัวเลขการใช้งานโครงสร้างพื้นฐาน AI Agent ที่เติบโตอย่างรวดเร็ว",
-    "summary_th": "รายงานความคืบหน้าและอัตราการใช้งานระบบ AI Agent ของ DeepSeek ที่ท้าทายผู้นำตลาด | แสดงให้เห็นถึงประสิทธิภาพของระบบที่รองรับการใช้งานจริงในสเกลใหญ่ด้วยต้นทุนที่ต่ำลง | นำมาศึกษาแนวทางการสร้างสถาปัตยกรรม Agent และปรับใช้เทคโนโลยีโอเพนซอร์สร่วมด้วย",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUelkydzkzNERWVHd4Q1BTbFJtQ3F5N0JZUEhDbU5qVFdkMHIwNk5QX3lVc1MzS21GeDZNYVZYRGk3ZUo5OEJpR3VmN1FNS01vQU5IMktBWVlVU0JYdnc?oc=5",
-    "tag": "Agents",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_ea0df59a139519d7",
-    "timestamp": "2026-11-08T14:12:21.000Z",
-    "score": 7,
-    "vendor": "Google",
-    "category": "Model Release",
-    "title_th": "Google ซุ่มพัฒนา Gemini Agent รุ่นถัดไปสำหรับองค์กร",
-    "summary_th": "การพัฒนา Gemini Agent เจเนอเรชันใหม่สำหรับภาคธุรกิจที่กำลังทดสอบภายใน Google | มีความสามารถในการทำงานอัตโนมัติที่ซับซ้อนและเข้าใจบริบทองค์กรได้ดีขึ้น | เตรียมพร้อมนำไปบูรณาการระบบอัตโนมัติและเครื่องมือช่วยทำงานภายในองค์กรเมื่อเปิดให้บริการ",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FRVJiWXBacklramhLTV8zYjcwd0kyam9BckdFTktKSVZyRVp4VGdEc2tRWUJZMWVHTGhYM1dtR2lkMkdfYkNiSzViU0pkN084em9sdDJXUWk5b0FoT0ZnQkpkaGxlZw?oc=5",
-    "tag": "Agents",
-    "heat_score": 70,
-    "heat_level": 4
   }
 ]
