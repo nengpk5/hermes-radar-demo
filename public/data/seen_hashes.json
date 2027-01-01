@@ -1,4 +1,9 @@
 [
+  "hn_51143400",
+  "bsky_bafyreif2fw7zt5ha7osty7gx6ftozqhvmbdvw2kmtw7tafupspfu7r6smm",
+  "gn_3e0496e461ef1bc1",
+  "gn_485e7c2e1143b190",
+  "gn_441412dbaa6bc499",
   "hf_unsloth_Qwen4-35B-A3B-GGUF",
   "hn_51139415",
   "hn_51139409",
@@ -493,10 +498,5 @@
   "or_google_gemini-4-neon",
   "or_google_gemini-4-neon_batch",
   "hf_tencent_Hy4-flash",
-  "hf_apple_FastFrames-L",
-  "hf_meituan-longcat_LongCat-Video-Avatar-1_6",
-  "hn_50547777",
-  "hn_50552424",
-  "hn_50549493",
-  "hn_50549188"
+  "hf_apple_FastFrames-L"
 ]

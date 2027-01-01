@@ -1,5 +1,18 @@
 [
   {
+    "id": "gn_485e7c2e1143b190",
+    "timestamp": "2027-01-01T02:24:48.000Z",
+    "score": 6,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "Anthropic ชี้แจงกรณีข้อผิดพลาดของระบบป้องกันการโกงและข้อมูลผู้ใช้",
+    "summary_th": "ประกาศจาก Anthropic เกี่ยวกับข้อผิดพลาดที่ทำให้ข้อมูลชื่อแชทและตำแหน่งที่ตั้งรั่วไหลไปยังผู้ให้บริการป้องกันการโกงภายนอก | ทำให้รับรู้ถึงช่องโหว่ด้านความเป็นส่วนตัวและการจัดการข้อมูลผู้ใช้ของแพลตฟอร์ม | นำไปใช้เป็นบทเรียนในการตรวจสอบความปลอดภัยและ Privacy Compliance ของแอปพลิเคชัน AI ที่เชื่อมต่อกับ API ภายนอก",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nTDk0azNTamt1OGZ2NXRXZ21tVzVWM0ZvSXY3UG9BVllzd01FdEp2ejhkWXd3Y2RDZzZVRVd2RUgyR3BjSUJ1Zlp5d2dDSDQ0UWdKWkdxbkhKT3JWbHBxajRB?oc=5",
+    "tag": "LLM",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "hf_unsloth_Qwen4-35B-A3B-GGUF",
     "timestamp": "2026-12-03T04:11:31.000Z",
     "score": 8,
@@ -2863,19 +2876,6 @@
     "url": "https://openrouter.ai/anthropic/claude-fable-5.2",
     "tag": "Agents",
     "heat_score": 90,
-    "heat_level": 4
-  },
-  {
-    "id": "or_meta_muse-ember",
-    "timestamp": "2026-11-09T18:07:28.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Meta เปิดตัว Muse Ember โมเดลขนาดเล็กเน้นงานเอเจนต์และการเรียกใช้งาน Tool",
-    "summary_th": "คือโมเดลขนาดกะทัดรัดและมีประสิทธิภาพสูงจาก Meta ออกแบบมาเพื่อเน้นการทำ Complex Reasoning และงานเอเจนต์โดยเฉพาะ | ดีกว่าเดิมคือประหยัดทรัพยากร เหมาะกับการทำ Tool calls และงานย่อยของ Coding agents ได้อย่างรวดเร็ว | นำไปใช้เป็นสมองกลควบคุมระบบ Agentic workflows และงาน Routing อัตโนมัติ",
-    "url": "https://openrouter.ai/meta/muse-ember",
-    "tag": "Agents",
-    "heat_score": 80,
     "heat_level": 4
   }
 ]
