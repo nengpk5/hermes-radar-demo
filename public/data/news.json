@@ -1,5 +1,41 @@
 [
   {
+    "id": "hf_unsloth_Qwen4-35B-A3B-GGUF",
+    "timestamp": "2026-12-03T04:11:31.000Z",
+    "score": 8,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Unsloth ปล่อยโมเดล Qwen4-35B-A3B รูปแบบ GGUF",
+    "summary_th": "โมเดล Open-source ตระกูล Qwen ขนาด 35B ที่ถูกปรับแต่งและแปลงเป็น GGUF โดย Unsloth สำหรับรันบนฮาร์ดแวร์ทั่วไป | โหลดและรันโมเดลขนาดใหญ่บนเครื่อง Local ได้มีประสิทธิภาพและประหยัดหน่วยความจำมากขึ้น | นำไป fine-tune หรือ deploy เป็น local LLM สำหรับงานเฉพาะทางขององค์กร",
+    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+    "tag": "Open Source",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Unsloth เปิดตัว Qwen4-35B-A3B ในรูปแบบ GGUF ที่ปรับเพิ่มประสิทธิภาพด้วยการควอนไทซ์ 4-bit และรองรับ Flash-Attention ทำให้โมเดล MoE ขนาด 35B (Active 3B) รันบน GPU/CPU แบบ Consumer ได้เร็วขึ้น 2-3 เท่าและลด VRAM ลงเหลือประมาณ 8-10 GB",
+      "pros_cons": "ข้อดี: โหลดรัน Local ได้ทันที ไม่ต้องพึ่ง Cloud รองรับ Fine-tune แบบ LoRA/QLoRA บนฮาร์ดแวร์ทั่วไป และอนุญาตให้ใช้เชิงพาณิชย์; ข้อจำกัด: การควอนไทซ์อาจส่งผลคุณภาพการสร้างข้อความยาวหรืองาน Reasoning ที่ซับซ้อน และต้องใช้ llama.cpp/ollama รุ่นใหม่สุดเพื่อรองรับ GGUF v3",
+      "actionable": "ลองรันผ่าน `ollama run unsloth/qwen4-35b-a3b` หรือ `llama.cpp -m Qwen4-35B-A3B-Q4_K_M.gguf` แล้วทดสอบ Benchmark บนข้อมูลเฉพาะทาง; นำไป Fine-tune ด้วย QLoRA (rank 64) บน Dataset ภายในองค์กรเพื่อสร้าง Copilot ระดับ Enterprise; Deploy เป็น Local API ผ่าน vLLM หรือ Text-Generation-Inference เพื่อให้บริการ Low-latency โดยไม่ต้องส่งข้อมูลออกนอก"
+    }
+  },
+  {
+    "id": "gn_781243e082990413",
+    "timestamp": "2026-12-31T20:55:58.000Z",
+    "score": 8,
+    "vendor": "Tooling",
+    "category": "Benchmark",
+    "title_th": "Grok 5 ทำคะแนนบน Artificial Analysis Intelligence Index พุ่งแตะ 60 คะแนน",
+    "summary_th": "ผลการประเมินประสิทธิภาพของโมเดล Grok 5 บนดัชนีชี้วัดกลาง เทียบเท่ากับ Gemini 4 Neon และมีความสามารถด้าน agentic knowledge สูงขึ้นมาก | พัฒนาความฉลาดก้าวกระโดดจากรุ่นก่อนหน้าถึง 25 คะแนน ทำให้เป็นอีกหนึ่งตัวเลือกหลักในการเรียกใช้ API | นำไปเปรียบเทียบประสิทธิภาพเพื่อเลือกใช้โมเดลสำหรับงาน Agent และงานประมวลผลเชิงซ้อน",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sc3NFMkFObk1PdjZBSUF6Wnlfb05qaXhVSFZjS1hTYVM3ajVxYWs1Q291ZS1LUHY0enB1ZjBETWVxSXhxTUEwSFN2UDM2VmJWeC1FQ2lMRUhvLUNHLU5lWGZJNlp4dHc?oc=5",
+    "tag": "Agents",
+    "heat_score": 80,
+    "heat_level": 4,
+    "deep_dive_th": {
+      "highlights": "Grok 5 ขยับคะแนนบน Artificial Analysis Intelligence Index ขึ้นมาอยู่ที่ 60 คะแนน เพิ่มจากรุ่นก่อนราว 25 คะแนน ซึ่งเป็นการกระโดดที่มากพอจะขยับโมเดลขึ้นมาเทียบชั้น Gemini 4 Neon ในกลุ่มผู้นำได้ จุดที่ควรจับตาคือการยกน้ำหนักด้าน agentic knowledge และการเรียกใช้เครื่องมือ เพราะดัชนีนี้รวมงาน reasoning, coding และ multi-step tool use ไว้ด้วยกัน สะท้อนว่าโมเดลถูกปรับมาเพื่อกำกับงานแบบ Agent มากกว่าการตอบคำถามแบบ turn เดียว",
+      "pros_cons": "ข้อดีคือมีตัวเลือก API ระดับท็อปเพิ่มอีกเจ้า ซึ่งกดราคาและเพิ่มอำนาจต่อรองให้ทีมที่ต้องรัน Agent ระยะยาวหรือ pipeline ประมวลผลซับซ้อน ข้อจำกัดคือคะแนนจากดัชนีกลางเป็นเพียงภาพรวม ไม่ได้รับประกันว่า tool-calling schema, การทำตาม instruction ยาว ๆ หรือความเสถียรใต้โหลดจริงจะดีเท่ากัน ควรตั้งสมมติฐานเรื่อง latency, ต้นทุนต่อ task, อัตราการเรียกเครื่องมือผิด และนโยบายข้อมูล/ที่ตั้งการประมวลผลก่อนตัดสินใจบน Production",
+      "actionable": "เริ่มจากการทำ shadow evaluation โดยเอา trace งาน Agent จริงของทีมมา replay เทียบ Grok 5 กับโมเดลที่ใช้อยู่ วัดผลเป็น cost per resolved task และอัตราความสำเร็จของ multi-step tool use ไม่ใช่แค่คะแนนรวม จากนั้นลองผูกผ่าน LLM router เพื่อ A/B แบบแบ่งทราฟฟิกบางส่วน และเก็บ fallback ไว้กรณี tool call ล้มเหลวหรือ latency เกิน SLA"
+    }
+  },
+  {
     "id": "hn_51130170",
     "timestamp": "2026-12-31T08:50:46.000Z",
     "score": 6,
@@ -2841,31 +2877,5 @@
     "tag": "Agents",
     "heat_score": 80,
     "heat_level": 4
-  },
-  {
-    "id": "hn_50422628",
-    "timestamp": "2026-11-09T08:17:49.000Z",
-    "score": 6,
-    "vendor": "OpenAI",
-    "category": "Dev Tool",
-    "title_th": "ChatGPT Desktop ส่งต่อ SSH agent ไปยังเครื่องระยะไกล",
-    "summary_th": "ฟีเจอร์ของ ChatGPT Desktop ที่ส่งต่อ SSH agent ไปยังเครื่องระยะไกลโดยอัตโนมัติ | ช่วยให้การเชื่อมต่อและสั่งการเซิร์ฟเวอร์ผ่าน AI สะดวกขึ้น แต่ต้องระวังเรื่องความปลอดภัยในการเข้าถึงสิทธิ์ | นำไปใช้จัดการ Dev Environment หรือรีโมทเซิร์ฟเวอร์ผ่าน AI Assistant",
-    "url": "https://news.ycombinator.com/item?id=50422628",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
-  },
-  {
-    "id": "gn_ada8a63ddbb48331",
-    "timestamp": "2026-11-08T14:07:40.000Z",
-    "score": 6,
-    "vendor": "DeepSeek",
-    "category": "Dev Tool",
-    "title_th": "DeepSeek เผยความคืบหน้าคอมมูนิตี้ Plugin สำหรับ DeepSeek Harness",
-    "summary_th": "การขยายระบบนิเวศ Plugin บนแพลตฟอร์ม DeepSeek Harness ที่เปิดให้นักพัฒนาต่อยอดความสามารถได้มากขึ้น | ช่วยให้นักพัฒนาปรับแต่ง AI ให้เข้ากับเวิร์กโฟลว์เฉพาะตัวได้ดีขึ้น | นำไปพัฒนาปลั๊กอินเชื่อมต่อเครื่องมือภายในองค์กรเข้ากับ DeepSeek",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXVzVjT195bGkwWHRNWG9nWV83bVlySFFkeXFMNzJ1c2RnM0tZa2txbjZxMjlCcThnX1NEUEY2SkNuTWhubkMzYlR3TDJYSDlMZFFiNDBzSHp3bGh4Ty1FclJWV3RQVEk?oc=5",
-    "tag": "Coding",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
