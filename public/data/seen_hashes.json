@@ -1,4 +1,13 @@
 [
+  "or_river_river-1-base",
+  "hn_51148392",
+  "hn_51147543",
+  "hn_51145835",
+  "hn_51147905",
+  "hn_51148557",
+  "bsky_bafyreiac4qcwlnmin5dmuwem2juk2hvjd4cpvoer7k6z6vqpalav2ctm4a",
+  "bsky_bafyreiavtc2zkz4vbha5kovo6zaggffujb35ifnc7hv5orwsrddzss237m",
+  "gn_c40e7d639d99030d",
   "hn_51143400",
   "bsky_bafyreif2fw7zt5ha7osty7gx6ftozqhvmbdvw2kmtw7tafupspfu7r6smm",
   "gn_3e0496e461ef1bc1",
@@ -489,14 +498,5 @@
   "gn_ff04848efcfc6f29",
   "gn_3f301e8bfcff8173",
   "gn_d33dd8f942dbaaf6",
-  "gn_92f2ae4d62367612",
-  "gn_99837bd13a5f3e59",
-  "gn_539a689f441fb15d",
-  "gn_6049b974a867521d",
-  "gn_7216c8184630ce07",
-  "gn_8d74ff28f8aaf23c",
-  "or_google_gemini-4-neon",
-  "or_google_gemini-4-neon_batch",
-  "hf_tencent_Hy4-flash",
-  "hf_apple_FastFrames-L"
+  "gn_92f2ae4d62367612"
 ]

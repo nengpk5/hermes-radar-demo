@@ -1,5 +1,18 @@
 [
   {
+    "id": "or_river_river-1-base",
+    "timestamp": "2027-01-01T13:53:18.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว River-1 Base โมเดล Pretrained พื้นฐานรุ่นใหม่บน OpenRouter",
+    "summary_th": "คือโมเดลภาษาขนาดใหญ่รุ่นพื้นฐาน (Pretrained Base Model) ที่ออกแบบมาเพื่อทำนายข้อความหรือโค้ดดิบโดยเฉพาะ | ดีกว่าเดิมในแง่ของการเป็นโมเดลดิบที่นักพัฒนาสามารถนำไป Fine-tune ต่อเองได้ตามต้องการ | นำไปใช้เป็นฐานในการสร้างโมเดลเฉพาะทางหรือโมเดล Chat/Instruct ของตนเอง",
+    "url": "https://openrouter.ai/river/river-1-base",
+    "tag": "LLM",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "gn_485e7c2e1143b190",
     "timestamp": "2027-01-01T02:24:48.000Z",
     "score": 6,
@@ -2864,18 +2877,5 @@
     "tag": "Agents",
     "heat_score": 60,
     "heat_level": 3
-  },
-  {
-    "id": "or_anthropic_claude-fable-5_2",
-    "timestamp": "2026-11-09T19:49:41.000Z",
-    "score": 9,
-    "vendor": "Anthropic",
-    "category": "Model Release",
-    "title_th": "Anthropic เปิดตัว Claude Fable 5.2 และ Mythos 5.2 โมเดลใหม่เก่งกว่า Opus 5.5",
-    "summary_th": "คือโมเดลภาษารุ่นใหม่จาก Anthropic ที่มีความสามารถด้าน Coding, Reasoning และ Vision สูงกว่ารุ่นก่อนหน้าและทรงพลังกว่า Opus 5.5 | ดีกว่าเดิมคือทำงานเร็วขึ้น 30% ราคาถูกลง และได้คะแนนประเมินสูงสุดในตลาด | นำไปใช้พัฒนา AI Agents ซับซ้อน งานเขียนโค้ดระดับสูง และระบบวิเคราะห์ภาพที่มีความแม่นยำสูง",
-    "url": "https://openrouter.ai/anthropic/claude-fable-5.2",
-    "tag": "Agents",
-    "heat_score": 90,
-    "heat_level": 4
   }
 ]
