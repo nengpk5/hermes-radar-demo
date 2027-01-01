@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-31T07:08:32.978Z",
-  "date_th": "31 ธ.ค. 2569",
-  "headline_th": "FastAPI รองรับ MCP อย่างเป็นทางการ, OpenAI เปิดตัว Skydive สั่งการเสียงระดับท็อป และ Google เผยเหตุข้อมูลโค้ด Gemini หลุด",
-  "trend_th": "วงการ AI กำลังก้าวสู่ยุคที่ Agent และการเชื่อมต่อระบบมีความเป็นมาตรฐานสูงขึ้น (เช่น ผ่าน MCP) พร้อมๆ กับความท้าทายด้านความปลอดภัยของโมเดลและการปกป้องทรัพย์สินทางปัญญาที่เข้มข้นยิ่งขึ้น",
+  "generated_at": "2027-01-01T07:31:34.364Z",
+  "date_th": "1 ม.ค. 2570",
+  "headline_th": "อัพเดทวงการ AI: โมเดล Open Source ทางเลือกขยับตัวแรง พร้อมประเด็นร้อนเรื่องความเป็นส่วนตัวและซีเคียวริตี้",
+  "trend_th": "วันนี้วงการ AI มีความเคลื่อนไหวสำคัญทั้งฝั่ง Open Source ที่ปล่อยโมเดลขนาดกลางและ Multimodal มารัน Local ได้ดีขึ้น ขณะที่ฝั่งผู้พัฒนาระบบเริ่มตื่นตัวกับประเด็นด้านความปลอดภัย ความเป็นส่วนตัว และการจัดการต้นทุน API ที่สูงขึ้น",
   "top_stories": [
     {
-      "title_th": "FastAPI รองรับ Model Context Protocol (MCP) อย่างเป็นทางการแล้วผ่าน FastMCP",
-      "why_it_matters": "ช่วยให้นวิศวกร AI สามารถสร้างและเชื่อมต่อ AI Agents กับ Tool ภายนอกได้อย่างรวดเร็วและมีมาตรฐาน นำไปประยุกต์สร้าง Custom MCP Servers สำหรับเชื่อมต่อฐานข้อมูลภายในองค์กรได้ทันที",
+      "title_th": "Unsloth ปล่อยโมเดล Qwen4-35B-A3B รูปแบบ GGUF",
+      "why_it_matters": "ช่วยให้วิศวกร AI สามารถโหลดและรันโมเดลขนาดใหญ่บนฮาร์ดแวร์ Local ได้มีประสิทธิภาพมากขึ้น นำไป fine-tune หรือ deploy เป็น local LLM สำหรับงานองค์กรได้ประหยัดขึ้น",
       "vendor": "OpenSource",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
-      "title_th": "OpenAI Skydive กับประสบการณ์สั่งงานด้วยเสียงระดับ Tony Stark",
-      "why_it_matters": "ยกระดับการโต้ตอบด้วยเสียงแบบเรียลไทม์ที่แม่นยำสูงจนสามารถสั่งสร้างและจัดการชิ้นงานได้ทันที เหมาะกับการนำไปต่อยอดสร้าง Autonomous Voice Agents ควบคุมซอฟต์แวร์",
-      "vendor": "OpenAI",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p"
-    },
-    {
-      "title_th": "Google เผยแฮกเกอร์ลักลอบคัดลอกซอร์สโค้ด Gemini 4 Hydrogen และ Carbon",
-      "why_it_matters": "สะท้อนถึงความเสี่ยงด้านความปลอดภัยของโครงสร้างพื้นฐาน AI และเป็นกรณีศึกษาสำคัญในการยกระดับระบบป้องกันการโจรกรรมทรัพย์สินทางปัญญาและข้อมูลลับของโมเดลในองค์กร",
+      "title_th": "Google Gemini ประกาศขึ้นราคาค่า API สำหรับรุ่น Flash",
+      "why_it_matters": "การปรับขึ้นราคาค่าบริการ API สองเท่าตัวส่งผลกระทบโดยตรงต่อต้นทุนในระบบ Production วิศวกรต้องรีบนำไปใช้เป็นข้อมูลประกอบการ Optimize Prompt หรือพิจารณาเลือกใช้ Model Provider ทางเลือกอื่น",
       "vendor": "Google",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      "url": "https://news.ycombinator.com/item?id=51130664"
+    },
+    {
+      "title_th": "Anthropic ถอดฟีเจอร์สแกนอุปกรณ์ในเครื่องของผู้ใช้ออกหลังเกิดดราม่า",
+      "why_it_matters": "เป็นกรณีศึกษาสำคัญด้านสถาปัตยกรรมแอปพลิเคชัน AI ที่ต้องโปร่งใสและคำนึงถึงความเป็นส่วนตัว ช่วยให้นักพัฒนาตระหนักถึงการตรวจสอบ Network Traffic และความปลอดภัยเมื่อใช้งาน AI Tools ในองค์กร",
+      "vendor": "Anthropic",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
     }
   ],
   "model_used": "gemini-3.5-flash-lite"
