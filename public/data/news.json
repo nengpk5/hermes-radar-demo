@@ -1,5 +1,18 @@
 [
   {
+    "id": "hn_51159124",
+    "timestamp": "2027-01-02T11:58:16.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "Ajax โมเดล Open Source ขนาด 9B ที่ Fine-tune จาก Qwen 3.5",
+    "summary_th": "โมเดลภาษาขนาดเล็ก (SLLM) ขนาด 9B ที่ต่อยอดมาจาก Qwen 3.5 โดยฝีมือครีเอเตอร์ชื่อดัง pewdiepie | ได้ประสิทธิภาพที่ดีขึ้นในขนาดที่รันบนเครื่อง Local ได้สะดวก | นำไปใช้เป็น Base model สำหรับงานเฉพาะทางหรือรันระบบ AI ส่วนตัวแบบประหยัดค่าใช้จ่าย",
+    "url": "https://data.pewdiepie.com/",
+    "tag": "Open Source",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
     "id": "gn_0da00b9221355777",
     "timestamp": "2027-01-02T02:21:58.000Z",
     "score": 8,
@@ -2866,19 +2879,6 @@
     "title_th": "ChatGPT Business Agent - เครื่องมือช่วยตอบคำถามสำหรับธุรกิจ",
     "summary_th": "ChatGPT Business Agent - เครื่องมือช่วยตอบคำถามสำหรับธุรกิจ | เปลี่ยนจากฟีเจอร์เดิมให้มีความสามารถในการทำงานอัตโนมัติ | ใช้ในระบบบริการลูกค้าและการจัดการข้อมูลธุรกิจ",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zZFZwalR6dkhXR3B5dE9Fc3pweEMzVXpzYWI2RGpDTHVvTXpWNWFEOHRGSlBJQnA4NTJKX1pTNEJnUEVkMkNkcGZZWjVYNFVqZ1lJN2NxSGpnOEJ5YUE?oc=5",
-    "tag": "Agents",
-    "heat_score": 80,
-    "heat_level": 4
-  },
-  {
-    "id": "or_nex-agi_nex-n2_6",
-    "timestamp": "2026-11-10T03:46:19.000Z",
-    "score": 8,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Nex AGI เปิดตัว Nex-N2.6 โมเดล OpenRouter ขนาดใหญ่สำหรับงานเอเจนต์และการเขียนโค้ด",
-    "summary_th": "คือโมเดลเอเจนต์ขนาด 321B พารามิเตอร์ต่อยอดจาก GLM-5.3-Flash | เก่งขึ้นในด้านการใช้งานคอมพิวเตอร์ การเขียนโค้ด และงานระยะยาวที่ต้องใช้เครื่องมือ | นำไปประยุกต์สร้าง AI Agent ที่ซับซ้อนและทำงานอัตโนมัติบนคอมพิวเตอร์ได้มีประสิทธิภาพสูงขึ้น",
-    "url": "https://openrouter.ai/nex-agi/nex-n2.6",
     "tag": "Agents",
     "heat_score": 80,
     "heat_level": 4
