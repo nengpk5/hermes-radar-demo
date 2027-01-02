@@ -1,5 +1,31 @@
 [
   {
+    "id": "hf_riverai-org_River-1-Base",
+    "timestamp": "2026-12-31T02:52:44.000Z",
+    "score": 6,
+    "vendor": "OpenSource",
+    "category": "Model Release",
+    "title_th": "เปิดตัว River-1-Base โมเดล Open Source ใหม่บน Hugging Face",
+    "summary_th": "คือโมเดล text-generation พื้นฐานตัวใหม่ที่กำลังได้รับความนิยมสูงบน Hugging Face | มีประสิทธิภาพและรูปแบบการฝึกที่รองรับงานประมวลผลภาษาธรรมชาติทั่วไปได้ดีขึ้น | นำไปใช้เป็นฐานในการ Fine-tune ต่อสำหรับสร้างโมเดลเฉพาะทางขององค์กร",
+    "url": "https://huggingface.co/riverai-org/River-1-Base",
+    "tag": "Open Source",
+    "heat_score": 60,
+    "heat_level": 3
+  },
+  {
+    "id": "bsky_bafyreih7rxm2up3j64eiuflles44a6syhkbfkcmxshqcmw7p4awb33xaf4",
+    "timestamp": "2027-01-02T01:27:49.681Z",
+    "score": 7,
+    "vendor": "Anthropic",
+    "category": "Research",
+    "title_th": "การจำแนกยุคโมเดล AI 3 รูปแบบ: Agent-class, Goal-class และ Imagination-class",
+    "summary_th": "กรอบความคิดในการแบ่งประเภทความสามารถของโมเดล AI ตามพฤติกรรมและความเป็นอิสระในการทำงาน | ช่วยให้เห็นวิวัฒนาการจากโมเดลที่ใช้เครื่องมือได้ สู่โมเดลที่วางเป้าหมายและสร้างซอฟต์แวร์ได้เอง | นำมาใช้เป็นเกณฑ์ในการเลือกใช้โมเดลให้เหมาะสมกับสถาปัตยกรรมระบบ Agent ในปัจจุบัน",
+    "url": "https://bsky.app/profile/simonwillison.net/post/3n63kp4d2sc2q",
+    "tag": "Agents",
+    "heat_score": 70,
+    "heat_level": 4
+  },
+  {
     "id": "or_river_river-1-base",
     "timestamp": "2027-01-01T13:53:18.000Z",
     "score": 6,
@@ -2851,31 +2877,5 @@
     "tag": "LLM",
     "heat_score": 90,
     "heat_level": 4
-  },
-  {
-    "id": "or_thinkingmachines_inkling-2-small_free",
-    "timestamp": "2026-11-09T22:04:07.000Z",
-    "score": 7,
-    "vendor": "OpenSource",
-    "category": "Model Release",
-    "title_th": "Inkling 2 Small โมเดล MoE มัลติโมดัลจาก Thinking Machines",
-    "summary_th": "โมเดลการให้เหตุผลแบบผสมผู้เชี่ยวชาญ (MoE) มีพารามิเตอร์ที่ใช้งานจริง 17B จากทั้งหมด 594B | รองรับงานหลายรูปแบบและเน้นเหตุผลขั้นสูง | นักพัฒนาสามารถทดสอบใช้งานฟรีผ่าน OpenRouter สำหรับงาน AI ที่ต้องการประสิทธิภาพสูงแต่ใช้ทรัพยากรน้อย",
-    "url": "https://openrouter.ai/thinkingmachines/inkling-2-small:free",
-    "tag": "Open Source",
-    "heat_score": 70,
-    "heat_level": 4
-  },
-  {
-    "id": "gn_7e863b6744486a8b",
-    "timestamp": "2026-11-09T21:03:27.000Z",
-    "score": 6,
-    "vendor": "Anthropic",
-    "category": "Dev Tool",
-    "title_th": "คู่มือเลือกโมเดล Claude สำหรับนักพัฒนา",
-    "summary_th": "คู่มือใหม่จาก Anthropic แนะนำให้เลือกใช้ Fable 5.2, Opus 5.5, Sonnet หรือ Haiku ตามภารกิจ | ช่วยปรับระดับความพยายามแทนการเปลี่ยนโมเดล และลดต้นทุนด้วยการใช้โมเดลย่อยสำหรับ subagents | นำไปปรับสถาปัตยกรรม Agent ให้ประหยัดและเหมาะสมกับงานมากขึ้น",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OZ01SWkh4RnRneXA2RU1GaV84RU5kY0RhYmlkSjRPd0t1cFlNWDRKcWoyUjB6NXF4RGh3UTMzNVlnZkpmaXd5X3pyWnJyLVdpYzhBMmFjQVl0R2hZS1ZiZA?oc=5",
-    "tag": "Agents",
-    "heat_score": 60,
-    "heat_level": 3
   }
 ]
