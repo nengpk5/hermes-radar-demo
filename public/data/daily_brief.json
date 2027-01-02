@@ -1,26 +1,26 @@
 {
-  "generated_at": "2027-01-01T07:31:34.364Z",
-  "date_th": "1 ม.ค. 2570",
-  "headline_th": "อัพเดทวงการ AI: โมเดล Open Source ทางเลือกขยับตัวแรง พร้อมประเด็นร้อนเรื่องความเป็นส่วนตัวและซีเคียวริตี้",
-  "trend_th": "วันนี้วงการ AI มีความเคลื่อนไหวสำคัญทั้งฝั่ง Open Source ที่ปล่อยโมเดลขนาดกลางและ Multimodal มารัน Local ได้ดีขึ้น ขณะที่ฝั่งผู้พัฒนาระบบเริ่มตื่นตัวกับประเด็นด้านความปลอดภัย ความเป็นส่วนตัว และการจัดการต้นทุน API ที่สูงขึ้น",
+  "generated_at": "2027-01-02T06:58:41.175Z",
+  "date_th": "2 ม.ค. 2570",
+  "headline_th": "Grok 5 ผงาดเทียบชั้นผู้นำ พร้อมคลื่นโมเดล Open Source และกรอบคิด AI ยยุคใหม่",
+  "trend_th": "วงการ AI กำลังก้าวสู่ยุค Agentic Systems อย่างเต็มตัว ด้วยการพัฒนาขีดความสามารถของโมเดลทั้งฝั่งปิดและ Open Source ให้ฉลาดและรันบนฮาร์ดแวร์ Local ได้ดีขึ้น พร้อมกับความท้าทายใหม่ด้านต้นทุน API และความปลอดภัย",
   "top_stories": [
     {
+      "title_th": "Grok 5 ทำคะแนนบน Artificial Analysis Intelligence Index พุ่งแตะ 60 คะแนน",
+      "why_it_matters": "Grok 5 มีความสามารถด้าน agentic knowledge สูงขึ้นก้าวกระโดดเทียบเท่า Gemini 4 Neon วิศวกร AI สามารถนำไปใช้เป็นตัวเลือกหลักในการเรียกใช้ API สำหรับงาน Agent และงานประมวลผลเชิงซ้อน",
+      "vendor": "Tooling",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Sc3NFMkFObk1PdjZBSUF6Wnlfb05qaXhVSFZjS1hTYVM3ajVxYWs1Q291ZS1LUHY0enB1ZjBETWVxSXhxTUEwSFN2UDM2VmJWeC1FQ2lMRUhvLUNHLU5lWGZJNlp4dHc?oc=5"
+    },
+    {
       "title_th": "Unsloth ปล่อยโมเดล Qwen4-35B-A3B รูปแบบ GGUF",
-      "why_it_matters": "ช่วยให้วิศวกร AI สามารถโหลดและรันโมเดลขนาดใหญ่บนฮาร์ดแวร์ Local ได้มีประสิทธิภาพมากขึ้น นำไป fine-tune หรือ deploy เป็น local LLM สำหรับงานองค์กรได้ประหยัดขึ้น",
+      "why_it_matters": "ช่วยให้วิศวกรสามารถโหลดและรันโมเดลภาษาขนาดใหญ่ 35B บนเครื่อง Local ได้อย่างประหยัดหน่วยความจำ เหมาะสำหรับการนำไป Fine-tune ต่อหรือ Deploy เป็นระบบ AI เฉพาะทางในองค์กร",
       "vendor": "OpenSource",
       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
     },
     {
-      "title_th": "Google Gemini ประกาศขึ้นราคาค่า API สำหรับรุ่น Flash",
-      "why_it_matters": "การปรับขึ้นราคาค่าบริการ API สองเท่าตัวส่งผลกระทบโดยตรงต่อต้นทุนในระบบ Production วิศวกรต้องรีบนำไปใช้เป็นข้อมูลประกอบการ Optimize Prompt หรือพิจารณาเลือกใช้ Model Provider ทางเลือกอื่น",
-      "vendor": "Google",
-      "url": "https://news.ycombinator.com/item?id=51130664"
-    },
-    {
-      "title_th": "Anthropic ถอดฟีเจอร์สแกนอุปกรณ์ในเครื่องของผู้ใช้ออกหลังเกิดดราม่า",
-      "why_it_matters": "เป็นกรณีศึกษาสำคัญด้านสถาปัตยกรรมแอปพลิเคชัน AI ที่ต้องโปร่งใสและคำนึงถึงความเป็นส่วนตัว ช่วยให้นักพัฒนาตระหนักถึงการตรวจสอบ Network Traffic และความปลอดภัยเมื่อใช้งาน AI Tools ในองค์กร",
+      "title_th": "การจำแนกยุคโมเดล AI 3 รูปแบบ: Agent-class, Goal-class และ Imagination-class",
+      "why_it_matters": "กรอบความคิดจาก Anthropic ช่วยให้สถาปนิกและวิศวกร AI เข้าใจวิวัฒนาการและความเป็นอิสระของโมเดล เพื่อนำมาใช้เป็นเกณฑ์ในการเลือกใช้โมเดลให้เหมาะสมกับสถาปัตยกรรมระบบ Agent ในปัจจุบัน",
       "vendor": "Anthropic",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n63kp4d2sc2q"
     }
   ],
   "model_used": "gemini-3.5-flash-lite"
